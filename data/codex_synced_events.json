@@ -1732,6 +1732,36 @@
     "notes": "ドワンゴの2026年11月12日付公式発表で、ニコニコ20周年記念特番として12月12日(土)19:00〜21:30に放送、加藤純一が出演、視聴先はニコニコ生放送と確認。ニコニコ公式発表を根拠とする。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "category": "streamer",
+    "region": "jp",
+    "url": "https://fc.crazyraccoon.jp/content/27ffc816-b1de-49e2-9527-3f5a8c305709",
+    "game": null,
+    "tags": [
+      "crazy-raccoon",
+      "fan-meeting",
+      "brawl-stars",
+      "clash-royale",
+      "offline"
+    ],
+    "official": true,
+    "allDay": true,
+    "source": "official",
+    "id": "streamer-crazy-raccoon-fan-meeting-brawl-clash-20261213",
+    "title": "第1回 CR Fan Meeting -Brawl Stars / Clash Royale-",
+    "notes": "Crazy Raccoon公式ファンクラブの告知と公式アカウント投稿で、Brawl Stars部門・Clash Royale部門合同のファンミーティングを2026年12月13日に開催と確認。ファンクラブ告知の詳細閲覧はSTANDARD以上限定のため、時刻・会場・複数部の詳細は未確認。日時情報がないため終日予定として登録。",
+    "priority": "normal",
+    "lastChecked": "2026-11-29T19:06:01+09:00",
+    "sourceUrls": [
+      "https://fc.crazyraccoon.jp/content/27ffc816-b1de-49e2-9527-3f5a8c305709"
+    ],
+    "verified_at": "2026-11-29T19:06:01+09:00",
+    "start": "2026-12-13",
+    "type": "offline_event"
+  },
+  {
     "category": "streamer",
     "type": "offline_event",
     "game": null,
