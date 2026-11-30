@@ -1526,6 +1526,40 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [
+      "ハイタニ"
+    ],
+    "id": "sf6-haitani-toryumon-open-4-20261205",
+    "title": "第4回ハイタニ登竜門オープン",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "haitani",
+      "toryumon",
+      "youth",
+      "online"
+    ],
+    "verified_at": "2026-11-30T19:06:27+09:00",
+    "lastChecked": "2026-11-30T19:06:27+09:00",
+    "start": "2026-12-05T11:00:00+09:00",
+    "end": "2026-12-05T21:00:00+09:00",
+    "allDay": false,
+    "location": "オンライン",
+    "url": "https://reject.jp/2026/11/21/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E3%83%8F%E3%82%A4%E3%82%BF%E3%83%8B%E3%80%81%E8%8B%A5%E6%89%8B%E6%A0%BC%E9%97%98%E3%82%B2%E3%83%BC%E3%83%A0/",
+    "sourceUrls": [
+      "https://reject.jp/2026/11/21/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E3%83%8F%E3%82%A4%E3%82%BF%E3%83%8B%E3%80%81%E8%8B%A5%E6%89%8B%E6%A0%BC%E9%97%98%E3%82%B2%E3%83%BC%E3%83%A0/"
+    ],
+    "notes": "REJECT公式の告知で、所属ストリーマーのハイタニが主催する若手支援SF6大会の開催を確認。2026年12月5日11:00～21:00、オンライン1Day開催（終了時刻は進行により前後）。参加対象は22歳以下で、定員256名。エントリー締切は11月30日23:59。優勝者にはEVO Singapore 2027への挑戦サポート。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [],
     "allDay": false,
     "notes": "CAPCOM eSPORTS CLUB主催者ページの構造化イベント情報で、2026年12月5日16:00開始、オンライン開催を確認。女性大会、シングルエリミネーション。",
