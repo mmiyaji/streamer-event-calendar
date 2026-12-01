@@ -1,1 +1,76 @@
-{"schema_version":1,"generated_at":"2026-11-30T19:06:27+09:00","changes":[{"operation":"upsert","event":{"id":"sf6-haitani-toryumon-open-4-20261205","title":"第4回ハイタニ登竜門オープン","category":"sf6","type":"tournament","game":"sf6","priority":"major","source":"official","official":true,"region":"jp","tags":["sf6","haitani","toryumon","youth","online"],"verified_at":"2026-11-30T19:06:27+09:00","lastChecked":"2026-11-30T19:06:27+09:00","persons":["ハイタニ"],"start":"2026-12-05T11:00:00+09:00","end":"2026-12-05T21:00:00+09:00","allDay":false,"location":"オンライン","url":"https://reject.jp/2026/11/21/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E3%83%8F%E3%82%A4%E3%82%BF%E3%83%8B%E3%80%81%E8%8B%A5%E6%89%8B%E6%A0%BC%E9%97%98%E3%82%B2%E3%83%BC%E3%83%A0/","sourceUrls":["https://reject.jp/2026/11/21/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E3%83%8F%E3%82%A4%E3%82%BF%E3%83%8B%E3%80%81%E8%8B%A5%E6%89%8B%E6%A0%BC%E9%97%98%E3%82%B2%E3%83%BC%E3%83%A0/"],"confidence":"high","status":"confirmed","notes":"REJECT公式の告知で、所属ストリーマーのハイタニが主催する若手支援SF6大会の開催を確認。2026年12月5日11:00～21:00、オンライン1Day開催（終了時刻は進行により前後）。参加対象は22歳以下で、定員256名。エントリー締切は11月30日23:59。優勝者にはEVO Singapore 2027への挑戦サポート。"}}]}
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T07:03:00+09:00",
+  "changes": [
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "pokemon30-timeless-adventure-continue-online-20261203",
+        "title": "【グッズ】ポケモン30周年 Pokémon Timeless Adventure : CONTINUE オンライン発売",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "pokemon",
+          "pokemon30th",
+          "goods",
+          "timeless-adventure",
+          "continue",
+          "release"
+        ],
+        "verified_at": "2026-12-02T07:03:00+09:00",
+        "lastChecked": "2026-12-02T07:03:00+09:00",
+        "persons": [],
+        "start": "2026-12-03T10:00:00+09:00",
+        "allDay": false,
+        "sourceUrls": [
+          "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
+          "https://www.pokemoncenter-online.com/4521329468792.html"
+        ],
+        "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "ポケモン公式告知で「Pokémon Timeless Adventure : CONTINUE」各商品のポケモンセンターオンライン取り扱い開始が2026年12月3日10時と確認。ポケモンセンターオンラインの商品ページでも発売日時を確認。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "pokemon30-timeless-adventure-continue-store-20261205",
+        "title": "【グッズ】ポケモン30周年 Pokémon Timeless Adventure : CONTINUE 店頭発売",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "pokemon",
+          "pokemon30th",
+          "goods",
+          "timeless-adventure",
+          "continue",
+          "release"
+        ],
+        "verified_at": "2026-12-02T07:03:00+09:00",
+        "lastChecked": "2026-12-02T07:03:00+09:00",
+        "persons": [],
+        "start": "2026-12-05",
+        "allDay": true,
+        "sourceUrls": [
+          "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
+          "https://isshoniholiday.pokemon.co.jp/"
+        ],
+        "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "ポケモン公式告知で店頭発売日を2026年12月5日と確認。ポケモンセンターおよびポケモンストアで取り扱い。店舗ごとに営業時間が異なり、横浜サテライトでの取り扱いは未定。"
+      }
+    }
+  ]
+}
