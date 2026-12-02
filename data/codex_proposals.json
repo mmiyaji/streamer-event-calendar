@@ -1,75 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T07:03:00+09:00",
+  "generated_at": "2026-12-03T07:03:00+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "pokemon30-timeless-adventure-continue-online-20261203",
-        "title": "【グッズ】ポケモン30周年 Pokémon Timeless Adventure : CONTINUE オンライン発売",
-        "category": "pokemon",
-        "type": "offline_event",
-        "game": "pokemon",
+        "id": "svwb-u22-championship-2026-winter-december-qualifier-20261213",
+        "title": "Shadowverse U-22 Championship 2026 Winter 12月予選",
+        "category": "shadowverse_wb",
+        "type": "qualifier",
+        "game": "shadowverse_wb",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "pokemon",
-          "pokemon30th",
-          "goods",
-          "timeless-adventure",
-          "continue",
-          "release"
+          "shadowverse-wb",
+          "u-22",
+          "winter",
+          "qualifier"
         ],
-        "verified_at": "2026-12-02T07:03:00+09:00",
-        "lastChecked": "2026-12-02T07:03:00+09:00",
+        "verified_at": "2026-12-03T07:03:00+09:00",
+        "lastChecked": "2026-12-03T07:03:00+09:00",
         "persons": [],
-        "start": "2026-12-03T10:00:00+09:00",
-        "allDay": false,
-        "sourceUrls": [
-          "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
-          "https://www.pokemoncenter-online.com/4521329468792.html"
-        ],
-        "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "ポケモン公式告知で「Pokémon Timeless Adventure : CONTINUE」各商品のポケモンセンターオンライン取り扱い開始が2026年12月3日10時と確認。ポケモンセンターオンラインの商品ページでも発売日時を確認。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "pokemon30-timeless-adventure-continue-store-20261205",
-        "title": "【グッズ】ポケモン30周年 Pokémon Timeless Adventure : CONTINUE 店頭発売",
-        "category": "pokemon",
-        "type": "offline_event",
-        "game": "pokemon",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "pokemon",
-          "pokemon30th",
-          "goods",
-          "timeless-adventure",
-          "continue",
-          "release"
-        ],
-        "verified_at": "2026-12-02T07:03:00+09:00",
-        "lastChecked": "2026-12-02T07:03:00+09:00",
-        "persons": [],
-        "start": "2026-12-05",
+        "start": "2026-12-13",
         "allDay": true,
         "sourceUrls": [
-          "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
-          "https://isshoniholiday.pokemon.co.jp/"
+          "https://u22.shadowverse-wb.com/news/?id=77",
+          "https://u22.shadowverse-wb.com/",
+          "https://x.com/SVUL_PR"
         ],
-        "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
+        "url": "https://u22.shadowverse-wb.com/news/?id=77",
         "confidence": "high",
         "status": "confirmed",
-        "notes": "ポケモン公式告知で店頭発売日を2026年12月5日と確認。ポケモンセンターおよびポケモンストアで取り扱い。店舗ごとに営業時間が異なり、横浜サテライトでの取り扱いは未定。"
+        "notes": "U-22大会公式アカウント（公式サイトからリンクされている@SVUL_PR）が12月予選日を2026年12月13日と告知。U-22公式サイトでは毎月オンライン予選を実施し、優勝者がシーズン決勝に進む大会形式を確認。オンライン予選として掲載。確認した公式告知では開始時刻を確認できず、日付のみ。"
       }
     }
   ]
