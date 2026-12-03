@@ -1892,6 +1892,37 @@
     "type": "offline_event"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "svwb-u22-championship-2026-winter-december-qualifier-20261213",
+    "title": "Shadowverse U-22 Championship 2026 Winter 12月予選",
+    "category": "shadowverse_wb",
+    "type": "qualifier",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "shadowverse-wb",
+      "u-22",
+      "winter",
+      "qualifier"
+    ],
+    "verified_at": "2026-12-03T07:03:00+09:00",
+    "lastChecked": "2026-12-03T07:03:00+09:00",
+    "start": "2026-12-13",
+    "allDay": true,
+    "sourceUrls": [
+      "https://u22.shadowverse-wb.com/news/?id=77",
+      "https://u22.shadowverse-wb.com/",
+      "https://x.com/SVUL_PR"
+    ],
+    "url": "https://u22.shadowverse-wb.com/news/?id=77",
+    "notes": "U-22大会公式アカウント（公式サイトからリンクされている@SVUL_PR）が12月予選日を2026年12月13日と告知。U-22公式サイトでは毎月オンライン予選を実施し、優勝者がシーズン決勝に進む大会形式を確認。オンライン予選として掲載。確認した公式告知では開始時刻を確認できず、日付のみ。"
+  },
+  {
     "category": "streamer",
     "type": "offline_event",
     "game": null,
