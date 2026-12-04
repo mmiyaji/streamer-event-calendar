@@ -1686,6 +1686,38 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [
+      "天鬼ぷるる"
+    ],
+    "id": "streamer-reject-amaki-pururu-gatsby-collab-stream-20261205",
+    "title": "天鬼ぷるる ギャツビー ムービングラバー コラボ記念生配信",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "reject",
+      "collaboration",
+      "stream"
+    ],
+    "verified_at": "2026-12-04T19:06:53+09:00",
+    "lastChecked": "2026-12-04T19:06:53+09:00",
+    "start": "2026-12-05T19:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+      "https://www.twitch.tv/amakipururu"
+    ],
+    "url": "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+    "notes": "ギャツビー ムービングラバーシリーズの紹介と特別企画を行うコラボ記念生配信。REJECT公式告知で2026年12月5日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [],
     "id": "svwb-girls-battle-fes-2026-season4-tokyo-qualifier",
     "title": "Shadowverse Girls Battle Fes 2026 Season 4 東京予選",
@@ -2264,6 +2296,38 @@
     "confidence": "high",
     "status": "confirmed",
     "notes": "REJECT公式発表にて、所属ストリーマー・ズズによる単独ライブ「BLOCK」を2027年1月9日に草月ホールで昼夜2公演開催と確認。昼公演は13:15開演、夜公演は18:00開演。複数公演のため同日終日予定として登録。公式プロフィールで所属を確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "天鬼ぷるる"
+    ],
+    "id": "streamer-reject-amaki-pururu-levata-collab-stream-20270109",
+    "title": "天鬼ぷるる Levätä（レバタ）コラボ記念生配信",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "reject",
+      "collaboration",
+      "stream"
+    ],
+    "verified_at": "2026-12-04T19:06:53+09:00",
+    "lastChecked": "2026-12-04T19:06:53+09:00",
+    "start": "2027-01-09T19:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+      "https://www.twitch.tv/amakipururu"
+    ],
+    "url": "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+    "notes": "レバタのリラクゼーション体験をテーマにしたコラボ記念生配信。REJECT公式告知で2027年1月9日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
   },
   {
     "id": "sf6-tokyo-esports-festa-2027",
