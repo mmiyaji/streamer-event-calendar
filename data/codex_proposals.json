@@ -1,42 +1,75 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T19:02:38+09:00",
+  "generated_at": "2026-12-04T19:06:53+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-gamersxgamers-t1-saga-osaka-20261213",
-        "title": "T1 SAGA:OSAKA げまげま出演",
+        "id": "streamer-reject-amaki-pururu-gatsby-collab-stream-20261205",
+        "title": "天鬼ぷるる ギャツビー ムービングラバー コラボ記念生配信",
         "category": "streamer",
-        "type": "offline_event",
-        "game": "lol",
-        "priority": "major",
+        "type": "stream",
+        "game": null,
+        "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "lol",
           "streamer",
-          "gamersxgamers",
-          "t1"
+          "reject",
+          "collaboration",
+          "stream"
         ],
-        "verified_at": "2026-12-03T19:02:38+09:00",
-        "lastChecked": "2026-12-03T19:02:38+09:00",
+        "verified_at": "2026-12-04T19:06:53+09:00",
+        "lastChecked": "2026-12-04T19:06:53+09:00",
         "persons": [
-          "じゃすぱー",
-          "らいじん",
-          "しゃるる"
+          "天鬼ぷるる"
         ],
-        "start": "2026-12-13",
-        "allDay": true,
+        "start": "2026-12-05T19:00:00+09:00",
+        "allDay": false,
         "sourceUrls": [
-          "https://helloondo.com/event/t1-saga-osaka-2026/",
-          "https://x.com/gamersxgamers"
+          "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+          "https://www.twitch.tv/amakipururu"
         ],
-        "url": "https://helloondo.com/event/t1-saga-osaka-2026/",
+        "url": "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
         "confidence": "high",
         "status": "confirmed",
-        "notes": "げまげま公式アカウント（2026-12-02告知）が、じゃすぱー・らいじん・しゃるるのT1 SAGA:OSAKA出演日を12月13日と案内し、T1と対戦すると発表。主催ONDO公式ページでイベント名、会場（インテックス大阪）、開催日（12月12・13日）を確認。メンバー出演の開始時刻は未公表のため日付のみ登録。"
+        "notes": "ギャツビー ムービングラバーシリーズの紹介と特別企画を行うコラボ記念生配信。REJECT公式告知で2026年12月5日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-reject-amaki-pururu-levata-collab-stream-20270109",
+        "title": "天鬼ぷるる Levätä（レバタ）コラボ記念生配信",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "streamer",
+          "reject",
+          "collaboration",
+          "stream"
+        ],
+        "verified_at": "2026-12-04T19:06:53+09:00",
+        "lastChecked": "2026-12-04T19:06:53+09:00",
+        "persons": [
+          "天鬼ぷるる"
+        ],
+        "start": "2027-01-09T19:00:00+09:00",
+        "allDay": false,
+        "sourceUrls": [
+          "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+          "https://www.twitch.tv/amakipururu"
+        ],
+        "url": "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "レバタのリラクゼーション体験をテーマにしたコラボ記念生配信。REJECT公式告知で2027年1月9日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
       }
     }
   ]
