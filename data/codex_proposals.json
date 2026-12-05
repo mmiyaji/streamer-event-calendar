@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T19:06:53+09:00",
+  "generated_at": "2026-12-05T19:04:51+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-reject-amaki-pururu-gatsby-collab-stream-20261205",
-        "title": "天鬼ぷるる ギャツビー ムービングラバー コラボ記念生配信",
+        "id": "streamer-reject-vtuber-fanmeeting-2026",
+        "title": "REJECT VTuber Fanmeeting 2026",
         "category": "streamer",
-        "type": "stream",
+        "type": "offline_event",
         "game": null,
         "priority": "normal",
         "source": "official",
@@ -17,59 +17,40 @@
         "tags": [
           "streamer",
           "reject",
-          "collaboration",
-          "stream"
+          "vtuber",
+          "fanmeeting",
+          "offline_event"
         ],
-        "verified_at": "2026-12-04T19:06:53+09:00",
-        "lastChecked": "2026-12-04T19:06:53+09:00",
+        "verified_at": "2026-12-05T19:04:51+09:00",
+        "lastChecked": "2026-12-05T19:04:51+09:00",
         "persons": [
-          "天鬼ぷるる"
+          "天鬼ぷるる",
+          "dtto.",
+          "巫神こん",
+          "玉餅かずよ",
+          "折咲もしゅ",
+          "ろぜっくぴん",
+          "かしわねこ",
+          "秋雪こはく",
+          "とおこ",
+          "乾伸一郎",
+          "白熊つらら",
+          "鴉羽そら",
+          "花前ハル",
+          "ラクシャーナ",
+          "カプラ・リブラス",
+          "ズズ"
         ],
-        "start": "2026-12-05T19:00:00+09:00",
+        "start": "2026-12-18T12:00:00+09:00",
+        "end": "2026-12-18T19:00:00+09:00",
         "allDay": false,
         "sourceUrls": [
-          "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
-          "https://www.twitch.tv/amakipururu"
+          "https://reject.jp/2026/10/01/20261001/"
         ],
-        "url": "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
+        "url": "https://reject.jp/2026/10/01/20261001/",
         "confidence": "high",
         "status": "confirmed",
-        "notes": "ギャツビー ムービングラバーシリーズの紹介と特別企画を行うコラボ記念生配信。REJECT公式告知で2026年12月5日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "streamer-reject-amaki-pururu-levata-collab-stream-20270109",
-        "title": "天鬼ぷるる Levätä（レバタ）コラボ記念生配信",
-        "category": "streamer",
-        "type": "stream",
-        "game": null,
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "streamer",
-          "reject",
-          "collaboration",
-          "stream"
-        ],
-        "verified_at": "2026-12-04T19:06:53+09:00",
-        "lastChecked": "2026-12-04T19:06:53+09:00",
-        "persons": [
-          "天鬼ぷるる"
-        ],
-        "start": "2027-01-09T19:00:00+09:00",
-        "allDay": false,
-        "sourceUrls": [
-          "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
-          "https://www.twitch.tv/amakipururu"
-        ],
-        "url": "https://reject.jp/2026/12/04/mandom-gatsby-levata-vtuber-collab/",
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "レバタのリラクゼーション体験をテーマにしたコラボ記念生配信。REJECT公式告知で2027年1月9日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
+        "notes": "REJECT公式告知で12月18日開催、所属VTuber15名とMCズズの出演、丸の内ピカデリー（トークショー）・朝日スクエア（1on1グリーティング）を確認。Group Aはトーク13:00–14:30・グリーティング16:00–19:00、Group Bはグリーティング12:00–15:00・トーク16:30–18:00。"
       }
     }
   ]
