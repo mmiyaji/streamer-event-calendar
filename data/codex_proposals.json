@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T19:04:51+09:00",
+  "generated_at": "2026-12-05T19:06:01+09:00",
   "changes": [
     {
       "operation": "upsert",
@@ -21,8 +21,8 @@
           "fanmeeting",
           "offline_event"
         ],
-        "verified_at": "2026-12-05T19:04:51+09:00",
-        "lastChecked": "2026-12-05T19:04:51+09:00",
+        "verified_at": "2026-12-05T19:06:01+09:00",
+        "lastChecked": "2026-12-05T19:06:01+09:00",
         "persons": [
           "天鬼ぷるる",
           "dtto.",
