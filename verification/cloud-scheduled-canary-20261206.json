@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "purpose": "Cloud-only scheduled write verification; no calendar data",
+  "synthetic": true,
+  "publish": false,
+  "run_timestamp_utc": "2026-12-05T18:02:13.542Z"
+}
