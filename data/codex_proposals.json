@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T19:06:01+09:00",
+  "changes": [
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-reject-vtuber-fanmeeting-2026",
+        "title": "REJECT VTuber Fanmeeting 2026",
+        "category": "streamer",
+        "type": "offline_event",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "streamer",
+          "reject",
+          "vtuber",
+          "fanmeeting",
+          "offline_event"
+        ],
+        "verified_at": "2026-12-05T19:06:01+09:00",
+        "lastChecked": "2026-12-05T19:06:01+09:00",
+        "persons": [
+          "天鬼ぷるる",
+          "dtto.",
+          "巫神こん",
+          "玉餅かずよ",
+          "折咲もしゅ",
+          "ろぜっくぴん",
+          "かしわねこ",
+          "秋雪こはく",
+          "とおこ",
+          "乾伸一郎",
+          "白熊つらら",
+          "鴉羽そら",
+          "花前ハル",
+          "ラクシャーナ",
+          "カプラ・リブラス",
+          "ズズ"
+        ],
+        "start": "2026-12-18T12:00:00+09:00",
+        "end": "2026-12-18T19:00:00+09:00",
+        "allDay": false,
+        "sourceUrls": [
+          "https://reject.jp/2026/10/01/20261001/"
+        ],
+        "url": "https://reject.jp/2026/10/01/20261001/",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "REJECT公式告知で12月18日開催、所属VTuber15名とMCズズの出演、丸の内ピカデリー（トークショー）・朝日スクエア（1on1グリーティング）を確認。Group Aはトーク13:00–14:30・グリーティング16:00–19:00、Group Bはグリーティング12:00–15:00・トーク16:30–18:00。"
+      }
+    }
+  ]
+}
