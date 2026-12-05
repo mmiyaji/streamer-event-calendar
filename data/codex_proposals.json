@@ -1,56 +1,131 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T19:06:01+09:00",
+  "generated_at": "2026-12-06T07:00:42+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-reject-vtuber-fanmeeting-2026",
-        "title": "REJECT VTuber Fanmeeting 2026",
-        "category": "streamer",
-        "type": "offline_event",
-        "game": null,
+        "id": "sf6-jisutage-cup-20261206",
+        "title": "じすたげCUP ストリートファイター6女性限定トーナメント",
+        "start": "2026-12-06T14:00:00+09:00",
+        "allDay": false,
+        "category": "sf6",
+        "game": "sf6",
+        "type": "qualifier",
         "priority": "normal",
+        "tags": [
+          "sf6",
+          "qualifier",
+          "queen-cup"
+        ],
+        "status": "confirmed",
+        "confidence": "high",
         "source": "official",
         "official": true,
         "region": "jp",
-        "tags": [
-          "streamer",
-          "reject",
-          "vtuber",
-          "fanmeeting",
-          "offline_event"
-        ],
-        "verified_at": "2026-12-05T19:06:01+09:00",
-        "lastChecked": "2026-12-05T19:06:01+09:00",
-        "persons": [
-          "天鬼ぷるる",
-          "dtto.",
-          "巫神こん",
-          "玉餅かずよ",
-          "折咲もしゅ",
-          "ろぜっくぴん",
-          "かしわねこ",
-          "秋雪こはく",
-          "とおこ",
-          "乾伸一郎",
-          "白熊つらら",
-          "鴉羽そら",
-          "花前ハル",
-          "ラクシャーナ",
-          "カプラ・リブラス",
-          "ズズ"
-        ],
-        "start": "2026-12-18T12:00:00+09:00",
-        "end": "2026-12-18T19:00:00+09:00",
-        "allDay": false,
+        "persons": [],
+        "verified_at": "2026-12-06T07:00:42+09:00",
+        "lastChecked": "2026-12-06T07:00:42+09:00",
         "sourceUrls": [
-          "https://reject.jp/2026/10/01/20261001/"
+          "https://tonamel.com/competition/AXlTO",
+          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
         ],
-        "url": "https://reject.jp/2026/10/01/20261001/",
-        "confidence": "high",
+        "url": "https://tonamel.com/competition/AXlTO",
+        "notes": "主催者のエントリーページに12月6日14:00開始、TOP8の配信は18:00からと記載。曜日表記に誤記があるが、カプコンの公式発表で12月6日（日）開催・優勝者の女王杯（仮）出場枠を確認。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "sf6-capcom-queen-cup-final-qualifier-20270214",
+        "title": "ストリートファイター6 女王杯（仮）最終予選",
+        "start": "2027-02-14",
+        "allDay": true,
+        "category": "sf6",
+        "game": "sf6",
+        "type": "qualifier",
+        "priority": "major",
+        "tags": [
+          "sf6",
+          "capcom",
+          "queen-cup",
+          "qualifier"
+        ],
         "status": "confirmed",
-        "notes": "REJECT公式告知で12月18日開催、所属VTuber15名とMCズズの出演、丸の内ピカデリー（トークショー）・朝日スクエア（1on1グリーティング）を確認。Group Aはトーク13:00–14:30・グリーティング16:00–19:00、Group Bはグリーティング12:00–15:00・トーク16:30–18:00。"
+        "confidence": "high",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "persons": [],
+        "verified_at": "2026-12-06T07:00:42+09:00",
+        "lastChecked": "2026-12-06T07:00:42+09:00",
+        "sourceUrls": [
+          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+        ],
+        "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+        "notes": "カプコンの公式発表で2027年2月14日の最終予選を確認。開始時刻は未発表。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "sf6-capcom-queen-cup-final-20270322",
+        "title": "ストリートファイター6 女王杯（仮）決勝大会",
+        "start": "2027-03-22",
+        "allDay": true,
+        "category": "sf6",
+        "game": "sf6",
+        "type": "tournament",
+        "priority": "major",
+        "tags": [
+          "sf6",
+          "capcom",
+          "queen-cup"
+        ],
+        "status": "confirmed",
+        "confidence": "high",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "persons": [],
+        "verified_at": "2026-12-06T07:00:42+09:00",
+        "lastChecked": "2026-12-06T07:00:42+09:00",
+        "sourceUrls": [
+          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+        ],
+        "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+        "notes": "カプコンの公式発表で2027年3月22日のオフライン決勝を確認。正式名称と開始時刻は未発表。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "pokemon30-pokemon-kids-anniversary-20261228",
+        "title": "ポケモンキッズ ポケモン30周年記念編 発売",
+        "start": "2026-12-28",
+        "allDay": true,
+        "category": "pokemon",
+        "game": "pokemon",
+        "type": "offline_event",
+        "priority": "normal",
+        "tags": [
+          "pokemon",
+          "30th",
+          "goods"
+        ],
+        "status": "confirmed",
+        "confidence": "high",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "persons": [],
+        "verified_at": "2026-12-06T07:00:42+09:00",
+        "lastChecked": "2026-12-06T07:00:42+09:00",
+        "sourceUrls": [
+          "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
+        ],
+        "url": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html",
+        "notes": "バンダイ公式でポケモン30周年記念の食玩が2026年12月28日発売と確認。店頭の取扱開始日は店舗により異なる。"
       }
     }
   ]
