@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:00:42+09:00",
+  "generated_at": "2026-12-06T02:18:57.863Z",
   "changes": [
     {
       "operation": "upsert",
