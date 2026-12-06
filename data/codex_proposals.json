@@ -1,15 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:20:19.209Z",
+  "generated_at": "2026-12-06T11:20:46.806+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "なるお"
+        ],
         "id": "sf6-jisutage-cup-20261206",
         "title": "じすたげCUP ストリートファイター6女性限定トーナメント",
         "start": "2026-12-06T14:00:00+09:00",
         "allDay": false,
-        "category": "sf6",
+        "category": "streamer",
         "game": "sf6",
         "type": "qualifier",
         "priority": "normal",
@@ -18,114 +23,19 @@
           "qualifier",
           "queen-cup"
         ],
-        "status": "confirmed",
-        "confidence": "high",
         "source": "official",
         "official": true,
         "region": "jp",
-        "persons": [],
-        "verified_at": "2026-12-06T07:00:42+09:00",
-        "lastChecked": "2026-12-06T07:00:42+09:00",
+        "verified_at": "2026-12-06T11:20:46.806+09:00",
+        "lastChecked": "2026-12-06T11:20:46.806+09:00",
         "sourceUrls": [
           "https://tonamel.com/competition/AXlTO",
-          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+          "https://x.com/G_STAR_Gaming/status/2125152448381923621",
+          "https://www.youtube.com/@GSTARGaming1018"
         ],
         "url": "https://tonamel.com/competition/AXlTO",
-        "notes": "主催者のエントリーページに12月6日14:00開始、TOP8の配信は18:00からと記載。曜日表記に誤記があるが、カプコンの公式発表で12月6日（日）開催・優勝者の女王杯（仮）出場枠を確認。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-capcom-queen-cup-final-qualifier-20270214",
-        "title": "ストリートファイター6 女王杯（仮）最終予選",
-        "start": "2027-02-14",
-        "allDay": true,
-        "category": "sf6",
-        "game": "sf6",
-        "type": "qualifier",
-        "priority": "major",
-        "tags": [
-          "sf6",
-          "capcom",
-          "queen-cup",
-          "qualifier"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "persons": [],
-        "verified_at": "2026-12-06T07:00:42+09:00",
-        "lastChecked": "2026-12-06T07:00:42+09:00",
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
-        ],
-        "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
-        "notes": "カプコンの公式発表で2027年2月14日の最終予選を確認。開始時刻は未発表。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-capcom-queen-cup-final-20270322",
-        "title": "ストリートファイター6 女王杯（仮）決勝大会",
-        "start": "2027-03-22",
-        "allDay": true,
-        "category": "sf6",
-        "game": "sf6",
-        "type": "tournament",
-        "priority": "major",
-        "tags": [
-          "sf6",
-          "capcom",
-          "queen-cup"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "persons": [],
-        "verified_at": "2026-12-06T07:00:42+09:00",
-        "lastChecked": "2026-12-06T07:00:42+09:00",
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
-        ],
-        "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
-        "notes": "カプコンの公式発表で2027年3月22日のオフライン決勝を確認。正式名称と開始時刻は未発表。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "pokemon30-pokemon-kids-anniversary-20261228",
-        "title": "ポケモンキッズ ポケモン30周年記念編 発売",
-        "start": "2026-12-28",
-        "allDay": true,
-        "category": "pokemon",
-        "game": "pokemon",
-        "type": "offline_event",
-        "priority": "normal",
-        "tags": [
-          "pokemon",
-          "30th",
-          "goods"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "persons": [],
-        "verified_at": "2026-12-06T07:00:42+09:00",
-        "lastChecked": "2026-12-06T07:00:42+09:00",
-        "sourceUrls": [
-          "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
-        ],
-        "url": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html",
-        "notes": "バンダイ公式でポケモン30周年記念の食玩が2026年12月28日発売と確認。店頭の取扱開始日は店舗により異なる。"
+        "notes": "12月6日（日）14:00大会開始。TOP8以降は18:00から主催者のYouTubeで配信（いずれも日本時間）。実況：アール、解説：なるお、MC：倉持由香。優勝者には女王杯（仮）出場枠。"
       }
     }
   ]
