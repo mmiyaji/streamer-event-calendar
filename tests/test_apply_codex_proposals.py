@@ -93,6 +93,49 @@ class ApplyCodexTests(unittest.TestCase):
         self.assertEqual(count, 1)
         self.assertEqual(result[0]["status"], "cancelled")
 
+    def test_cancellation_keeps_ics_identity_time_and_feed_membership(self):
+        today = dt.date(2026, 12, 6)
+        checked = "2026-12-06T12:00:00+09:00"
+        confirmed = event("streamer-ics-cancellation-fixture")
+        confirmed.update(start="2026-12-06T14:00:00+09:00", allDay=False,
+                         verified_at=checked, lastChecked=checked)
+        cancelled = dict(confirmed, status="cancelled")
+        changes = {"schema_version": 1, "generated_at": checked,
+                   "changes": [{"operation": "cancel", "event": cancelled}]}
+        overlay_events, count = mod.apply(changes, [confirmed], {}, today)
+        self.assertEqual(count, 1)
+
+        uid = "UID:streamer-ics-cancellation-fixture@streamer-event-calendar"
+        with tempfile.TemporaryDirectory(prefix="calendar-ics-cancel-") as folder:
+            root = Path(folder)
+            overlay = root / "overlay.json"
+            dist = root / "dist"
+            overlay.write_text(json.dumps(overlay_events, ensure_ascii=False), encoding="utf-8")
+            with patch.object(mod.build, "CODEX_SYNCED_EVENTS_PATH", overlay), patch.object(mod.build, "DIST_DIR", dist):
+                mod.build.main()
+
+            published = json.loads((dist / "events.json").read_text(encoding="utf-8"))
+            matched = [item for item in published if item["id"] == confirmed["id"]]
+            self.assertEqual(len(matched), 1)
+            self.assertEqual(matched[0]["status"], "cancelled")
+            for feed in ("calendar.ics", "streamers.ics", "sf6.ics", "pokemon.ics", "shadowverse-wb.ics"):
+                with self.subTest(feed=feed):
+                    content = (dist / feed).read_bytes().decode("utf-8")
+                    lines = content.replace("\r\n ", "").replace("\r\n\t", "")
+                    blocks = [
+                        block.split("\r\n")
+                        for block in lines.split("BEGIN:VEVENT\r\n")[1:]
+                    ]
+                    actual = [block for block in blocks if uid in block]
+                    if feed in ("pokemon.ics", "shadowverse-wb.ics"):
+                        self.assertEqual(actual, [])
+                        continue
+                    self.assertEqual(len(actual), 1)
+                    self.assertEqual(actual[0].count(uid), 1)
+                    self.assertIn("DTSTART:20261206T050000Z", actual[0])
+                    self.assertIn("STATUS:CANCELLED", actual[0])
+                    self.assertNotIn("STATUS:CONFIRMED", actual[0])
+
     def test_http_source_rejected(self):
         e = event()
         e["sourceUrls"] = ["http://example.org/unsafe"]
