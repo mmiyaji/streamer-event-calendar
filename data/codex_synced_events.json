@@ -2439,6 +2439,9 @@
     "notes": "レバタのリラクゼーション体験をテーマにしたコラボ記念生配信。REJECT公式告知で2027年1月9日19:00開始、配信先Twitch（天鬼ぷるる）を確認。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "sf6-tokyo-esports-festa-2027",
     "title": "東京eスポーツフェスタ2027「TOPANGAチャリティーカップ」",
     "category": "sf6",
@@ -2453,20 +2456,52 @@
       "tokyo-esports-festa",
       "topanga-charity-cup"
     ],
-    "verified_at": "2026-11-15T07:02:28+09:00",
-    "lastChecked": "2026-11-15T07:02:28+09:00",
-    "persons": [],
+    "verified_at": "2026-12-06T19:00:47+09:00",
+    "lastChecked": "2026-12-06T19:00:47+09:00",
     "start": "2027-01-23",
     "end": "2027-01-25",
     "allDay": true,
     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111234",
     "sourceUrls": [
       "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111234",
-      "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261112_08_02"
+      "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261112_08_02",
+      "https://topanga.co.jp/charitycup16/",
+      "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261130_17_01",
+      "https://www.youtube.com/c/TOPANGA_OFFICIAL",
+      "https://www.twitch.tv/topangatv"
     ],
-    "confidence": "high",
+    "notes": "2027年1月23日（土）・24日（日）は各10:00開始予定（日本時間）。東京国際フォーラム、予選ホールB7・決勝ホールE。5人1組、ダブルエリミネーション、FT1/BO1。東京都の案内によると、1月24日のストリートファイター6枠は実況「アール」、解説「ハメコ。」。両日の公式配信先はTOPANGAのYouTubeおよびTOPANGAtvのTwitch。決勝枠と配信単独の開始時刻は未確認のため、カレンダーは両日の終日表示を維持。",
+    "location": "東京国際フォーラム（ホールB7・ホールE）"
+  },
+  {
     "status": "confirmed",
-    "notes": "東京都の2026年11月12日発表および別紙2で確認。東京eスポーツフェスタ2027内の「TOPANGAチャリティーカップ」として実施。大会日程は2027年1月23日（土）〜24日（日）、5人1組のチーム戦でダブルエリミネーション、FT1/BO1形式。会場は東京国際フォーラム。開始時刻は未発表のため終日扱い。エントリー期間は大会開始日時として扱っていない。"
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-valkyrie-cup-5-20270211",
+    "title": "【予選】第5回 ワルキューレ杯",
+    "start": "2027-02-11",
+    "allDay": true,
+    "category": "sf6",
+    "game": "sf6",
+    "type": "qualifier",
+    "priority": "normal",
+    "location": "Red Bull Gaming Sphere Tokyo",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "qualifier",
+      "queen-cup"
+    ],
+    "verified_at": "2026-12-06T19:00:47+09:00",
+    "lastChecked": "2026-12-06T19:00:47+09:00",
+    "sourceUrls": [
+      "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+      "https://x.com/valkyrie_cup/status/2123661445259034902"
+    ],
+    "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+    "notes": "2027年2月11日（木・祝）に開催。会場は主催者告知のRed Bull Gaming Sphere Tokyo。カプコンによると優勝者は同社の確認を経て女王杯（仮）の特別出場枠の対象。開始時刻・配信は未発表。2月14日の最終予選とは別大会。"
   },
   {
     "status": "confirmed",
