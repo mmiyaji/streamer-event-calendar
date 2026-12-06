@@ -7,19 +7,32 @@ on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize]
+    paths: [data/codex_proposals.json]
 
 permissions:
   contents: write
   pull-requests: write
   actions: write
 
-concurrency:
-  group: codex-calendar-sync
-  cancel-in-progress: false
-
 jobs:
   sync:
-    if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: codex-calendar-sync
+      cancel-in-progress: false
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'pull_request_target' || (
+        vars.ENABLE_CALENDAR_PROPOSAL_PR_TRIGGER == 'true' &&
+        vars.CALENDAR_PROPOSAL_PR_NUMBER == format('{0}', github.event.number) &&
+        github.event.pull_request.state == 'open' &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.base.repo.full_name == github.repository &&
+        github.event.pull_request.head.ref == 'codex/calendar-updates' &&
+        github.event.pull_request.base.ref == 'main'
+      ))
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -32,11 +45,35 @@ jobs:
           python-version: '3.12'
       - name: Run validation unit tests
         run: python -m unittest discover -s tests -v
+      - name: Verify the current proposal PR identity
+        if: github.event_name == 'pull_request_target'
+        id: proposal-event
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROPOSAL_PR_NUMBER: ${{ vars.CALENDAR_PROPOSAL_PR_NUMBER }}
+        run: |
+          set -euo pipefail
+          [[ "$PROPOSAL_PR_NUMBER" =~ ^[1-9][0-9]*$ ]]
+          live="$(mktemp)"
+          trap 'rm -f "$live"' EXIT
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$PROPOSAL_PR_NUMBER" > "$live"
+          head="$(python scripts/check_calendar_proposal_pr.py "$PROPOSAL_PR_NUMBER" "$GITHUB_EVENT_PATH" "$live")"
+          printf 'head=%s\n' "$head" >> "$GITHUB_OUTPUT"
       - name: Read only JSON from the untrusted Codex branch
+        env:
+          EXPECTED_HEAD: ${{ steps.proposal-event.outputs.head }}
         run: |
           git fetch --no-tags origin '+refs/heads/codex/calendar-updates:refs/remotes/origin/codex/calendar-updates'
-          git show origin/codex/calendar-updates:data/codex_proposals.json > /tmp/codex_proposals.json
-          test "$(wc -c < /tmp/codex_proposals.json)" -le 256000
+          fetched="$(git rev-parse origin/codex/calendar-updates)"
+          if [ "$GITHUB_EVENT_NAME" = 'pull_request_target' ]; then
+            test -n "$EXPECTED_HEAD" && test "$fetched" = "$EXPECTED_HEAD" || exit 1
+            test "$(git diff --name-only HEAD..."$fetched")" = 'data/codex_proposals.json' || exit 1
+          fi
+          read -r mode kind oid path < <(git ls-tree "$fetched" -- data/codex_proposals.json)
+          test "$mode" = '100644' && test "$kind" = 'blob' && test "$path" = 'data/codex_proposals.json' || exit 1
+          size="$(git cat-file -s "$oid")"
+          test "$size" -le 256000 || exit 1
+          git cat-file blob "$oid" > /tmp/codex_proposals.json
       - name: Validate changes and test calendar build
         id: validate
         run: |
@@ -50,12 +87,12 @@ jobs:
             cp data/codex_synced_events.json /tmp/codex_synced_events.json
           fi
       - name: Open or refresh a data-only PR (never push directly to main)
-        if: steps.validate.outputs.changed == 'true'
+        if: steps.validate.outputs.changed == 'true' && (github.event_name != 'pull_request_target' || vars.CALENDAR_PROPOSAL_PR_PUBLISH == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/refresh_calendar_pr.sh /tmp/codex_synced_events.json
       - name: Merge validated data
-        if: steps.validate.outputs.changed == 'true' && vars.ENABLE_CALENDAR_AUTO_MERGE == 'true'
+        if: steps.validate.outputs.changed == 'true' && (github.event_name != 'pull_request_target' || vars.CALENDAR_PROPOSAL_PR_PUBLISH == 'true') && vars.ENABLE_CALENDAR_AUTO_MERGE == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -84,7 +121,7 @@ jobs:
           cmp /tmp/codex_synced_events.json /tmp/pr-validated-events.json
           gh pr merge "$PR" --squash --match-head-commit "$HEAD_SHA"
       - name: Recover any missing publication of main
-        if: ${{ !cancelled() && vars.ENABLE_CALENDAR_AUTO_MERGE == 'true' }}
+        if: ${{ !cancelled() && vars.ENABLE_CALENDAR_AUTO_MERGE == 'true' && (github.event_name != 'pull_request_target' || vars.CALENDAR_PROPOSAL_PR_PUBLISH == 'true') }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/reconcile_calendar_pages.sh
