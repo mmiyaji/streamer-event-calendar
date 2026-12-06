@@ -1,76 +1,69 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:00:47+09:00",
+  "generated_at": "2026-12-07T06:57:49+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "sf6-valkyrie-cup-5-20270211",
-        "title": "【予選】第5回 ワルキューレ杯",
-        "start": "2027-02-11",
-        "allDay": true,
-        "category": "sf6",
-        "game": "sf6",
-        "type": "qualifier",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
         "priority": "normal",
-        "persons": [],
-        "location": "Red Bull Gaming Sphere Tokyo",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "sf6",
-          "qualifier",
-          "queen-cup"
+          "pokemon",
+          "30th",
+          "goods"
         ],
-        "verified_at": "2026-12-06T19:00:47+09:00",
-        "lastChecked": "2026-12-06T19:00:47+09:00",
-        "status": "confirmed",
+        "persons": [],
+        "allDay": true,
         "confidence": "high",
+        "status": "confirmed",
+        "id": "pokemon30-moncolle-tsuzuku-pikachu-20261205",
+        "title": "【グッズ】ポケモン30周年 モンコレ「つづくピカチュウ」発売",
+        "start": "2026-12-05",
         "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
-          "https://x.com/valkyrie_cup/status/2123661445259034902"
+          "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/",
+          "https://www.pokemon.co.jp/api/goods/index/"
         ],
-        "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
-        "notes": "2027年2月11日（木・祝）に開催。会場は主催者告知のRed Bull Gaming Sphere Tokyo。カプコンによると優勝者は同社の確認を経て女王杯（仮）の特別出場枠の対象。開始時刻・配信は未発表。2月14日の最終予選とは別大会。"
+        "notes": "タカラトミー公式の商品ページに12月5日発売と記載。ポケモン公式の12月4日付グッズ一覧で30周年記念商品と確認。「Pokémon Timeless Adventure : CONTINUE」の店頭発売とは別商品。",
+        "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/",
+        "verified_at": "2026-12-07T06:57:49+09:00",
+        "lastChecked": "2026-12-07T06:57:49+09:00"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "sf6-tokyo-esports-festa-2027",
-        "title": "東京eスポーツフェスタ2027「TOPANGAチャリティーカップ」",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "major",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
+        "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "sf6",
-          "tokyo-esports-festa",
-          "topanga-charity-cup"
+          "pokemon",
+          "30th",
+          "goods"
         ],
-        "verified_at": "2026-12-06T19:00:47+09:00",
-        "lastChecked": "2026-12-06T19:00:47+09:00",
         "persons": [],
-        "start": "2027-01-23",
-        "end": "2027-01-25",
         "allDay": true,
-        "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111234",
-        "sourceUrls": [
-          "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111234",
-          "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261112_08_02",
-          "https://topanga.co.jp/charitycup16/",
-          "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261130_17_01",
-          "https://www.youtube.com/c/TOPANGA_OFFICIAL",
-          "https://www.twitch.tv/topangatv"
-        ],
         "confidence": "high",
         "status": "confirmed",
-        "notes": "2027年1月23日（土）・24日（日）は各10:00開始予定（日本時間）。東京国際フォーラム、予選ホールB7・決勝ホールE。5人1組、ダブルエリミネーション、FT1/BO1。東京都の案内によると、1月24日のストリートファイター6枠は実況「アール」、解説「ハメコ。」。両日の公式配信先はTOPANGAのYouTubeおよびTOPANGAtvのTwitch。決勝枠と配信単独の開始時刻は未確認のため、カレンダーは両日の終日表示を維持。",
-        "location": "東京国際フォーラム（ホールB7・ホールE）"
+        "id": "pokemon30-pokemon-kids-special-vol4-20261207",
+        "title": "【グッズ】ポケモンキッズ 30周年スペシャルvol.4編 発売",
+        "start": "2026-12-07",
+        "sourceUrls": [
+          "https://www.bandai.co.jp/candy/products/2026/4570117932410000.html",
+          "https://www.pokemon.co.jp/api/goods/index/"
+        ],
+        "notes": "バンダイ キャンディ公式の商品ページに2026年12月7日発売と記載。ポケモン公式の12月4日付グッズ一覧にも掲載。12月28日発売の別商品「ポケモン30周年記念編」とは商品番号が異なる。",
+        "url": "https://www.bandai.co.jp/candy/products/2026/4570117932410000.html",
+        "verified_at": "2026-12-07T06:57:49+09:00",
+        "lastChecked": "2026-12-07T06:57:49+09:00"
       }
     }
   ]
