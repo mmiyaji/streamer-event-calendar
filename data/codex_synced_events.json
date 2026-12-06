@@ -1748,12 +1748,14 @@
   {
     "status": "confirmed",
     "confidence": "high",
-    "persons": [],
+    "persons": [
+      "なるお"
+    ],
     "id": "sf6-jisutage-cup-20261206",
     "title": "じすたげCUP ストリートファイター6女性限定トーナメント",
     "start": "2026-12-06T14:00:00+09:00",
     "allDay": false,
-    "category": "sf6",
+    "category": "streamer",
     "game": "sf6",
     "type": "qualifier",
     "priority": "normal",
@@ -1765,14 +1767,16 @@
     "source": "official",
     "official": true,
     "region": "jp",
-    "verified_at": "2026-12-06T07:00:42+09:00",
-    "lastChecked": "2026-12-06T07:00:42+09:00",
+    "verified_at": "2026-12-06T11:20:46.806+09:00",
+    "lastChecked": "2026-12-06T11:20:46.806+09:00",
     "sourceUrls": [
       "https://tonamel.com/competition/AXlTO",
-      "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+      "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+      "https://x.com/G_STAR_Gaming/status/2125152448381923621",
+      "https://www.youtube.com/@GSTARGaming1018"
     ],
     "url": "https://tonamel.com/competition/AXlTO",
-    "notes": "主催者のエントリーページに12月6日14:00開始、TOP8の配信は18:00からと記載。曜日表記に誤記があるが、カプコンの公式発表で12月6日（日）開催・優勝者の女王杯（仮）出場枠を確認。"
+    "notes": "12月6日（日）14:00大会開始。TOP8以降は18:00から主催者のYouTubeで配信（いずれも日本時間）。実況：アール、解説：なるお、MC：倉持由香。優勝者には女王杯（仮）出場枠。"
   },
   {
     "id": "svwb-world-grand-prix-2026-day1",
