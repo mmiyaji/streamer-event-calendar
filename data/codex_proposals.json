@@ -1,41 +1,76 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:20:46.806+09:00",
+  "generated_at": "2026-12-06T19:00:47+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "なるお"
-        ],
-        "id": "sf6-jisutage-cup-20261206",
-        "title": "じすたげCUP ストリートファイター6女性限定トーナメント",
-        "start": "2026-12-06T14:00:00+09:00",
-        "allDay": false,
-        "category": "streamer",
+        "id": "sf6-valkyrie-cup-5-20270211",
+        "title": "【予選】第5回 ワルキューレ杯",
+        "start": "2027-02-11",
+        "allDay": true,
+        "category": "sf6",
         "game": "sf6",
         "type": "qualifier",
         "priority": "normal",
+        "persons": [],
+        "location": "Red Bull Gaming Sphere Tokyo",
+        "source": "official",
+        "official": true,
+        "region": "jp",
         "tags": [
           "sf6",
           "qualifier",
           "queen-cup"
         ],
+        "verified_at": "2026-12-06T19:00:47+09:00",
+        "lastChecked": "2026-12-06T19:00:47+09:00",
+        "status": "confirmed",
+        "confidence": "high",
+        "sourceUrls": [
+          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+          "https://x.com/valkyrie_cup/status/2123661445259034902"
+        ],
+        "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+        "notes": "2027年2月11日（木・祝）に開催。会場は主催者告知のRed Bull Gaming Sphere Tokyo。カプコンによると優勝者は同社の確認を経て女王杯（仮）の特別出場枠の対象。開始時刻・配信は未発表。2月14日の最終予選とは別大会。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "sf6-tokyo-esports-festa-2027",
+        "title": "東京eスポーツフェスタ2027「TOPANGAチャリティーカップ」",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
-        "verified_at": "2026-12-06T11:20:46.806+09:00",
-        "lastChecked": "2026-12-06T11:20:46.806+09:00",
-        "sourceUrls": [
-          "https://tonamel.com/competition/AXlTO",
-          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
-          "https://x.com/G_STAR_Gaming/status/2125152448381923621",
-          "https://www.youtube.com/@GSTARGaming1018"
+        "tags": [
+          "sf6",
+          "tokyo-esports-festa",
+          "topanga-charity-cup"
         ],
-        "url": "https://tonamel.com/competition/AXlTO",
-        "notes": "12月6日（日）14:00大会開始。TOP8以降は18:00から主催者のYouTubeで配信（いずれも日本時間）。実況：アール、解説：なるお、MC：倉持由香。優勝者には女王杯（仮）出場枠。"
+        "verified_at": "2026-12-06T19:00:47+09:00",
+        "lastChecked": "2026-12-06T19:00:47+09:00",
+        "persons": [],
+        "start": "2027-01-23",
+        "end": "2027-01-25",
+        "allDay": true,
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111234",
+        "sourceUrls": [
+          "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111234",
+          "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261112_08_02",
+          "https://topanga.co.jp/charitycup16/",
+          "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261130_17_01",
+          "https://www.youtube.com/c/TOPANGA_OFFICIAL",
+          "https://www.twitch.tv/topangatv"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "2027年1月23日（土）・24日（日）は各10:00開始予定（日本時間）。東京国際フォーラム、予選ホールB7・決勝ホールE。5人1組、ダブルエリミネーション、FT1/BO1。東京都の案内によると、1月24日のストリートファイター6枠は実況「アール」、解説「ハメコ。」。両日の公式配信先はTOPANGAのYouTubeおよびTOPANGAtvのTwitch。決勝枠と配信単独の開始時刻は未確認のため、カレンダーは両日の終日表示を維持。",
+        "location": "東京国際フォーラム（ホールB7・ホールE）"
       }
     }
   ]
