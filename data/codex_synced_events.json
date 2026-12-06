@@ -1746,6 +1746,35 @@
     "notes": "Cygames運営のGirls Battle Fes公式ページで開催日・会場を確認。女性限定の大型大会Season 4の東京予選で、同会場のShadowverse Japan Wildcard Qualifier 2026と併催。参加受付は2026年11月15日で終了。大会開始時刻は確認できないため終日予定で登録。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-jisutage-cup-20261206",
+    "title": "じすたげCUP ストリートファイター6女性限定トーナメント",
+    "start": "2026-12-06T14:00:00+09:00",
+    "allDay": false,
+    "category": "sf6",
+    "game": "sf6",
+    "type": "qualifier",
+    "priority": "normal",
+    "tags": [
+      "sf6",
+      "qualifier",
+      "queen-cup"
+    ],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-06T07:00:42+09:00",
+    "lastChecked": "2026-12-06T07:00:42+09:00",
+    "sourceUrls": [
+      "https://tonamel.com/competition/AXlTO",
+      "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+    ],
+    "url": "https://tonamel.com/competition/AXlTO",
+    "notes": "主催者のエントリーページに12月6日14:00開始、TOP8の配信は18:00からと記載。曜日表記に誤記があるが、カプコンの公式発表で12月6日（日）開催・優勝者の女王杯（仮）出場枠を確認。"
+  },
+  {
     "id": "svwb-world-grand-prix-2026-day1",
     "title": "Shadowverse World Grand Prix 2026 Day 1",
     "category": "shadowverse_wb",
@@ -2312,6 +2341,34 @@
     "notes": "2026年12月28日から2027年1月15日まで開催。12月31日から1月4日は休業。加藤純一プロデュースメニューを公式告知で確認。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "pokemon30-pokemon-kids-anniversary-20261228",
+    "title": "ポケモンキッズ ポケモン30周年記念編 発売",
+    "start": "2026-12-28",
+    "allDay": true,
+    "category": "pokemon",
+    "game": "pokemon",
+    "type": "offline_event",
+    "priority": "normal",
+    "tags": [
+      "pokemon",
+      "30th",
+      "goods"
+    ],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-06T07:00:42+09:00",
+    "lastChecked": "2026-12-06T07:00:42+09:00",
+    "sourceUrls": [
+      "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
+    ],
+    "url": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html",
+    "notes": "バンダイ公式でポケモン30周年記念の食玩が2026年12月28日発売と確認。店頭の取扱開始日は店舗により異なる。"
+  },
+  {
     "id": "streamer-zuzu-block-20270109",
     "title": "ズズ お笑いネタ単独ライブ「BLOCK」",
     "category": "streamer",
@@ -2410,6 +2467,35 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "id": "sf6-capcom-queen-cup-final-qualifier-20270214",
+    "title": "ストリートファイター6 女王杯（仮）最終予選",
+    "start": "2027-02-14",
+    "allDay": true,
+    "category": "sf6",
+    "game": "sf6",
+    "type": "qualifier",
+    "priority": "major",
+    "tags": [
+      "sf6",
+      "capcom",
+      "queen-cup",
+      "qualifier"
+    ],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-06T07:00:42+09:00",
+    "lastChecked": "2026-12-06T07:00:42+09:00",
+    "sourceUrls": [
+      "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+    ],
+    "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+    "notes": "カプコンの公式発表で2027年2月14日の最終予選を確認。開始時刻は未発表。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "天鬼ぷるる",
       "dtto.",
@@ -2444,5 +2530,33 @@
     "start": "2027-02-22T18:00:00+09:00",
     "url": "https://reject.jp/2026/11/27/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E6%89%80%E5%B1%9Evtuber6%E5%90%8D%E3%81%8C%E5%87%BA%E6%BC%94%E3%81%99%E3%82%8B3d%E3%83%A9%E3%82%A4%E3%83%96-r/",
     "id": "streamer-reject-fes-vol1-shine-as-one-20270222"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-capcom-queen-cup-final-20270322",
+    "title": "ストリートファイター6 女王杯（仮）決勝大会",
+    "start": "2027-03-22",
+    "allDay": true,
+    "category": "sf6",
+    "game": "sf6",
+    "type": "tournament",
+    "priority": "major",
+    "tags": [
+      "sf6",
+      "capcom",
+      "queen-cup"
+    ],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-06T07:00:42+09:00",
+    "lastChecked": "2026-12-06T07:00:42+09:00",
+    "sourceUrls": [
+      "https://prtimes.jp/main/html/rd/p/000006174.000013450.html"
+    ],
+    "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
+    "notes": "カプコンの公式発表で2027年3月22日のオフライン決勝を確認。正式名称と開始時刻は未発表。"
   }
 ]
