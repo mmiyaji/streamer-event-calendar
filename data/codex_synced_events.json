@@ -1529,6 +1529,35 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon",
+      "30th",
+      "goods"
+    ],
+    "allDay": true,
+    "id": "pokemon30-moncolle-tsuzuku-pikachu-20261205",
+    "title": "【グッズ】ポケモン30周年 モンコレ「つづくピカチュウ」発売",
+    "start": "2026-12-05",
+    "sourceUrls": [
+      "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/",
+      "https://www.pokemon.co.jp/api/goods/index/"
+    ],
+    "notes": "タカラトミー公式の商品ページに12月5日発売と記載。ポケモン公式の12月4日付グッズ一覧で30周年記念商品と確認。「Pokémon Timeless Adventure : CONTINUE」の店頭発売とは別商品。",
+    "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/",
+    "verified_at": "2026-12-07T06:57:49+09:00",
+    "lastChecked": "2026-12-07T06:57:49+09:00"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "pokemon30-timeless-adventure-continue-store-20261205",
     "title": "【グッズ】ポケモン30周年 Pokémon Timeless Adventure : CONTINUE 店頭発売",
     "category": "pokemon",
@@ -1777,6 +1806,35 @@
     ],
     "url": "https://tonamel.com/competition/AXlTO",
     "notes": "12月6日（日）14:00大会開始。TOP8以降は18:00から主催者のYouTubeで配信（いずれも日本時間）。実況：アール、解説：なるお、MC：倉持由香。優勝者には女王杯（仮）出場枠。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon",
+      "30th",
+      "goods"
+    ],
+    "allDay": true,
+    "id": "pokemon30-pokemon-kids-special-vol4-20261207",
+    "title": "【グッズ】ポケモンキッズ 30周年スペシャルvol.4編 発売",
+    "start": "2026-12-07",
+    "sourceUrls": [
+      "https://www.bandai.co.jp/candy/products/2026/4570117932410000.html",
+      "https://www.pokemon.co.jp/api/goods/index/"
+    ],
+    "notes": "バンダイ キャンディ公式の商品ページに2026年12月7日発売と記載。ポケモン公式の12月4日付グッズ一覧にも掲載。12月28日発売の別商品「ポケモン30周年記念編」とは商品番号が異なる。",
+    "url": "https://www.bandai.co.jp/candy/products/2026/4570117932410000.html",
+    "verified_at": "2026-12-07T06:57:49+09:00",
+    "lastChecked": "2026-12-07T06:57:49+09:00"
   },
   {
     "id": "svwb-world-grand-prix-2026-day1",
