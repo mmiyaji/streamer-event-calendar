@@ -1,185 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T18:58:19+09:00",
+  "generated_at": "2026-12-08T07:02:58+09:00",
   "changes": [
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "svwb-world-grand-prix-2026-day1",
-        "title": "Shadowverse World Grand Prix 2026 Day 1",
-        "category": "shadowverse_wb",
-        "type": "tournament",
-        "game": "shadowverse_wb",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "global",
-        "tags": [
-          "wgp-2026",
-          "official"
-        ],
-        "verified_at": "2026-12-07T18:58:19+09:00",
-        "lastChecked": "2026-12-07T18:58:19+09:00",
-        "persons": [],
-        "start": "2026-12-10",
-        "allDay": true,
-        "location": "都内スタジオ",
-        "sourceUrls": [
-          "https://wgp.shadowverse-wb.com/ja/2026/",
-          "https://murashgaming.co.jp/news/shadowverse_006/"
-        ],
-        "url": "https://wgp.shadowverse-wb.com/ja/2026/",
-        "status": "confirmed",
-        "confidence": "high",
-        "notes": "Cygames公式WGP 2026特設サイトで開催日・会場を確認。スイスドロー7回戦とプレーオフ最大2回戦。開始時刻未発表。 東京Japan Wildcard Qualifierで優勝したglory（MURASH GAMING）のDay 1出場が確定。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-sfl-japan-2026-division-s-round-10",
-        "title": "ストリートファイターリーグ JAPAN 2026 Division S 第10節",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sfl",
-          "pro-league",
-          "division-s",
-          "round-10",
-          "regular-season"
-        ],
-        "verified_at": "2026-12-07T18:58:19+09:00",
-        "persons": [],
-        "start": "2026-12-08T18:40:00+09:00",
-        "end": "2026-12-08T22:40:00+09:00",
-        "allDay": false,
-        "location": "オンライン配信",
-        "url": "https://www.youtube.com/watch?v=73ZeHFxhUhI",
-        "sourceUrls": [
-          "https://sf.esports.capcom.com/sfl2026/schedule/",
-          "https://prtimes.jp/main/html/rd/p/000005954.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000005902.000013450.html",
-          "https://www.youtube.com/watch?v=73ZeHFxhUhI",
-          "https://prtimes.jp/main/html/rd/p/000006206.000013450.html"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "lastChecked": "2026-12-07T18:58:19+09:00",
-        "notes": "最新の公式案内では18:40より配信開始。配信時間は約3〜4時間の予定のため、終了時刻は便宜上22:40として登録。進行により変動する可能性あり。 CAPCOM Fighters JPの第10節公式配信を掲載。18:40 JSTはウォームアップ開始。"
-      }
-    },
     {
       "operation": "upsert",
       "event": {
         "status": "confirmed",
         "confidence": "high",
         "persons": [
-          "なるお"
+          "じゃすぱー",
+          "らいじん",
+          "しゃるる",
+          "k4sen",
+          "yutapon"
         ],
-        "id": "sf6-jisutage-cup-20261206",
-        "title": "じすたげCUP ストリートファイター6女性限定トーナメント",
-        "start": "2026-12-06T14:00:00+09:00",
-        "allDay": false,
+        "id": "streamer-gamersxgamers-t1-saga-osaka-20261213",
+        "title": "T1 SAGA:OSAKA げまげま出演",
         "category": "streamer",
-        "game": "sf6",
-        "type": "qualifier",
-        "priority": "normal",
-        "tags": [
-          "sf6",
-          "qualifier",
-          "queen-cup"
-        ],
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "verified_at": "2026-12-07T18:58:19+09:00",
-        "lastChecked": "2026-12-07T18:58:19+09:00",
-        "sourceUrls": [
-          "https://tonamel.com/competition/AXlTO",
-          "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
-          "https://x.com/G_STAR_Gaming/status/2125152448381923621",
-          "https://www.youtube.com/@GSTARGaming1018",
-          "https://www.youtube.com/watch?v=IcbHjH1YmdY"
-        ],
-        "url": "https://www.youtube.com/watch?v=IcbHjH1YmdY",
-        "notes": "12月6日（日）14:00大会開始。TOP8以降は18:00から主催者のYouTubeで配信（いずれも日本時間）。実況：アール、解説：なるお、MC：倉持由香。優勝者には女王杯（仮）出場枠。 G-STAR Gaming公式YouTubeのTOP8配信アーカイブを追加。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-nasef-japan-high-school-2026-individual-final",
-        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 個人部門「極リーグ」 全国決勝",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "normal",
+        "type": "offline_event",
+        "game": "lol",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "sf6",
-          "nasef",
-          "national-final"
+          "lol",
+          "streamer",
+          "gamersxgamers",
+          "t1"
         ],
-        "verified_at": "2026-12-07T18:58:19+09:00",
-        "lastChecked": "2026-12-07T18:58:19+09:00",
-        "persons": [],
-        "start": "2026-12-12T11:00:00+09:00",
-        "end": "2026-12-12T16:00:00+09:00",
-        "allDay": false,
-        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
+        "verified_at": "2026-12-08T07:02:58+09:00",
+        "lastChecked": "2026-12-08T07:02:58+09:00",
+        "start": "2026-12-13",
+        "allDay": true,
         "sourceUrls": [
-          "https://www.nasef-nhec.jp/news/2026/12/233/",
-          "https://www.nasef-nhec.jp/news/2026/12/257/",
-          "https://www.youtube.com/@NASEFJP_nhec",
-          "https://www.twitch.tv/nasefjp_nhec"
+          "https://helloondo.com/event/t1-saga-osaka-2026/",
+          "https://x.com/gamersxgamers",
+          "https://newscast.jp/news/7217351",
+          "https://www.pref.osaka.lg.jp/moyo/o070080/000045.html"
         ],
-        "url": "https://www.youtube.com/@NASEFJP_nhec",
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "主催者発表で12日11:00開演、16:00終了予定（JST）。公式YouTubeとTwitchで無料配信。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-nasef-japan-high-school-2026-team-final",
-        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 団体部門 全国決勝",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sf6",
-          "nasef",
-          "national-final"
-        ],
-        "verified_at": "2026-12-07T18:58:19+09:00",
-        "lastChecked": "2026-12-07T18:58:19+09:00",
-        "persons": [],
-        "start": "2026-12-13T11:00:00+09:00",
-        "end": "2026-12-13T16:00:00+09:00",
-        "allDay": false,
-        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
-        "sourceUrls": [
-          "https://www.nasef-nhec.jp/news/2026/12/233/",
-          "https://www.nasef-nhec.jp/news/2026/12/257/",
-          "https://www.youtube.com/@NASEFJP_nhec",
-          "https://www.twitch.tv/nasefjp_nhec"
-        ],
-        "url": "https://www.youtube.com/@NASEFJP_nhec",
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "主催者発表で13日11:00開演、16:00終了予定（JST）。公式YouTubeとTwitchで無料配信。"
+        "url": "https://helloondo.com/event/t1-saga-osaka-2026/",
+        "notes": "げまげま公式がじゃすぱー・らいじん・しゃるるの12月13日出演を告知。主催ONDO・T1の公式特設サイトと主催者発表で、k4sen・yutaponを加えた5人が同日のステージでT1とのミックスマッチに参加することを確認。会場はインテックス大阪。ミックスマッチ自体の開始時刻は未公表。",
+        "location": "インテックス大阪"
       }
     }
   ]
