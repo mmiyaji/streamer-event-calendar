@@ -2091,7 +2091,9 @@
     "persons": [
       "じゃすぱー",
       "らいじん",
-      "しゃるる"
+      "しゃるる",
+      "k4sen",
+      "yutapon"
     ],
     "id": "streamer-gamersxgamers-t1-saga-osaka-20261213",
     "title": "T1 SAGA:OSAKA げまげま出演",
@@ -2108,16 +2110,19 @@
       "gamersxgamers",
       "t1"
     ],
-    "verified_at": "2026-12-03T19:02:38+09:00",
-    "lastChecked": "2026-12-03T19:02:38+09:00",
+    "verified_at": "2026-12-08T07:02:58+09:00",
+    "lastChecked": "2026-12-08T07:02:58+09:00",
     "start": "2026-12-13",
     "allDay": true,
     "sourceUrls": [
       "https://helloondo.com/event/t1-saga-osaka-2026/",
-      "https://x.com/gamersxgamers"
+      "https://x.com/gamersxgamers",
+      "https://newscast.jp/news/7217351",
+      "https://www.pref.osaka.lg.jp/moyo/o070080/000045.html"
     ],
     "url": "https://helloondo.com/event/t1-saga-osaka-2026/",
-    "notes": "げまげま公式アカウント（2026-12-02告知）が、じゃすぱー・らいじん・しゃるるのT1 SAGA:OSAKA出演日を12月13日と案内し、T1と対戦すると発表。主催ONDO公式ページでイベント名、会場（インテックス大阪）、開催日（12月12・13日）を確認。メンバー出演の開始時刻は未公表のため日付のみ登録。"
+    "notes": "げまげま公式がじゃすぱー・らいじん・しゃるるの12月13日出演を告知。主催ONDO・T1の公式特設サイトと主催者発表で、k4sen・yutaponを加えた5人が同日のステージでT1とのミックスマッチに参加することを確認。会場はインテックス大阪。ミックスマッチ自体の開始時刻は未公表。",
+    "location": "インテックス大阪"
   },
   {
     "status": "confirmed",
