@@ -1906,6 +1906,35 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "id": "sf6-topanga-championship-futures-u22-2026-main-day2",
+    "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 本戦 Day 2",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "topanga",
+      "u22"
+    ],
+    "verified_at": "2026-12-08T18:59:36+09:00",
+    "lastChecked": "2026-12-08T18:59:36+09:00",
+    "start": "2026-12-10T18:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://topanga.co.jp/topanga-championship-futures/",
+      "https://cellorb.jp/news/2026/12/04/1056/"
+    ],
+    "url": "https://topanga.co.jp/topanga-championship-futures/",
+    "notes": "22歳以下の選手によるオンライン本戦。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "sf6-gunma-league-2026-qualifier",
     "title": "GUNMA LEAGUE 2026 ストリートファイター6部門 予選",
     "category": "sf6",
@@ -2189,6 +2218,35 @@
     "notes": "主催者発表で13日11:00開演、16:00終了予定（JST）。公式YouTubeとTwitchで無料配信。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-topanga-championship-futures-u22-2026-main-day3",
+    "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 本戦 Day 3",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "topanga",
+      "u22"
+    ],
+    "verified_at": "2026-12-08T18:59:36+09:00",
+    "lastChecked": "2026-12-08T18:59:36+09:00",
+    "start": "2026-12-14T18:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://topanga.co.jp/topanga-championship-futures/",
+      "https://cellorb.jp/news/2026/12/04/1056/"
+    ],
+    "url": "https://topanga.co.jp/topanga-championship-futures/",
+    "notes": "22歳以下の選手によるオンライン本戦。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+  },
+  {
     "category": "streamer",
     "type": "offline_event",
     "game": null,
@@ -2414,6 +2472,35 @@
     "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。",
     "verified_at": "2026-11-13T07:04:57.675987+09:00",
     "lastChecked": "2026-11-13T07:04:57.675987+09:00"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-topanga-championship-futures-u22-2026-final",
+    "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 決勝",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "topanga",
+      "u22"
+    ],
+    "verified_at": "2026-12-08T18:59:36+09:00",
+    "lastChecked": "2026-12-08T18:59:36+09:00",
+    "start": "2026-12-21T18:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://topanga.co.jp/topanga-championship-futures/",
+      "https://cellorb.jp/news/2026/12/04/1056/"
+    ],
+    "url": "https://topanga.co.jp/topanga-championship-futures/",
+    "notes": "3人の決勝トーナメント。優勝者には次回TOPANGA CHAMPIONSHIP出場権。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
   },
   {
     "category": "streamer",
