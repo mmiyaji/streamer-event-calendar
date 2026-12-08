@@ -1,47 +1,81 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:02:58+09:00",
+  "generated_at": "2026-12-08T13:08:40+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
         "status": "confirmed",
         "confidence": "high",
-        "persons": [
-          "じゃすぱー",
-          "らいじん",
-          "しゃるる",
-          "k4sen",
-          "yutapon"
-        ],
-        "id": "streamer-gamersxgamers-t1-saga-osaka-20261213",
-        "title": "T1 SAGA:OSAKA げまげま出演",
-        "category": "streamer",
-        "type": "offline_event",
-        "game": "lol",
+        "persons": [],
+        "id": "sf6-sfl-japan-2026-division-s-round-10",
+        "title": "ストリートファイターリーグ JAPAN 2026 Division S 第10節",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "lol",
-          "streamer",
-          "gamersxgamers",
-          "t1"
+          "sfl",
+          "pro-league",
+          "division-s",
+          "round-10",
+          "regular-season"
         ],
-        "verified_at": "2026-12-08T07:02:58+09:00",
-        "lastChecked": "2026-12-08T07:02:58+09:00",
-        "start": "2026-12-13",
-        "allDay": true,
+        "verified_at": "2026-12-08T13:08:40+09:00",
+        "start": "2026-12-08T18:40:00+09:00",
+        "end": "2026-12-08T22:40:00+09:00",
+        "allDay": false,
+        "location": "オンライン配信",
+        "url": "https://www.youtube.com/watch?v=73ZeHFxhUhI",
         "sourceUrls": [
-          "https://helloondo.com/event/t1-saga-osaka-2026/",
-          "https://x.com/gamersxgamers",
-          "https://newscast.jp/news/7217351",
-          "https://www.pref.osaka.lg.jp/moyo/o070080/000045.html"
+          "https://sf.esports.capcom.com/sfl2026/schedule/",
+          "https://prtimes.jp/main/html/rd/p/000005954.000013450.html",
+          "https://prtimes.jp/main/html/rd/p/000005902.000013450.html",
+          "https://www.youtube.com/watch?v=73ZeHFxhUhI",
+          "https://prtimes.jp/main/html/rd/p/000006206.000013450.html"
         ],
-        "url": "https://helloondo.com/event/t1-saga-osaka-2026/",
-        "notes": "げまげま公式がじゃすぱー・らいじん・しゃるるの12月13日出演を告知。主催ONDO・T1の公式特設サイトと主催者発表で、k4sen・yutaponを加えた5人が同日のステージでT1とのミックスマッチに参加することを確認。会場はインテックス大阪。ミックスマッチ自体の開始時刻は未公表。",
-        "location": "インテックス大阪"
+        "lastChecked": "2026-12-08T13:08:40+09:00",
+        "notes": "最新の公式案内では18:40より配信開始。配信時間は約3〜4時間の予定のため、終了時刻は便宜上22:40として登録。進行により変動する可能性あり。 CAPCOM Fighters JPの第10節公式配信を掲載。18:40 JSTはウォームアップ開始。 対戦順：①Crazy Raccoon vs 広島 TEAM iXA、②FUKUSHIMA IBUSHIGIN vs Saishunkan Sol 熊本、③ZETA DIVISION Geekly vs KADOKAWA FAV gaming。各カードの開始時刻は未発表。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "sf6-sfl-japan-2026-grand-final",
+        "title": "ストリートファイターリーグ JAPAN 2026 グランドファイナル",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "sfl",
+          "street-fighter-league",
+          "japan",
+          "grand-final",
+          "offline",
+          "official-event"
+        ],
+        "verified_at": "2026-12-08T13:08:40+09:00",
+        "persons": [],
+        "start": "2027-02-23",
+        "end": "2027-02-24",
+        "allDay": true,
+        "location": "東京ビッグサイト 南ホール3・4",
+        "url": "https://prtimes.jp/main/html/rd/p/000006065.000013450.html",
+        "sourceUrls": [
+          "https://prtimes.jp/main/html/rd/p/000006065.000013450.html",
+          "https://prtimes.jp/main/html/rd/p/000006155.000013450.html"
+        ],
+        "status": "confirmed",
+        "confidence": "high",
+        "lastChecked": "2026-12-08T13:08:40+09:00",
+        "notes": "2月23日（火・祝）開催。現地観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。オンライン視聴チケットは別で、同告知では詳細未発表。試合開始・終了時刻は確認できていないため、終日予定を維持。"
       }
     }
   ]
