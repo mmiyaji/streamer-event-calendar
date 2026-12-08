@@ -1890,17 +1890,19 @@
       "wgp-2026",
       "official"
     ],
-    "verified_at": "2026-12-07T18:58:19+09:00",
-    "lastChecked": "2026-12-07T18:58:19+09:00",
+    "verified_at": "2026-12-09T07:08:35+09:00",
+    "lastChecked": "2026-12-09T07:08:35+09:00",
     "start": "2026-12-10",
     "allDay": true,
     "location": "都内スタジオ",
     "sourceUrls": [
       "https://wgp.shadowverse-wb.com/ja/2026/",
-      "https://murashgaming.co.jp/news/shadowverse_006/"
+      "https://murashgaming.co.jp/news/shadowverse_006/",
+      "https://wgp.shadowverse-wb.com/ja/2026/livestreams/",
+      "https://www.youtube.com/live/j3vguJNRKas"
     ],
     "url": "https://wgp.shadowverse-wb.com/ja/2026/",
-    "notes": "Cygames公式WGP 2026特設サイトで開催日・会場を確認。スイスドロー7回戦とプレーオフ最大2回戦。開始時刻未発表。 東京Japan Wildcard Qualifierで優勝したglory（MURASH GAMING）のDay 1出場が確定。"
+    "notes": "Cygames公式WGP 2026特設サイトで開催日・会場を確認。スイスドロー7回戦とプレーオフ最大2回戦。開始時刻未発表。 東京Japan Wildcard Qualifierで優勝したglory（MURASH GAMING）のDay 1出場が確定。 公式ミラーは6回戦目から、16:30頃開始予定。本配信の開始時刻とは別。"
   },
   {
     "status": "confirmed",
@@ -1962,36 +1964,6 @@
     "notes": "群馬県eスポーツ・クリエイティブ推進課の2026年11月18日付発表で確認。第6回GUNMA LEAGUE（群馬県企業等対抗社会人eスポーツリーグ）のストリートファイター6部門予選を2026年12月12日にGUNMA eSPORTSで開催。参加対象は国内に本社・支店等を持つ企業、団体、学校、自治体（1チーム2人以上）。開始時刻は未発表。申込期限は11月23日（終了済）。決勝は2027年2月28日にオープンハウスアリーナ太田 メインステージで開催予定。"
   },
   {
-    "id": "sf6-zenkoku-todofuken-2026-exhibition",
-    "title": "全国都道府県対抗eスポーツ選手権2026 SF6東西対抗エキシビション",
-    "category": "sf6",
-    "type": "tournament",
-    "game": "sf6",
-    "priority": "major",
-    "source": "official",
-    "official": true,
-    "region": "jp",
-    "tags": [
-      "sf6",
-      "jesu",
-      "zenkoku-todofuken-2026",
-      "exhibition"
-    ],
-    "verified_at": "2026-11-15T07:02:28+09:00",
-    "lastChecked": "2026-11-15T07:02:28+09:00",
-    "persons": [],
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "allDay": true,
-    "url": "https://prtimes.jp/a/?c=39144&f=d39144-230-d18dce1b340bc001bd5ee21b2eb11e03.pdf&r=230",
-    "sourceUrls": [
-      "https://prtimes.jp/a/?c=39144&f=d39144-230-d18dce1b340bc001bd5ee21b2eb11e03.pdf&r=230"
-    ],
-    "confidence": "high",
-    "status": "confirmed",
-    "notes": "JESUの2026年11月5日発表で、全国都道府県対抗eスポーツ選手権2026のストリートファイター6エキシビションを確認。東日本代表4チームと西日本代表4チームの東西対抗団体戦。大会全体の日程は12月12日（土）・13日（日）。SF6試合の個別日・時刻は未公表のため、2日間の開催範囲を終日で記載。"
-  },
-  {
     "id": "svwb-world-grand-prix-2026-grand-finals",
     "title": "Shadowverse World Grand Prix 2026 Grand Finals",
     "category": "shadowverse_wb",
@@ -2018,6 +1990,45 @@
     "status": "confirmed",
     "confidence": "high",
     "notes": "Cygames公式WGP 2026特設サイトで開催日・会場を確認。公式記載は開催日・開場時間10:00（チケット購入者は9:30入場可）。試合開始時刻との区別が不明なため終日登録。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "もこう",
+      "おにや",
+      "みゃこ",
+      "RaMu",
+      "ふらんしすこ",
+      "Era53",
+      "Spicies",
+      "Rob"
+    ],
+    "category": "streamer",
+    "type": "stream",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "allDay": false,
+    "id": "streamer-mokou-wgp-2026-watch-party-20261212",
+    "title": "もこう出演：Shadowverse WGP 2026 Grand Finals ウォッチパーティー",
+    "game": "shadowverse_wb",
+    "start": "2026-12-12T10:30:00+09:00",
+    "location": "パシフィコ横浜 展示ホールA・B／オンライン",
+    "tags": [
+      "wgp-2026",
+      "watch-party",
+      "mokou"
+    ],
+    "sourceUrls": [
+      "https://wgp.shadowverse-wb.com/ja/2026/livestreams/",
+      "https://youtube.com/live/hj9qRZVM-BQ"
+    ],
+    "url": "https://youtube.com/live/hj9qRZVM-BQ",
+    "notes": "Cygames公式配信情報で出演者と10:30頃の配信開始予定を確認。決勝大会の本配信とは別枠。",
+    "verified_at": "2026-12-09T07:08:35+09:00",
+    "lastChecked": "2026-12-09T07:08:35+09:00"
   },
   {
     "status": "confirmed",
@@ -2051,6 +2062,37 @@
     ],
     "url": "https://www.youtube.com/@NASEFJP_nhec",
     "notes": "主催者発表で12日11:00開演、16:00終了予定（JST）。公式YouTubeとTwitchで無料配信。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-zenkoku-todofuken-2026-exhibition",
+    "title": "全国都道府県対抗eスポーツ選手権2026 SF6東西対抗エキシビション",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "jesu",
+      "zenkoku-todofuken-2026",
+      "exhibition"
+    ],
+    "verified_at": "2026-12-09T07:08:35+09:00",
+    "lastChecked": "2026-12-09T07:08:35+09:00",
+    "start": "2026-12-12T13:00:00+09:00",
+    "allDay": false,
+    "url": "https://www.youtube.com/live/kPucg3CYRrY",
+    "sourceUrls": [
+      "https://jesu.or.jp/2026online/#schedule",
+      "https://www.youtube.com/live/kPucg3CYRrY",
+      "https://prtimes.jp/a/?c=39144&f=d39144-230-d18dce1b340bc001bd5ee21b2eb11e03.pdf&r=230"
+    ],
+    "notes": "JESU公式の配信タイムテーブルで、親子大会東西対抗戦は12月12日13:00開始と確認。東西各4チームのエキシビション。配信ページは同日の大会共通枠。SF6の終了時刻は未確認。"
   },
   {
     "id": "streamer-niconico-20th-special-20261212",
@@ -2501,6 +2543,48 @@
     ],
     "url": "https://topanga.co.jp/topanga-championship-futures/",
     "notes": "3人の決勝トーナメント。優勝者には次回TOPANGA CHAMPIONSHIP出場権。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "あっさりしょこ",
+      "柏木べるくら",
+      "ちくのぼ",
+      "フルコン",
+      "towaco",
+      "ふぁんきぃ",
+      "めーや",
+      "ヒラ",
+      "トシゾー",
+      "まお",
+      "とりっぴぃ"
+    ],
+    "category": "streamer",
+    "type": "stream",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "allDay": false,
+    "id": "streamer-bpf-fulltowa-bbq-watch-party-20261223",
+    "title": "フルトワ×BPF 食材争奪すごろくバトル ウォッチパーティー",
+    "start": "2026-12-23T19:00:00+09:00",
+    "location": "mellow-fan（有料配信）",
+    "tags": [
+      "bpf",
+      "fulltowa",
+      "watch-party"
+    ],
+    "sourceUrls": [
+      "https://www.mellow-fan.com/ppv/fulltowa-BPF-BBQ1",
+      "https://x.com/fulltowa/status/2127719366624248017"
+    ],
+    "url": "https://www.mellow-fan.com/ppv/fulltowa-BPF-BBQ1",
+    "notes": "フルトワ公式の配信・チケットページで出演者と12月23日19:00を確認。フルトワとBPFの2チャンネルで同時に行う有料ウォッチパーティーを1件で掲載。12月24日の本編再公開は別枠のため登録しない。",
+    "verified_at": "2026-12-09T07:08:35+09:00",
+    "lastChecked": "2026-12-09T07:08:35+09:00",
+    "game": null
   },
   {
     "category": "streamer",
