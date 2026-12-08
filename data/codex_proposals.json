@@ -1,76 +1,88 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:59:36+09:00",
+  "generated_at": "2026-12-09T07:08:35+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "sf6-topanga-championship-futures-u22-2026-main-day2",
-        "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 本戦 Day 2",
-        "category": "sf6",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "svwb-world-grand-prix-2026-day1",
+        "title": "Shadowverse World Grand Prix 2026 Day 1",
+        "category": "shadowverse_wb",
         "type": "tournament",
-        "game": "sf6",
+        "game": "shadowverse_wb",
         "priority": "major",
         "source": "official",
         "official": true,
-        "region": "jp",
+        "region": "global",
         "tags": [
-          "sf6",
-          "topanga",
-          "u22"
+          "wgp-2026",
+          "official"
         ],
-        "verified_at": "2026-12-08T18:59:36+09:00",
-        "lastChecked": "2026-12-08T18:59:36+09:00",
-        "persons": [],
-        "start": "2026-12-10T18:00:00+09:00",
-        "allDay": false,
+        "verified_at": "2026-12-09T07:08:35+09:00",
+        "lastChecked": "2026-12-09T07:08:35+09:00",
+        "start": "2026-12-10",
+        "allDay": true,
+        "location": "都内スタジオ",
         "sourceUrls": [
-          "https://topanga.co.jp/topanga-championship-futures/",
-          "https://cellorb.jp/news/2026/12/04/1056/"
+          "https://wgp.shadowverse-wb.com/ja/2026/",
+          "https://murashgaming.co.jp/news/shadowverse_006/",
+          "https://wgp.shadowverse-wb.com/ja/2026/livestreams/",
+          "https://www.youtube.com/live/j3vguJNRKas"
         ],
-        "url": "https://topanga.co.jp/topanga-championship-futures/",
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "22歳以下の選手によるオンライン本戦。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+        "url": "https://wgp.shadowverse-wb.com/ja/2026/",
+        "notes": "Cygames公式WGP 2026特設サイトで開催日・会場を確認。スイスドロー7回戦とプレーオフ最大2回戦。開始時刻未発表。 東京Japan Wildcard Qualifierで優勝したglory（MURASH GAMING）のDay 1出場が確定。 公式ミラーは6回戦目から、16:30頃開始予定。本配信の開始時刻とは別。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "sf6-topanga-championship-futures-u22-2026-main-day3",
-        "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 本戦 Day 3",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
+        "category": "streamer",
+        "type": "stream",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
-        "tags": [
-          "sf6",
-          "topanga",
-          "u22"
-        ],
-        "verified_at": "2026-12-08T18:59:36+09:00",
-        "lastChecked": "2026-12-08T18:59:36+09:00",
-        "persons": [],
-        "start": "2026-12-14T18:00:00+09:00",
         "allDay": false,
-        "sourceUrls": [
-          "https://topanga.co.jp/topanga-championship-futures/",
-          "https://cellorb.jp/news/2026/12/04/1056/"
-        ],
-        "url": "https://topanga.co.jp/topanga-championship-futures/",
         "confidence": "high",
         "status": "confirmed",
-        "notes": "22歳以下の選手によるオンライン本戦。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+        "id": "streamer-mokou-wgp-2026-watch-party-20261212",
+        "title": "もこう出演：Shadowverse WGP 2026 Grand Finals ウォッチパーティー",
+        "game": "shadowverse_wb",
+        "start": "2026-12-12T10:30:00+09:00",
+        "location": "パシフィコ横浜 展示ホールA・B／オンライン",
+        "tags": [
+          "wgp-2026",
+          "watch-party",
+          "mokou"
+        ],
+        "persons": [
+          "もこう",
+          "おにや",
+          "みゃこ",
+          "RaMu",
+          "ふらんしすこ",
+          "Era53",
+          "Spicies",
+          "Rob"
+        ],
+        "sourceUrls": [
+          "https://wgp.shadowverse-wb.com/ja/2026/livestreams/",
+          "https://youtube.com/live/hj9qRZVM-BQ"
+        ],
+        "url": "https://youtube.com/live/hj9qRZVM-BQ",
+        "notes": "Cygames公式配信情報で出演者と10:30頃の配信開始予定を確認。決勝大会の本配信とは別枠。",
+        "verified_at": "2026-12-09T07:08:35+09:00",
+        "lastChecked": "2026-12-09T07:08:35+09:00"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "sf6-topanga-championship-futures-u22-2026-final",
-        "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 決勝",
+        "id": "sf6-zenkoku-todofuken-2026-exhibition",
+        "title": "全国都道府県対抗eスポーツ選手権2026 SF6東西対抗エキシビション",
         "category": "sf6",
         "type": "tournament",
         "game": "sf6",
@@ -80,22 +92,69 @@
         "region": "jp",
         "tags": [
           "sf6",
-          "topanga",
-          "u22"
+          "jesu",
+          "zenkoku-todofuken-2026",
+          "exhibition"
         ],
-        "verified_at": "2026-12-08T18:59:36+09:00",
-        "lastChecked": "2026-12-08T18:59:36+09:00",
+        "verified_at": "2026-12-09T07:08:35+09:00",
+        "lastChecked": "2026-12-09T07:08:35+09:00",
         "persons": [],
-        "start": "2026-12-21T18:00:00+09:00",
+        "start": "2026-12-12T13:00:00+09:00",
         "allDay": false,
+        "url": "https://www.youtube.com/live/kPucg3CYRrY",
         "sourceUrls": [
-          "https://topanga.co.jp/topanga-championship-futures/",
-          "https://cellorb.jp/news/2026/12/04/1056/"
+          "https://jesu.or.jp/2026online/#schedule",
+          "https://www.youtube.com/live/kPucg3CYRrY",
+          "https://prtimes.jp/a/?c=39144&f=d39144-230-d18dce1b340bc001bd5ee21b2eb11e03.pdf&r=230"
         ],
-        "url": "https://topanga.co.jp/topanga-championship-futures/",
         "confidence": "high",
         "status": "confirmed",
-        "notes": "3人の決勝トーナメント。優勝者には次回TOPANGA CHAMPIONSHIP出場権。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+        "notes": "JESU公式の配信タイムテーブルで、親子大会東西対抗戦は12月12日13:00開始と確認。東西各4チームのエキシビション。配信ページは同日の大会共通枠。SF6の終了時刻は未確認。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "category": "streamer",
+        "type": "stream",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "allDay": false,
+        "confidence": "high",
+        "status": "confirmed",
+        "id": "streamer-bpf-fulltowa-bbq-watch-party-20261223",
+        "title": "フルトワ×BPF 食材争奪すごろくバトル ウォッチパーティー",
+        "start": "2026-12-23T19:00:00+09:00",
+        "location": "mellow-fan（有料配信）",
+        "tags": [
+          "bpf",
+          "fulltowa",
+          "watch-party"
+        ],
+        "persons": [
+          "あっさりしょこ",
+          "柏木べるくら",
+          "ちくのぼ",
+          "フルコン",
+          "towaco",
+          "ふぁんきぃ",
+          "めーや",
+          "ヒラ",
+          "トシゾー",
+          "まお",
+          "とりっぴぃ"
+        ],
+        "sourceUrls": [
+          "https://www.mellow-fan.com/ppv/fulltowa-BPF-BBQ1",
+          "https://x.com/fulltowa/status/2127719366624248017"
+        ],
+        "url": "https://www.mellow-fan.com/ppv/fulltowa-BPF-BBQ1",
+        "notes": "フルトワ公式の配信・チケットページで出演者と12月23日19:00を確認。フルトワとBPFの2チャンネルで同時に行う有料ウォッチパーティーを1件で掲載。12月24日の本編再公開は別枠のため登録しない。",
+        "verified_at": "2026-12-09T07:08:35+09:00",
+        "lastChecked": "2026-12-09T07:08:35+09:00",
+        "game": null
       }
     }
   ]
