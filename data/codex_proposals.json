@@ -1,235 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:02:04+09:00",
+  "generated_at": "2026-12-10T07:05:46+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "svwb-world-grand-prix-2026-day1",
-        "title": "Shadowverse World Grand Prix 2026 Day 1",
-        "category": "shadowverse_wb",
-        "type": "tournament",
-        "game": "shadowverse_wb",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "global",
-        "tags": [
-          "wgp-2026",
-          "official"
-        ],
-        "verified_at": "2026-12-09T19:02:04+09:00",
-        "lastChecked": "2026-12-09T19:02:04+09:00",
-        "start": "2026-12-10T10:00:00+09:00",
-        "allDay": false,
-        "location": "都内スタジオ",
-        "sourceUrls": [
-          "https://wgp.shadowverse-wb.com/ja/2026/",
-          "https://murashgaming.co.jp/news/shadowverse_006/",
-          "https://wgp.shadowverse-wb.com/ja/2026/livestreams/",
-          "https://www.youtube.com/live/j3vguJNRKas",
-          "https://www.youtube.com/@shadowverse_jp",
-          "https://x.com/shadowverse_jp/status/2130500180256432388",
-          "https://www.youtube.com/live/1KNTLMZNCk0"
-        ],
-        "url": "https://www.youtube.com/live/1KNTLMZNCk0",
-        "notes": "Cygames公式では本配信は10:00開始予定（日本時間）。スイスドロー7回戦とプレーオフ最大2回戦。東京Japan Wildcard Qualifier優勝のglory（MURASH GAMING）が出場。リグゼの公式ミラーは6回戦目から16:30頃開始予定で、本配信とは別。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "svwb-world-grand-prix-2026-grand-finals",
-        "title": "Shadowverse World Grand Prix 2026 Grand Finals",
-        "category": "shadowverse_wb",
-        "type": "tournament",
-        "game": "shadowverse_wb",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "global",
-        "tags": [
-          "wgp-2026",
-          "official"
-        ],
-        "verified_at": "2026-12-09T19:02:04+09:00",
-        "lastChecked": "2026-12-09T19:02:04+09:00",
-        "persons": [],
-        "start": "2026-12-12T10:30:00+09:00",
-        "allDay": false,
-        "location": "パシフィコ横浜 展示ホールA・B",
-        "sourceUrls": [
-          "https://wgp.shadowverse-wb.com/ja/2026/",
-          "https://wgp.shadowverse-wb.com/ja/2026/livestreams/",
-          "https://www.youtube.com/watch?v=sWBIgB74QRg"
-        ],
-        "url": "https://www.youtube.com/watch?v=sWBIgB74QRg",
-        "status": "confirmed",
-        "confidence": "high",
-        "notes": "Cygamesの公式本配信は10:30開始予定（日本時間）。会場の開場は10:00、観戦チケット購入者は9:30から入場可。ローテーション、BO5のシングルエリミネーション3回戦。もこうらのウォッチパーティーは別配信。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-sfl-japan-2026-division-f-round-10",
-        "title": "ストリートファイターリーグ JAPAN 2026 Division F 第10節",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sfl",
-          "pro-league",
-          "division-f",
-          "round-10",
-          "regular-season"
-        ],
-        "verified_at": "2026-12-09T19:02:04+09:00",
-        "persons": [],
-        "start": "2026-12-11T18:40:00+09:00",
-        "end": "2026-12-11T22:40:00+09:00",
-        "allDay": false,
-        "location": "オンライン配信",
-        "url": "https://www.youtube.com/watch?v=brg24VQO88U",
-        "sourceUrls": [
-          "https://sf.esports.capcom.com/sfl2026/schedule/",
-          "https://prtimes.jp/main/html/rd/p/000005954.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000005902.000013450.html",
-          "https://x.com/CAPCOM_eSports/status/2129138719319830730",
-          "https://www.youtube.com/watch?v=brg24VQO88U"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "lastChecked": "2026-12-09T19:02:04+09:00",
-        "notes": "YouTubeの公式配信枠は18:30、SFリーグのウォームアップは18:40開始予定（日本時間）。カプコンの発表で第1・第2試合の順番が変更。AWAY→HOMEの順に、第1試合 Good 8 Squad vs DetonatioN FocusMe、第2試合 VARREL vs RIDDLE ORDER、第3試合 名古屋NTPOJA vs REJECT。終了時刻は進行による目安。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "じゃすぱー",
-          "らいじん",
-          "しゃるる",
-          "k4sen",
-          "yutapon"
-        ],
-        "id": "streamer-gamersxgamers-t1-saga-osaka-20261213",
-        "title": "T1 SAGA:OSAKA げまげま出演",
+        "id": "streamer-kato-junichi-society-cup-2027-day1",
+        "title": "加藤純一ソサイチ最強杯 2027 Day 1（準決勝）",
         "category": "streamer",
-        "type": "offline_event",
-        "game": "lol",
+        "type": "tournament",
+        "game": null,
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "lol",
+          "society-football",
           "streamer",
-          "gamersxgamers",
-          "t1"
-        ],
-        "verified_at": "2026-12-09T19:02:04+09:00",
-        "lastChecked": "2026-12-09T19:02:04+09:00",
-        "start": "2026-12-13T13:15:00+09:00",
-        "allDay": false,
-        "sourceUrls": [
-          "https://helloondo.com/event/t1-saga-osaka-2026/",
-          "https://x.com/gamersxgamers",
-          "https://newscast.jp/news/7217351",
-          "https://www.pref.osaka.lg.jp/moyo/o070080/000045.html",
-          "https://www.sooplive.com/station/t1esports/post/214748829",
-          "https://stimg.sooplive.com/NORMAL_BBS/0/24566980/59321796722373259.jpeg",
-          "https://play.sooplive.com/t1esports"
-        ],
-        "url": "https://play.sooplive.com/t1esports",
-        "notes": "インテックス大阪5号館。じゃすぱー、らいじん、しゃるる、k4sen、yutaponがT1とのミックスマッチに出演。主催者の進行表では13:15開始、17:30からエンディング予定（日本時間）。T1公式SOOPはオープニングの13:00から配信予定。",
-        "location": "インテックス大阪"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-cpt-2026-ww-japan-regional-final",
-        "title": "【予選】CPT 2026 ワールドウォリアー日本 地域決勝",
-        "category": "sf6",
-        "type": "qualifier",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "cpt",
-          "world-warrior",
-          "japan",
-          "qualifier",
-          "regional-final",
           "offline"
         ],
-        "verified_at": "2026-12-09T19:02:04+09:00",
-        "persons": [],
-        "start": "2026-12-13T16:30:00+09:00",
-        "allDay": false,
-        "location": "esports Style UENO",
-        "url": "https://www.youtube.com/live/I8LxksAyblU",
-        "sourceUrls": [
-          "https://sf.esports.capcom.com/cpt/jp/schedule/?tab=2#japan",
-          "https://kakuge-checker.com/topic/view/09124/",
-          "https://prtimes.jp/main/html/rd/p/000005766.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000006210.000013450.html",
-          "https://www.youtube.com/live/I8LxksAyblU",
-          "https://www.twitch.tv/capcomfighters_jp"
+        "persons": [
+          "加藤純一"
         ],
+        "verified_at": "2026-12-10T07:05:46+09:00",
+        "lastChecked": "2026-12-10T07:05:46+09:00",
+        "start": "2027-01-23T13:45:00+09:00",
+        "allDay": false,
+        "location": "J-SOCIETY FOOTBALL PARK 多摩",
+        "sourceUrls": [
+          "https://j-society.com/saikyohai/",
+          "https://j-society.com/saikyohai/ticket.html",
+          "https://football7society.jp/blog/news/31994/",
+          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+        ],
+        "url": "https://j-society.com/saikyohai/",
         "status": "confirmed",
         "confidence": "high",
-        "lastChecked": "2026-12-09T19:02:04+09:00",
-        "notes": "カプコン発表の放送開始は16:30（日本時間）。YouTubeの配信枠は16:00に設定。Kawano、Fujimura、kincho、Jr.、Wabiichi、inaba、zabutonn、Shutoが出場し、優勝者が日本ワールドウォリアーのCAPCOM CUP 13最終枠を獲得。Hikaruは総合ポイント首位で出場権獲得済み。"
+        "notes": "日本ソサイチ連盟と加藤純一（ムラッシュFC）の企画。公式日程の準決勝第1試合は13:45（ソサイチ日本代表対ZD SPORTS）、第2試合は15:00予定。東京ヴェルディ ソサイチの対戦相手は未発表。時刻はキックオフ予定で、配信枠の開始時刻とは別。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-reject-sfl-public-viewing-20261211",
-        "title": "REJECT SFL2026 第10節 パブリックビューイング（たいじ・こく兄）",
+        "id": "streamer-kato-junichi-society-cup-2027-day2",
+        "title": "加藤純一ソサイチ最強杯 2027 Day 2（3位決定戦・決勝）",
         "category": "streamer",
-        "type": "offline_event",
-        "game": "sf6",
-        "priority": "normal",
+        "type": "tournament",
+        "game": null,
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "sfl",
-          "reject",
-          "public-viewing"
+          "society-football",
+          "streamer",
+          "offline"
         ],
         "persons": [
-          "たいじ",
-          "こく兄"
+          "加藤純一"
         ],
-        "start": "2026-12-11T18:40:00+09:00",
+        "verified_at": "2026-12-10T07:05:46+09:00",
+        "lastChecked": "2026-12-10T07:05:46+09:00",
+        "start": "2027-01-24T13:20:00+09:00",
         "allDay": false,
-        "location": "REJECT HUB（東京）",
-        "url": "https://livepocket.jp/e/reject_sfl2026_pv10",
+        "location": "J-SOCIETY FOOTBALL PARK 多摩",
         "sourceUrls": [
-          "https://livepocket.jp/e/reject_sfl2026_pv10",
-          "https://sf.esports.capcom.com/sfl2026/schedule/"
+          "https://j-society.com/saikyohai/",
+          "https://j-society.com/saikyohai/ticket.html",
+          "https://football7society.jp/blog/news/31994/",
+          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
         ],
+        "url": "https://j-society.com/saikyohai/",
         "status": "confirmed",
         "confidence": "high",
-        "notes": "株式会社REJECT主催の現地観戦会。18:00開場、18:40開始予定（日本時間）。対戦はREJECT vs 名古屋NTPOJA。たいじ・こく兄が出演。リーグ本配信とは別の会場イベント。",
-        "verified_at": "2026-12-09T19:02:04+09:00",
-        "lastChecked": "2026-12-09T19:02:04+09:00"
+        "notes": "日本ソサイチ連盟と加藤純一（ムラッシュFC）の企画。公式日程で3位決定戦13:20、決勝14:50予定。時刻はキックオフ予定で、配信枠の開始時刻とは別。"
       }
     }
   ]
