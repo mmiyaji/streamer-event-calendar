@@ -2469,6 +2469,36 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "id": "pokemon30-pokemon-visual-art-book-20261218",
+    "title": "ポケットモンスター ビジュアルアートブック（30周年記念・全3冊）発売",
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon30",
+      "merchandise",
+      "book"
+    ],
+    "verified_at": "2026-12-10T19:01:53+09:00",
+    "lastChecked": "2026-12-10T19:01:53+09:00",
+    "start": "2026-12-18",
+    "allDay": true,
+    "sourceUrls": [
+      "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
+      "https://over-lap.co.jp/book/30th-book/Default.aspx",
+      "https://www.atpress.ne.jp/news/7380375"
+    ],
+    "url": "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
+    "notes": "ポケモン公式と発行元オーバーラップが2026年12月18日の全3冊同時発売を案内。発行元の中面追加公開でも同日を確認。発売時刻は未発表のため終日で1件にまとめた。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "天鬼ぷるる",
       "dtto.",
