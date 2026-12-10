@@ -1,38 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T19:01:53+09:00",
+  "generated_at": "2026-12-11T07:05:12+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "pokemon30-pokemon-visual-art-book-20261218",
-        "title": "ポケットモンスター ビジュアルアートブック（30周年記念・全3冊）発売",
-        "category": "pokemon",
-        "type": "offline_event",
-        "game": "pokemon",
-        "priority": "major",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "sf6-nasef-japan-high-school-2026-individual-final",
+        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 個人部門「極リーグ」 全国決勝",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "pokemon30",
-          "merchandise",
-          "book"
+          "sf6",
+          "nasef",
+          "national-final"
         ],
-        "verified_at": "2026-12-10T19:01:53+09:00",
-        "lastChecked": "2026-12-10T19:01:53+09:00",
-        "persons": [],
-        "start": "2026-12-18",
-        "allDay": true,
+        "verified_at": "2026-12-11T07:05:12+09:00",
+        "lastChecked": "2026-12-11T07:05:12+09:00",
+        "start": "2026-12-12T11:00:00+09:00",
+        "end": "2026-12-12T16:00:00+09:00",
+        "allDay": false,
+        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
         "sourceUrls": [
-          "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
-          "https://over-lap.co.jp/book/30th-book/Default.aspx",
-          "https://www.atpress.ne.jp/news/7380375"
+          "https://www.nasef-nhec.jp/news/2026/12/318/",
+          "https://www.nasef-nhec.jp/news/2026/12/233/",
+          "https://www.nasef-nhec.jp/news/2026/12/257/",
+          "https://www.youtube.com/@NASEFJP_nhec",
+          "https://www.twitch.tv/nasefjp_nhec"
         ],
-        "url": "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
-        "confidence": "high",
+        "url": "https://www.youtube.com/@NASEFJP_nhec",
+        "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは大島巧、実況はふり～だ、解説はネモ、アナリストはストーム久保。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
         "status": "confirmed",
-        "notes": "ポケモン公式と発行元オーバーラップが2026年12月18日の全3冊同時発売を案内。発行元の中面追加公開でも同日を確認。発売時刻は未発表のため終日で1件にまとめた。"
+        "confidence": "high",
+        "persons": [],
+        "id": "sf6-nasef-japan-high-school-2026-team-final",
+        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 団体部門 全国決勝",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "sf6",
+          "nasef",
+          "national-final"
+        ],
+        "verified_at": "2026-12-11T07:05:12+09:00",
+        "lastChecked": "2026-12-11T07:05:12+09:00",
+        "start": "2026-12-13T11:00:00+09:00",
+        "end": "2026-12-13T16:00:00+09:00",
+        "allDay": false,
+        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
+        "sourceUrls": [
+          "https://www.nasef-nhec.jp/news/2026/12/318/",
+          "https://www.nasef-nhec.jp/news/2026/12/233/",
+          "https://www.nasef-nhec.jp/news/2026/12/257/",
+          "https://www.youtube.com/@NASEFJP_nhec",
+          "https://www.twitch.tv/nasefjp_nhec"
+        ],
+        "url": "https://www.youtube.com/@NASEFJP_nhec",
+        "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは平岩康佑、実況はふり～だ、解説は立川、アナリストはストーム久保。"
       }
     }
   ]
