@@ -1,79 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T07:05:46+09:00",
+  "generated_at": "2026-12-10T19:01:53+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-kato-junichi-society-cup-2027-day1",
-        "title": "加藤純一ソサイチ最強杯 2027 Day 1（準決勝）",
-        "category": "streamer",
-        "type": "tournament",
-        "game": null,
+        "id": "pokemon30-pokemon-visual-art-book-20261218",
+        "title": "ポケットモンスター ビジュアルアートブック（30周年記念・全3冊）発売",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "society-football",
-          "streamer",
-          "offline"
+          "pokemon30",
+          "merchandise",
+          "book"
         ],
-        "persons": [
-          "加藤純一"
-        ],
-        "verified_at": "2026-12-10T07:05:46+09:00",
-        "lastChecked": "2026-12-10T07:05:46+09:00",
-        "start": "2027-01-23T13:45:00+09:00",
-        "allDay": false,
-        "location": "J-SOCIETY FOOTBALL PARK 多摩",
+        "verified_at": "2026-12-10T19:01:53+09:00",
+        "lastChecked": "2026-12-10T19:01:53+09:00",
+        "persons": [],
+        "start": "2026-12-18",
+        "allDay": true,
         "sourceUrls": [
-          "https://j-society.com/saikyohai/",
-          "https://j-society.com/saikyohai/ticket.html",
-          "https://football7society.jp/blog/news/31994/",
-          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+          "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
+          "https://over-lap.co.jp/book/30th-book/Default.aspx",
+          "https://www.atpress.ne.jp/news/7380375"
         ],
-        "url": "https://j-society.com/saikyohai/",
-        "status": "confirmed",
+        "url": "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
         "confidence": "high",
-        "notes": "日本ソサイチ連盟と加藤純一（ムラッシュFC）の企画。公式日程の準決勝第1試合は13:45（ソサイチ日本代表対ZD SPORTS）、第2試合は15:00予定。東京ヴェルディ ソサイチの対戦相手は未発表。時刻はキックオフ予定で、配信枠の開始時刻とは別。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "streamer-kato-junichi-society-cup-2027-day2",
-        "title": "加藤純一ソサイチ最強杯 2027 Day 2（3位決定戦・決勝）",
-        "category": "streamer",
-        "type": "tournament",
-        "game": null,
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "society-football",
-          "streamer",
-          "offline"
-        ],
-        "persons": [
-          "加藤純一"
-        ],
-        "verified_at": "2026-12-10T07:05:46+09:00",
-        "lastChecked": "2026-12-10T07:05:46+09:00",
-        "start": "2027-01-24T13:20:00+09:00",
-        "allDay": false,
-        "location": "J-SOCIETY FOOTBALL PARK 多摩",
-        "sourceUrls": [
-          "https://j-society.com/saikyohai/",
-          "https://j-society.com/saikyohai/ticket.html",
-          "https://football7society.jp/blog/news/31994/",
-          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
-        ],
-        "url": "https://j-society.com/saikyohai/",
         "status": "confirmed",
-        "confidence": "high",
-        "notes": "日本ソサイチ連盟と加藤純一（ムラッシュFC）の企画。公式日程で3位決定戦13:20、決勝14:50予定。時刻はキックオフ予定で、配信枠の開始時刻とは別。"
+        "notes": "ポケモン公式と発行元オーバーラップが2026年12月18日の全3冊同時発売を案内。発行元の中面追加公開でも同日を確認。発売時刻は未発表のため終日で1件にまとめた。"
       }
     }
   ]
