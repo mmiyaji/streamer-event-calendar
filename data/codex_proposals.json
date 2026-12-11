@@ -1,141 +1,140 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:01:05+09:00",
+  "generated_at": "2026-12-12T07:04:54+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
+        "id": "streamer-murash-vct-pacific-2027-japan-qualifier-grand-final-20261212",
+        "title": "VCT 2027 Pacific Kickoff 日本予選 グランドファイナル（QT DIG∞ vs MURASH GAMING）",
         "category": "streamer",
-        "game": null,
+        "type": "qualifier",
+        "game": "valorant",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
-        "verified_at": "2026-12-11T14:07:08+09:00",
-        "lastChecked": "2026-12-11T14:07:08+09:00",
-        "confidence": "high",
-        "status": "confirmed",
-        "id": "streamer-dorokusa-doroibe-20270130",
-        "title": "DOROKUSA「ドロイベ」",
-        "type": "offline_event",
-        "priority": "major",
         "tags": [
-          "dorokusa",
-          "offline-event"
+          "valorant",
+          "vct",
+          "murash-gaming"
         ],
-        "persons": [
-          "加藤純一",
-          "あっさりしょこ",
-          "バトラ",
-          "もこう"
-        ],
-        "start": "2027-01-30T17:00:00+09:00",
+        "verified_at": "2026-12-12T07:04:54+09:00",
+        "lastChecked": "2026-12-12T07:04:54+09:00",
+        "persons": [],
+        "start": "2026-12-12T14:00:00+09:00",
         "allDay": false,
-        "location": "TFTホール1000（東京都江東区）",
-        "url": "https://www.mellow-fan.com/stage/drks-event1",
+        "url": "https://vctjp-open.com/2027-kickoff-finals/",
         "sourceUrls": [
-          "https://www.mellow-fan.com/stage/drks-event1",
-          "https://x.com/dorokusa0509/status/2130989763608097229",
-          "https://www.youtube.com/watch?v=CwgSAG7zTQc"
+          "https://vctjp-open.com/2027-kickoff-finals/",
+          "https://murashgaming.co.jp/news/valorant_009/",
+          "https://www.youtube.com/watch?v=klLTkpO52Bw"
         ],
-        "notes": "DOROKUSA初のオフラインイベント。16:00開場、17:00開演予定。最速先行抽選は12/20（日）23:59まで。公演チケット5,000円、グッズ付き8,000円（いずれも税込）。一般先着は1/21（木）20:00から。終了時刻・配信先は確認できていない。"
+        "status": "confirmed",
+        "confidence": "high",
+        "notes": "大会公式の対戦表で、MURASH GAMINGがSCARZに勝利し、12月12日14:00予定のBO5決勝でQT DIG∞と対戦することを確認。優勝チームがVCT Pacific Kickoff出場権を獲得。",
+        "location": "シアターGロッソ（東京都文京区）"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "category": "streamer",
-        "game": null,
+        "id": "sf6-in-jelly-ewcc-2026-qualifier",
+        "title": "inゼリー esports World Challenge Cup 2026 SF6 オンライン予選",
+        "category": "sf6",
+        "type": "qualifier",
+        "game": "sf6",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
-        "verified_at": "2026-12-11T14:07:08+09:00",
-        "lastChecked": "2026-12-11T14:07:08+09:00",
-        "confidence": "high",
+        "tags": [
+          "sf6",
+          "ewcc",
+          "qualifier"
+        ],
+        "verified_at": "2026-12-12T07:04:54+09:00",
+        "lastChecked": "2026-12-12T07:04:54+09:00",
+        "persons": [],
+        "start": "2026-12-26T17:30:00+09:00",
+        "allDay": false,
+        "url": "https://www.youtube.com/@in3032",
+        "sourceUrls": [
+          "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+          "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242",
+          "https://www.youtube.com/@in3032"
+        ],
         "status": "confirmed",
-        "id": "streamer-katojun-ryukogo-20261230",
-        "title": "加藤純一流行語大賞2026",
+        "confidence": "high",
+        "notes": "森永製菓の大会案内で、試合は12:00開始予定、公式配信は17:30開始と確認。カレンダーは配信開始時刻。出場申込は12月21日23:59まで（先着256人）。",
+        "location": "オンライン"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "sf6-topanga-voice-actors-sfl-tag-20261227",
+        "title": "ストリートファイター6 キャラ声優×SFリーガー最強タッグ決定戦 by TOPANGA",
+        "category": "sf6",
         "type": "stream",
-        "priority": "normal",
-        "tags": [
-          "加藤純一",
-          "流行語大賞"
-        ],
-        "persons": [
-          "加藤純一"
-        ],
-        "start": "2026-12-30",
-        "allDay": true,
-        "url": "https://x.com/unkochan1234567/status/2131043176811307131",
-        "sourceUrls": [
-          "https://x.com/unkochan1234567/status/2131043176811307131",
-          "https://forms.gle/WvrgEYG5kWTGDLaVA"
-        ],
-        "notes": "加藤純一本人が12/30開催を発表。開始時刻・配信先は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "category": "pokemon",
-        "game": "pokemon",
-        "type": "offline_event",
+        "game": "sf6",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "pokemon30",
-          "goods",
-          "potr"
+          "sf6",
+          "topanga",
+          "sfl",
+          "special-match"
         ],
+        "verified_at": "2026-12-12T07:04:54+09:00",
+        "lastChecked": "2026-12-12T07:04:54+09:00",
         "persons": [],
-        "verified_at": "2026-12-11T17:08:22+09:00",
-        "lastChecked": "2026-12-11T17:08:22+09:00",
-        "confidence": "high",
-        "status": "confirmed",
-        "sourceUrls": [
-          "https://www.yoshidakaban.com/news/1768.html"
-        ],
-        "url": "https://www.yoshidakaban.com/news/1768.html",
-        "id": "pokemon30-potr-lottery-20261209",
-        "title": "【グッズ】Pokémon × POTR オンライン抽選",
-        "start": "2026-12-09T12:00:00+09:00",
-        "end": "2026-12-15T12:00:00+09:00",
+        "start": "2026-12-27T18:00:00+09:00",
         "allDay": false,
-        "location": "吉田カバン公式オンラインストア",
-        "notes": "ポケモン30周年記念コレクション。公式オンライン抽選は12月9日正午から12月15日正午まで（日本時間）。抽選結果は12月17日発表予定。"
+        "url": "https://youtube.com/live/Jk8AhH4ny6U",
+        "sourceUrls": [
+          "https://prtimes.jp/main/html/rd/p/000006207.000013450.html",
+          "https://youtube.com/live/Jk8AhH4ny6U"
+        ],
+        "status": "confirmed",
+        "confidence": "high",
+        "notes": "カプコン公式発表で12月27日18:00からのYouTube配信予定を確認。キャラクターを演じる声優とSFリーガーが組む6チームの特別企画。",
+        "location": "オンライン"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "category": "pokemon",
-        "game": "pokemon",
-        "type": "offline_event",
+        "id": "sf6-in-jelly-ewcc-2026-final",
+        "title": "inゼリー esports World Challenge Cup 2026 SF6 決勝大会",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "pokemon30",
-          "goods",
-          "potr"
+          "sf6",
+          "ewcc",
+          "finals"
         ],
+        "verified_at": "2026-12-12T07:04:54+09:00",
+        "lastChecked": "2026-12-12T07:04:54+09:00",
         "persons": [],
-        "verified_at": "2026-12-11T17:08:22+09:00",
-        "lastChecked": "2026-12-11T17:08:22+09:00",
-        "confidence": "high",
-        "status": "confirmed",
-        "sourceUrls": [
-          "https://www.yoshidakaban.com/news/1768.html"
-        ],
-        "url": "https://www.yoshidakaban.com/news/1768.html",
-        "id": "pokemon30-potr-store-release-20261223",
-        "title": "【グッズ】Pokémon × POTR 店舗発売",
-        "start": "2026-12-23",
+        "start": "2027-02-27",
         "allDay": true,
-        "location": "国内のPORTER STORE・POTR STORE（PORTER EXCHANGEを除く）",
-        "notes": "ポケモン30周年記念コレクション。国内のPORTER STORE・POTR STOREで12月23日発売。PORTER EXCHANGEでは取扱なし。発売時刻は未発表。"
+        "url": "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+        "sourceUrls": [
+          "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+          "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242"
+        ],
+        "status": "confirmed",
+        "confidence": "high",
+        "notes": "森永製菓の大会案内で2月27日にeスポフィールドで開催と確認。招待選手4名、予選通過4名。開始時刻・配信・観覧募集の詳細は未発表。",
+        "location": "eスポフィールド（東京都板橋区）"
       }
     }
   ]
