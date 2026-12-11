@@ -2200,6 +2200,37 @@
     "notes": "JESU公式の配信タイムテーブルで、親子大会東西対抗戦は12月12日13:00開始と確認。東西各4チームのエキシビション。配信ページは同日の大会共通枠。SF6の終了時刻は未確認。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "streamer-murash-vct-pacific-2027-japan-qualifier-grand-final-20261212",
+    "title": "VCT 2027 Pacific Kickoff 日本予選 グランドファイナル（QT DIG∞ vs MURASH GAMING）",
+    "category": "streamer",
+    "type": "qualifier",
+    "game": "valorant",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "valorant",
+      "vct",
+      "murash-gaming"
+    ],
+    "verified_at": "2026-12-12T07:04:54+09:00",
+    "lastChecked": "2026-12-12T07:04:54+09:00",
+    "start": "2026-12-12T14:00:00+09:00",
+    "allDay": false,
+    "url": "https://vctjp-open.com/2027-kickoff-finals/",
+    "sourceUrls": [
+      "https://vctjp-open.com/2027-kickoff-finals/",
+      "https://murashgaming.co.jp/news/valorant_009/",
+      "https://www.youtube.com/watch?v=klLTkpO52Bw"
+    ],
+    "notes": "大会公式の対戦表で、MURASH GAMINGがSCARZに勝利し、12月12日14:00予定のBO5決勝でQT DIG∞と対戦することを確認。優勝チームがVCT Pacific Kickoff出場権を獲得。",
+    "location": "シアターGロッソ（東京都文京区）"
+  },
+  {
     "id": "streamer-niconico-20th-special-20261212",
     "title": "ニコニコ20年分のほっこり話をひろゆきが全部ぶち壊すのを百花繚乱が止めますスペシャル",
     "category": "streamer",
@@ -2825,6 +2856,68 @@
     "notes": "2026年12月24日から2027年1月15日まで開催。12月31日から1月4日は休業。加藤純一プロデュースメニューを公式告知で確認。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-in-jelly-ewcc-2026-qualifier",
+    "title": "inゼリー esports World Challenge Cup 2026 SF6 オンライン予選",
+    "category": "sf6",
+    "type": "qualifier",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "ewcc",
+      "qualifier"
+    ],
+    "verified_at": "2026-12-12T07:04:54+09:00",
+    "lastChecked": "2026-12-12T07:04:54+09:00",
+    "start": "2026-12-26T17:30:00+09:00",
+    "allDay": false,
+    "url": "https://www.youtube.com/@in3032",
+    "sourceUrls": [
+      "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+      "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242",
+      "https://www.youtube.com/@in3032"
+    ],
+    "notes": "森永製菓の大会案内で、試合は12:00開始予定、公式配信は17:30開始と確認。カレンダーは配信開始時刻。出場申込は12月21日23:59まで（先着256人）。",
+    "location": "オンライン"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-topanga-voice-actors-sfl-tag-20261227",
+    "title": "ストリートファイター6 キャラ声優×SFリーガー最強タッグ決定戦 by TOPANGA",
+    "category": "sf6",
+    "type": "stream",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "topanga",
+      "sfl",
+      "special-match"
+    ],
+    "verified_at": "2026-12-12T07:04:54+09:00",
+    "lastChecked": "2026-12-12T07:04:54+09:00",
+    "start": "2026-12-27T18:00:00+09:00",
+    "allDay": false,
+    "url": "https://youtube.com/live/Jk8AhH4ny6U",
+    "sourceUrls": [
+      "https://prtimes.jp/main/html/rd/p/000006207.000013450.html",
+      "https://youtube.com/live/Jk8AhH4ny6U"
+    ],
+    "notes": "カプコン公式発表で12月27日18:00からのYouTube配信予定を確認。キャラクターを演じる声優とSFリーガーが組む6チームの特別企画。",
+    "location": "オンライン"
+  },
+  {
     "id": "streamer-lmtm-the-k4sen-20261227",
     "title": "LMTM The k4sen",
     "category": "streamer",
@@ -3279,6 +3372,36 @@
     ],
     "lastChecked": "2026-12-08T13:08:40+09:00",
     "notes": "2月23日（火・祝）開催。現地観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。オンライン視聴チケットは別で、同告知では詳細未発表。試合開始・終了時刻は確認できていないため、終日予定を維持。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-in-jelly-ewcc-2026-final",
+    "title": "inゼリー esports World Challenge Cup 2026 SF6 決勝大会",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "sf6",
+      "ewcc",
+      "finals"
+    ],
+    "verified_at": "2026-12-12T07:04:54+09:00",
+    "lastChecked": "2026-12-12T07:04:54+09:00",
+    "start": "2027-02-27",
+    "allDay": true,
+    "url": "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+    "sourceUrls": [
+      "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+      "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242"
+    ],
+    "notes": "森永製菓の大会案内で2月27日にeスポフィールドで開催と確認。招待選手4名、予選通過4名。開始時刻・配信・観覧募集の詳細は未発表。",
+    "location": "eスポフィールド（東京都板橋区）"
   },
   {
     "status": "confirmed",
