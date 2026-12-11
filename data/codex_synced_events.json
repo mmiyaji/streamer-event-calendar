@@ -1877,6 +1877,36 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "category": "pokemon",
+    "game": "pokemon",
+    "type": "offline_event",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon30",
+      "goods",
+      "potr"
+    ],
+    "verified_at": "2026-12-11T17:08:22+09:00",
+    "lastChecked": "2026-12-11T17:08:22+09:00",
+    "sourceUrls": [
+      "https://www.yoshidakaban.com/news/1768.html"
+    ],
+    "url": "https://www.yoshidakaban.com/news/1768.html",
+    "id": "pokemon30-potr-lottery-20261209",
+    "title": "【グッズ】Pokémon × POTR オンライン抽選",
+    "start": "2026-12-09T12:00:00+09:00",
+    "end": "2026-12-15T12:00:00+09:00",
+    "allDay": false,
+    "location": "吉田カバン公式オンラインストア",
+    "notes": "ポケモン30周年記念コレクション。公式オンライン抽選は12月9日正午から12月15日正午まで（日本時間）。抽選結果は12月17日発表予定。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "svwb-world-grand-prix-2026-day1",
     "title": "Shadowverse World Grand Prix 2026 Day 1",
     "category": "shadowverse_wb",
@@ -2693,6 +2723,35 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "category": "pokemon",
+    "game": "pokemon",
+    "type": "offline_event",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon30",
+      "goods",
+      "potr"
+    ],
+    "verified_at": "2026-12-11T17:08:22+09:00",
+    "lastChecked": "2026-12-11T17:08:22+09:00",
+    "sourceUrls": [
+      "https://www.yoshidakaban.com/news/1768.html"
+    ],
+    "url": "https://www.yoshidakaban.com/news/1768.html",
+    "id": "pokemon30-potr-store-release-20261223",
+    "title": "【グッズ】Pokémon × POTR 店舗発売",
+    "start": "2026-12-23",
+    "allDay": true,
+    "location": "国内のPORTER STORE・POTR STORE（PORTER EXCHANGEを除く）",
+    "notes": "ポケモン30周年記念コレクション。国内のPORTER STORE・POTR STOREで12月23日発売。PORTER EXCHANGEでは取扱なし。発売時刻は未発表。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "あっさりしょこ",
       "柏木べるくら",
@@ -2855,6 +2914,36 @@
     ],
     "url": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html",
     "notes": "バンダイ公式でポケモン30周年記念の食玩が2026年12月28日発売と確認。店頭の取扱開始日は店舗により異なる。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "加藤純一"
+    ],
+    "category": "streamer",
+    "game": null,
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-11T14:07:08+09:00",
+    "lastChecked": "2026-12-11T14:07:08+09:00",
+    "id": "streamer-katojun-ryukogo-20261230",
+    "title": "加藤純一流行語大賞2026",
+    "type": "stream",
+    "priority": "normal",
+    "tags": [
+      "加藤純一",
+      "流行語大賞"
+    ],
+    "start": "2026-12-30",
+    "allDay": true,
+    "url": "https://x.com/unkochan1234567/status/2131043176811307131",
+    "sourceUrls": [
+      "https://x.com/unkochan1234567/status/2131043176811307131",
+      "https://forms.gle/WvrgEYG5kWTGDLaVA"
+    ],
+    "notes": "加藤純一本人が12/30開催を発表。開始時刻・配信先は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
   },
   {
     "id": "streamer-zuzu-block-20270109",
@@ -3024,6 +3113,41 @@
     ],
     "url": "https://j-society.com/saikyohai/",
     "notes": "日本ソサイチ連盟と加藤純一（ムラッシュFC）の企画。公式日程で3位決定戦13:20、決勝14:50予定。時刻はキックオフ予定で、配信枠の開始時刻とは別。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "加藤純一",
+      "あっさりしょこ",
+      "バトラ",
+      "もこう"
+    ],
+    "category": "streamer",
+    "game": null,
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-11T14:07:08+09:00",
+    "lastChecked": "2026-12-11T14:07:08+09:00",
+    "id": "streamer-dorokusa-doroibe-20270130",
+    "title": "DOROKUSA「ドロイベ」",
+    "type": "offline_event",
+    "priority": "major",
+    "tags": [
+      "dorokusa",
+      "offline-event"
+    ],
+    "start": "2027-01-30T17:00:00+09:00",
+    "allDay": false,
+    "location": "TFTホール1000（東京都江東区）",
+    "url": "https://www.mellow-fan.com/stage/drks-event1",
+    "sourceUrls": [
+      "https://www.mellow-fan.com/stage/drks-event1",
+      "https://x.com/dorokusa0509/status/2130989763608097229",
+      "https://www.youtube.com/watch?v=CwgSAG7zTQc"
+    ],
+    "notes": "DOROKUSA初のオフラインイベント。16:00開場、17:00開演予定。最速先行抽選は12/20（日）23:59まで。公演チケット5,000円、グッズ付き8,000円（いずれも税込）。一般先着は1/21（木）20:00から。終了時刻・配信先は確認できていない。"
   },
   {
     "status": "confirmed",
