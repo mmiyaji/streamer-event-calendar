@@ -1,79 +1,141 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T07:05:12+09:00",
+  "generated_at": "2026-12-11T19:01:05+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "sf6-nasef-japan-high-school-2026-individual-final",
-        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 個人部門「極リーグ」 全国決勝",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "normal",
+        "category": "streamer",
+        "game": null,
         "source": "official",
         "official": true,
         "region": "jp",
+        "verified_at": "2026-12-11T14:07:08+09:00",
+        "lastChecked": "2026-12-11T14:07:08+09:00",
+        "confidence": "high",
+        "status": "confirmed",
+        "id": "streamer-dorokusa-doroibe-20270130",
+        "title": "DOROKUSA「ドロイベ」",
+        "type": "offline_event",
+        "priority": "major",
         "tags": [
-          "sf6",
-          "nasef",
-          "national-final"
+          "dorokusa",
+          "offline-event"
         ],
-        "verified_at": "2026-12-11T07:05:12+09:00",
-        "lastChecked": "2026-12-11T07:05:12+09:00",
-        "start": "2026-12-12T11:00:00+09:00",
-        "end": "2026-12-12T16:00:00+09:00",
+        "persons": [
+          "加藤純一",
+          "あっさりしょこ",
+          "バトラ",
+          "もこう"
+        ],
+        "start": "2027-01-30T17:00:00+09:00",
         "allDay": false,
-        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
+        "location": "TFTホール1000（東京都江東区）",
+        "url": "https://www.mellow-fan.com/stage/drks-event1",
         "sourceUrls": [
-          "https://www.nasef-nhec.jp/news/2026/12/318/",
-          "https://www.nasef-nhec.jp/news/2026/12/233/",
-          "https://www.nasef-nhec.jp/news/2026/12/257/",
-          "https://www.youtube.com/@NASEFJP_nhec",
-          "https://www.twitch.tv/nasefjp_nhec"
+          "https://www.mellow-fan.com/stage/drks-event1",
+          "https://x.com/dorokusa0509/status/2130989763608097229",
+          "https://www.youtube.com/watch?v=CwgSAG7zTQc"
         ],
-        "url": "https://www.youtube.com/@NASEFJP_nhec",
-        "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは大島巧、実況はふり～だ、解説はネモ、アナリストはストーム久保。"
+        "notes": "DOROKUSA初のオフラインイベント。16:00開場、17:00開演予定。最速先行抽選は12/20（日）23:59まで。公演チケット5,000円、グッズ付き8,000円（いずれも税込）。一般先着は1/21（木）20:00から。終了時刻・配信先は確認できていない。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
+        "category": "streamer",
+        "game": null,
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-11T14:07:08+09:00",
+        "lastChecked": "2026-12-11T14:07:08+09:00",
         "confidence": "high",
-        "persons": [],
-        "id": "sf6-nasef-japan-high-school-2026-team-final",
-        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 団体部門 全国決勝",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
+        "status": "confirmed",
+        "id": "streamer-katojun-ryukogo-20261230",
+        "title": "加藤純一流行語大賞2026",
+        "type": "stream",
         "priority": "normal",
+        "tags": [
+          "加藤純一",
+          "流行語大賞"
+        ],
+        "persons": [
+          "加藤純一"
+        ],
+        "start": "2026-12-30",
+        "allDay": true,
+        "url": "https://x.com/unkochan1234567/status/2131043176811307131",
+        "sourceUrls": [
+          "https://x.com/unkochan1234567/status/2131043176811307131",
+          "https://forms.gle/WvrgEYG5kWTGDLaVA"
+        ],
+        "notes": "加藤純一本人が12/30開催を発表。開始時刻・配信先は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "category": "pokemon",
+        "game": "pokemon",
+        "type": "offline_event",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "sf6",
-          "nasef",
-          "national-final"
+          "pokemon30",
+          "goods",
+          "potr"
         ],
-        "verified_at": "2026-12-11T07:05:12+09:00",
-        "lastChecked": "2026-12-11T07:05:12+09:00",
-        "start": "2026-12-13T11:00:00+09:00",
-        "end": "2026-12-13T16:00:00+09:00",
-        "allDay": false,
-        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
+        "persons": [],
+        "verified_at": "2026-12-11T17:08:22+09:00",
+        "lastChecked": "2026-12-11T17:08:22+09:00",
+        "confidence": "high",
+        "status": "confirmed",
         "sourceUrls": [
-          "https://www.nasef-nhec.jp/news/2026/12/318/",
-          "https://www.nasef-nhec.jp/news/2026/12/233/",
-          "https://www.nasef-nhec.jp/news/2026/12/257/",
-          "https://www.youtube.com/@NASEFJP_nhec",
-          "https://www.twitch.tv/nasefjp_nhec"
+          "https://www.yoshidakaban.com/news/1768.html"
         ],
-        "url": "https://www.youtube.com/@NASEFJP_nhec",
-        "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは平岩康佑、実況はふり～だ、解説は立川、アナリストはストーム久保。"
+        "url": "https://www.yoshidakaban.com/news/1768.html",
+        "id": "pokemon30-potr-lottery-20261209",
+        "title": "【グッズ】Pokémon × POTR オンライン抽選",
+        "start": "2026-12-09T12:00:00+09:00",
+        "end": "2026-12-15T12:00:00+09:00",
+        "allDay": false,
+        "location": "吉田カバン公式オンラインストア",
+        "notes": "ポケモン30周年記念コレクション。公式オンライン抽選は12月9日正午から12月15日正午まで（日本時間）。抽選結果は12月17日発表予定。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "category": "pokemon",
+        "game": "pokemon",
+        "type": "offline_event",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "pokemon30",
+          "goods",
+          "potr"
+        ],
+        "persons": [],
+        "verified_at": "2026-12-11T17:08:22+09:00",
+        "lastChecked": "2026-12-11T17:08:22+09:00",
+        "confidence": "high",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.yoshidakaban.com/news/1768.html"
+        ],
+        "url": "https://www.yoshidakaban.com/news/1768.html",
+        "id": "pokemon30-potr-store-release-20261223",
+        "title": "【グッズ】Pokémon × POTR 店舗発売",
+        "start": "2026-12-23",
+        "allDay": true,
+        "location": "国内のPORTER STORE・POTR STORE（PORTER EXCHANGEを除く）",
+        "notes": "ポケモン30周年記念コレクション。国内のPORTER STORE・POTR STOREで12月23日発売。PORTER EXCHANGEでは取扱なし。発売時刻は未発表。"
       }
     }
   ]
