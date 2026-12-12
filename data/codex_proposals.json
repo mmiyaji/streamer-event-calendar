@@ -1,140 +1,76 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:04:54+09:00",
+  "generated_at": "2026-12-12T19:07:46+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-murash-vct-pacific-2027-japan-qualifier-grand-final-20261212",
-        "title": "VCT 2027 Pacific Kickoff 日本予選 グランドファイナル（QT DIG∞ vs MURASH GAMING）",
-        "category": "streamer",
-        "type": "qualifier",
-        "game": "valorant",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "valorant",
-          "vct",
-          "murash-gaming"
-        ],
-        "verified_at": "2026-12-12T07:04:54+09:00",
-        "lastChecked": "2026-12-12T07:04:54+09:00",
-        "persons": [],
-        "start": "2026-12-12T14:00:00+09:00",
-        "allDay": false,
-        "url": "https://vctjp-open.com/2027-kickoff-finals/",
-        "sourceUrls": [
-          "https://vctjp-open.com/2027-kickoff-finals/",
-          "https://murashgaming.co.jp/news/valorant_009/",
-          "https://www.youtube.com/watch?v=klLTkpO52Bw"
-        ],
         "status": "confirmed",
         "confidence": "high",
-        "notes": "大会公式の対戦表で、MURASH GAMINGがSCARZに勝利し、12月12日14:00予定のBO5決勝でQT DIG∞と対戦することを確認。優勝チームがVCT Pacific Kickoff出場権を獲得。",
-        "location": "シアターGロッソ（東京都文京区）"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-in-jelly-ewcc-2026-qualifier",
-        "title": "inゼリー esports World Challenge Cup 2026 SF6 オンライン予選",
-        "category": "sf6",
-        "type": "qualifier",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sf6",
-          "ewcc",
-          "qualifier"
-        ],
-        "verified_at": "2026-12-12T07:04:54+09:00",
-        "lastChecked": "2026-12-12T07:04:54+09:00",
         "persons": [],
-        "start": "2026-12-26T17:30:00+09:00",
-        "allDay": false,
-        "url": "https://www.youtube.com/@in3032",
-        "sourceUrls": [
-          "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
-          "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242",
-          "https://www.youtube.com/@in3032"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "notes": "森永製菓の大会案内で、試合は12:00開始予定、公式配信は17:30開始と確認。カレンダーは配信開始時刻。出場申込は12月21日23:59まで（先着256人）。",
-        "location": "オンライン"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-topanga-voice-actors-sfl-tag-20261227",
-        "title": "ストリートファイター6 キャラ声優×SFリーガー最強タッグ決定戦 by TOPANGA",
-        "category": "sf6",
-        "type": "stream",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sf6",
-          "topanga",
-          "sfl",
-          "special-match"
-        ],
-        "verified_at": "2026-12-12T07:04:54+09:00",
-        "lastChecked": "2026-12-12T07:04:54+09:00",
-        "persons": [],
-        "start": "2026-12-27T18:00:00+09:00",
-        "allDay": false,
-        "url": "https://youtube.com/live/Jk8AhH4ny6U",
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006207.000013450.html",
-          "https://youtube.com/live/Jk8AhH4ny6U"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "notes": "カプコン公式発表で12月27日18:00からのYouTube配信予定を確認。キャラクターを演じる声優とSFリーガーが組む6チームの特別企画。",
-        "location": "オンライン"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "sf6-in-jelly-ewcc-2026-final",
-        "title": "inゼリー esports World Challenge Cup 2026 SF6 決勝大会",
+        "id": "sf6-nasef-japan-high-school-2026-team-final",
+        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 団体部門 全国決勝",
         "category": "sf6",
         "type": "tournament",
         "game": "sf6",
-        "priority": "major",
+        "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
           "sf6",
-          "ewcc",
-          "finals"
+          "nasef",
+          "national-final"
         ],
-        "verified_at": "2026-12-12T07:04:54+09:00",
-        "lastChecked": "2026-12-12T07:04:54+09:00",
-        "persons": [],
-        "start": "2027-02-27",
-        "allDay": true,
-        "url": "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+        "verified_at": "2026-12-11T07:05:12+09:00",
+        "lastChecked": "2026-12-11T07:05:12+09:00",
+        "start": "2026-12-13T11:00:00+09:00",
+        "end": "2026-12-13T16:00:00+09:00",
+        "allDay": false,
+        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
         "sourceUrls": [
-          "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
-          "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242"
+          "https://www.nasef-nhec.jp/news/2026/12/318/",
+          "https://www.nasef-nhec.jp/news/2026/12/233/",
+          "https://www.nasef-nhec.jp/news/2026/12/257/",
+          "https://www.youtube.com/@NASEFJP_nhec",
+          "https://www.twitch.tv/nasefjp_nhec",
+          "https://www.youtube.com/watch?v=6dw4YRwnJlI"
+        ],
+        "url": "https://www.youtube.com/watch?v=6dw4YRwnJlI",
+        "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは平岩康佑、実況はふり～だ、解説は立川、アナリストはストーム久保。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-vcr-story-20261213",
+        "title": "VCR STORY",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "vcr",
+          "vaultroom",
+          "crazy-raccoon"
+        ],
+        "verified_at": "2026-12-12T19:07:46+09:00",
+        "lastChecked": "2026-12-12T19:07:46+09:00",
+        "persons": [],
+        "start": "2026-12-13T18:00:00+09:00",
+        "allDay": false,
+        "url": "https://x.com/room_vault/status/2131344913493348564",
+        "sourceUrls": [
+          "https://x.com/room_vault/status/2131344913493348564",
+          "https://vaultroom.shop/"
         ],
         "status": "confirmed",
         "confidence": "high",
-        "notes": "森永製菓の大会案内で2月27日にeスポフィールドで開催と確認。招待選手4名、予選通過4名。開始時刻・配信・観覧募集の詳細は未発表。",
-        "location": "eスポフィールド（東京都板橋区）"
+        "notes": "主催VAULTROOMの公式告知で12月13日18:00頃の開始を確認。VAULTROOMとCrazy Raccoonの配信者向けVCR企画。終了日・公式の参加者一覧は未発表。",
+        "location": "オンライン"
       }
     }
   ]
