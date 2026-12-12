@@ -1,76 +1,115 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T19:07:46+09:00",
+  "generated_at": "2026-12-13T07:02:10+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "sf6-nasef-japan-high-school-2026-team-final",
-        "title": "第4回NASEF JAPAN全日本高校eスポーツ選手権 SF6 団体部門 全国決勝",
+        "id": "sf6-update-tifa-2027-01-26",
+        "title": "【アップデート】ストリートファイター6 ティファ配信",
         "category": "sf6",
-        "type": "tournament",
+        "type": "update",
         "game": "sf6",
-        "priority": "normal",
+        "priority": "major",
         "source": "official",
         "official": true,
-        "region": "jp",
+        "region": "global",
         "tags": [
           "sf6",
-          "nasef",
-          "national-final"
+          "character-release",
+          "year4",
+          "tifa"
         ],
-        "verified_at": "2026-12-11T07:05:12+09:00",
-        "lastChecked": "2026-12-11T07:05:12+09:00",
-        "start": "2026-12-13T11:00:00+09:00",
-        "end": "2026-12-13T16:00:00+09:00",
-        "allDay": false,
-        "location": "ＨＡＬ東京 総合校舎コクーンタワー",
+        "persons": [],
+        "start": "2027-01-26",
+        "allDay": true,
+        "location": "オンライン",
+        "url": "https://prtimes.jp/main/html/rd/p/000006229.000013450.html",
         "sourceUrls": [
-          "https://www.nasef-nhec.jp/news/2026/12/318/",
-          "https://www.nasef-nhec.jp/news/2026/12/233/",
-          "https://www.nasef-nhec.jp/news/2026/12/257/",
-          "https://www.youtube.com/@NASEFJP_nhec",
-          "https://www.twitch.tv/nasefjp_nhec",
-          "https://www.youtube.com/watch?v=6dw4YRwnJlI"
+          "https://prtimes.jp/main/html/rd/p/000006229.000013450.html",
+          "https://www.youtube.com/watch?v=HyrqPlMfySo"
         ],
-        "url": "https://www.youtube.com/watch?v=6dw4YRwnJlI",
-        "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは平岩康佑、実況はふり～だ、解説は立川、アナリストはストーム久保。"
+        "notes": "カプコンの公式発表で、Year 4追加キャラクター第3弾「ティファ」の配信日を2027年1月26日と確認。配信時刻は未発表。",
+        "status": "confirmed",
+        "confidence": "high",
+        "verified_at": "2026-12-13T07:02:10+09:00",
+        "lastChecked": "2026-12-13T07:02:10+09:00"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-vcr-story-20261213",
-        "title": "VCR STORY",
-        "category": "streamer",
-        "type": "stream",
-        "game": null,
+        "id": "sf6-sfl-japan-2026-playoffs",
+        "title": "ストリートファイターリーグ JAPAN 2026 プレイオフ",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "vcr",
-          "vaultroom",
-          "crazy-raccoon"
+          "sfl",
+          "pro-league",
+          "playoffs",
+          "postseason"
         ],
-        "verified_at": "2026-12-12T19:07:46+09:00",
-        "lastChecked": "2026-12-12T19:07:46+09:00",
+        "verified_at": "2026-12-13T07:02:10+09:00",
         "persons": [],
-        "start": "2026-12-13T18:00:00+09:00",
-        "allDay": false,
-        "url": "https://x.com/room_vault/status/2131344913493348564",
+        "start": "2027-01-10",
+        "end": "2027-01-12",
+        "allDay": true,
+        "location": "詳細未発表",
+        "url": "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
         "sourceUrls": [
-          "https://x.com/room_vault/status/2131344913493348564",
-          "https://vaultroom.shop/"
+          "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
+          "https://sf.esports.capcom.com/sfl2026/schedule/",
+          "https://archive.capcomprotour.com/?lang=ja",
+          "https://spwn.info/4zHQ7L6"
         ],
         "status": "confirmed",
         "confidence": "high",
-        "notes": "主催VAULTROOMの公式告知で12月13日18:00頃の開始を確認。VAULTROOMとCrazy Raccoonの配信者向けVCR企画。終了日・公式の参加者一覧は未発表。",
-        "location": "オンライン"
+        "lastChecked": "2026-12-13T07:02:10+09:00",
+        "notes": "カプコン発表で、2027年1月10日（日）・11日（月・祝）は両日15:00開始（日本時間）。オンラインLIVE視聴券はSPWNで販売中。カレンダーの2日間表示を維持し、各日の開始時刻はこの詳細に記載。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "sf6-sfl-japan-2026-grand-final",
+        "title": "ストリートファイターリーグ JAPAN 2026 グランドファイナル",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "sfl",
+          "street-fighter-league",
+          "japan",
+          "grand-final",
+          "offline",
+          "official-event"
+        ],
+        "verified_at": "2026-12-13T07:02:10+09:00",
+        "start": "2027-02-23",
+        "end": "2027-02-24",
+        "allDay": true,
+        "location": "東京ビッグサイト 南ホール3・4",
+        "url": "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
+        "sourceUrls": [
+          "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
+          "https://prtimes.jp/main/html/rd/p/000006065.000013450.html",
+          "https://prtimes.jp/main/html/rd/p/000006155.000013450.html",
+          "https://spwn.info/4zHQ7L6"
+        ],
+        "lastChecked": "2026-12-13T07:02:10+09:00",
+        "notes": "2月23日（火・祝）開催。オンラインLIVE視聴券はSPWNで販売中。会場観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。試合開始・終了時刻は未確認のため終日表示。"
       }
     }
   ]
