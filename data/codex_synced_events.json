@@ -2352,9 +2352,10 @@
       "https://www.nasef-nhec.jp/news/2026/12/233/",
       "https://www.nasef-nhec.jp/news/2026/12/257/",
       "https://www.youtube.com/@NASEFJP_nhec",
-      "https://www.twitch.tv/nasefjp_nhec"
+      "https://www.twitch.tv/nasefjp_nhec",
+      "https://www.youtube.com/watch?v=6dw4YRwnJlI"
     ],
-    "url": "https://www.youtube.com/@NASEFJP_nhec",
+    "url": "https://www.youtube.com/watch?v=6dw4YRwnJlI",
     "notes": "10:30開場予定、11:00開演・16:00終了予定。現地は無料・要事前登録、YouTube・Twitchでも無料配信。MCは平岩康佑、実況はふり～だ、解説は立川、アナリストはストーム久保。"
   },
   {
@@ -2435,6 +2436,36 @@
     ],
     "lastChecked": "2026-12-09T19:02:04+09:00",
     "notes": "カプコン発表の放送開始は16:30（日本時間）。YouTubeの配信枠は16:00に設定。Kawano、Fujimura、kincho、Jr.、Wabiichi、inaba、zabutonn、Shutoが出場し、優勝者が日本ワールドウォリアーのCAPCOM CUP 13最終枠を獲得。Hikaruは総合ポイント首位で出場権獲得済み。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "streamer-vcr-story-20261213",
+    "title": "VCR STORY",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "vcr",
+      "vaultroom",
+      "crazy-raccoon"
+    ],
+    "verified_at": "2026-12-12T19:07:46+09:00",
+    "lastChecked": "2026-12-12T19:07:46+09:00",
+    "start": "2026-12-13T18:00:00+09:00",
+    "allDay": false,
+    "url": "https://x.com/room_vault/status/2131344913493348564",
+    "sourceUrls": [
+      "https://x.com/room_vault/status/2131344913493348564",
+      "https://vaultroom.shop/"
+    ],
+    "notes": "主催VAULTROOMの公式告知で12月13日18:00頃の開始を確認。VAULTROOMとCrazy Raccoonの配信者向けVCR企画。終了日・公式の参加者一覧は未発表。",
+    "location": "オンライン"
   },
   {
     "status": "confirmed",
