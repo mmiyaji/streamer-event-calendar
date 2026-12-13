@@ -2564,6 +2564,38 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "id": "sf6-update-20261217-outfit4-precure",
+    "title": "【アップデート】ストリートファイター6 Outfit 4・名探偵プリキュア！コラボ",
+    "category": "sf6",
+    "type": "update",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "global",
+    "tags": [
+      "sf6",
+      "update",
+      "outfit-4",
+      "collaboration"
+    ],
+    "verified_at": "2026-12-14T07:06:03+09:00",
+    "lastChecked": "2026-12-14T07:06:03+09:00",
+    "start": "2026-12-17",
+    "allDay": true,
+    "url": "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
+    "sourceUrls": [
+      "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
+      "https://www.youtube.com/watch?v=5R3T0rKJrCY",
+      "https://prtimes.jp/main/html/rd/p/000006059.000013450.html",
+      "https://www.toei-anim.co.jp/tv/precure/news/2026092001.php"
+    ],
+    "notes": "カプコン公式によると、12月17日にエドモンド本田（メカ本田）、エド、リリーのOutfit 4を配信。聖飢魔IIの書き下ろし曲「押忍 -Os-」を実装し、アバター衣装と称号も配布予定。同日、カプコンと東映アニメーションの発表では「名探偵プリキュア！」のコラボストーリーがバトルハブで配信開始予定。開始時刻は未発表のため終日表示。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "pokemon30-pokemon-visual-art-book-20261218",
     "title": "ポケットモンスター ビジュアルアートブック（30周年記念・全3冊）発売",
     "category": "pokemon",
