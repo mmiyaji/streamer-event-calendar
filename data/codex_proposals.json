@@ -1,40 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T07:06:03+09:00",
+  "generated_at": "2026-12-14T19:04:21+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "sf6-update-20261217-outfit4-precure",
-        "title": "【アップデート】ストリートファイター6 Outfit 4・名探偵プリキュア！コラボ",
-        "category": "sf6",
-        "type": "update",
-        "game": "sf6",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "pokemon30-pokemon-visual-art-book-20261218",
+        "title": "ポケットモンスター ビジュアルアートブック（30周年記念・全3冊）発売",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
         "priority": "major",
         "source": "official",
         "official": true,
-        "region": "global",
+        "region": "jp",
         "tags": [
-          "sf6",
-          "update",
-          "outfit-4",
-          "collaboration"
+          "pokemon30",
+          "merchandise",
+          "book"
         ],
-        "verified_at": "2026-12-14T07:06:03+09:00",
-        "lastChecked": "2026-12-14T07:06:03+09:00",
-        "persons": [],
-        "start": "2026-12-17",
+        "verified_at": "2026-12-14T19:04:21+09:00",
+        "lastChecked": "2026-12-14T19:04:21+09:00",
+        "start": "2026-12-18",
         "allDay": true,
-        "url": "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
         "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
-          "https://www.youtube.com/watch?v=5R3T0rKJrCY",
-          "https://prtimes.jp/main/html/rd/p/000006059.000013450.html",
-          "https://www.toei-anim.co.jp/tv/precure/news/2026092001.php"
+          "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
+          "https://over-lap.co.jp/book/30th-book/Default.aspx",
+          "https://www.atpress.ne.jp/news/7380375",
+          "https://www.pokemoncenter-online.com/9784824018731.html",
+          "https://www.pokemoncenter-online.com/9784824018748.html",
+          "https://www.pokemoncenter-online.com/9784824018755.html"
         ],
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "カプコン公式によると、12月17日にエドモンド本田（メカ本田）、エド、リリーのOutfit 4を配信。聖飢魔IIの書き下ろし曲「押忍 -Os-」を実装し、アバター衣装と称号も配布予定。同日、カプコンと東映アニメーションの発表では「名探偵プリキュア！」のコラボストーリーがバトルハブで配信開始予定。開始時刻は未発表のため終日表示。"
+        "url": "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
+        "notes": "ポケモン公式と発行元オーバーラップが2026年12月18日の全3冊同時発売を案内。発行元の中面追加公開でも同日を確認。ポケモンセンターオンラインの一般販売は12月18日10:00（日本時間）予定。他店の販売時刻は未確認。"
       }
     }
   ]
