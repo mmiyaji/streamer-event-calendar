@@ -2821,6 +2821,34 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "category": "shadowverse_wb",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "shadowverse_wb",
+      "カードパック"
+    ],
+    "verified_at": "2026-12-15T07:01:33+09:00",
+    "lastChecked": "2026-12-15T07:01:33+09:00",
+    "id": "svwb-channel-beyond-christmas-2026-20261221",
+    "title": "しゃどばすチャンネルビヨンド クリスマススペシャル！2026",
+    "type": "stream",
+    "start": "2026-12-21T19:30:00+09:00",
+    "allDay": false,
+    "url": "https://www.youtube.com/live/-pPNhmVKCkE",
+    "sourceUrls": [
+      "https://x.com/shadowverse_jp/status/2132416074817892831",
+      "https://www.youtube.com/live/-pPNhmVKCkE"
+    ],
+    "notes": "Cygames公式アカウントが12月21日19:30の配信と、第11弾カードパックの情報公開を告知。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "category": "pokemon",
     "game": "pokemon",
     "type": "offline_event",
@@ -2920,6 +2948,34 @@
     "end": "2027-01-16",
     "location": "TOWER RECORDS CAFE 福岡店",
     "notes": "2026年12月24日から2027年1月15日まで開催。12月31日から1月4日は休業。加藤純一プロデュースメニューを公式告知で確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "category": "shadowverse_wb",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "shadowverse_wb",
+      "カードパック"
+    ],
+    "verified_at": "2026-12-15T07:01:33+09:00",
+    "lastChecked": "2026-12-15T07:01:33+09:00",
+    "id": "svwb-update-card-pack-11-20261224",
+    "title": "【アップデート】シャドウバースWB 第11弾カードパック追加",
+    "type": "update",
+    "start": "2026-12-24",
+    "allDay": true,
+    "url": "https://x.com/shadowverse_jp/status/2132415317418836367",
+    "sourceUrls": [
+      "https://x.com/shadowverse_jp/status/2132415317418836367",
+      "https://x.com/shadowverse_jp/status/2132416074817892831"
+    ],
+    "notes": "Cygames公式アカウントが12月24日のリリースを告知。メンテナンス予定は14:00〜17:00 JST。リリースの確定時刻とパック名は未発表。詳細は12月21日の公式番組で公開予定。"
   },
   {
     "status": "confirmed",
