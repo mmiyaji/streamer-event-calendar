@@ -2610,17 +2610,20 @@
       "merchandise",
       "book"
     ],
-    "verified_at": "2026-12-10T19:01:53+09:00",
-    "lastChecked": "2026-12-10T19:01:53+09:00",
+    "verified_at": "2026-12-14T19:04:21+09:00",
+    "lastChecked": "2026-12-14T19:04:21+09:00",
     "start": "2026-12-18",
     "allDay": true,
     "sourceUrls": [
       "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
       "https://over-lap.co.jp/book/30th-book/Default.aspx",
-      "https://www.atpress.ne.jp/news/7380375"
+      "https://www.atpress.ne.jp/news/7380375",
+      "https://www.pokemoncenter-online.com/9784824018731.html",
+      "https://www.pokemoncenter-online.com/9784824018748.html",
+      "https://www.pokemoncenter-online.com/9784824018755.html"
     ],
     "url": "https://www.pokemon.co.jp/goods/2026/08/260807_da01.html",
-    "notes": "ポケモン公式と発行元オーバーラップが2026年12月18日の全3冊同時発売を案内。発行元の中面追加公開でも同日を確認。発売時刻は未発表のため終日で1件にまとめた。"
+    "notes": "ポケモン公式と発行元オーバーラップが2026年12月18日の全3冊同時発売を案内。発行元の中面追加公開でも同日を確認。ポケモンセンターオンラインの一般販売は12月18日10:00（日本時間）予定。他店の販売時刻は未確認。"
   },
   {
     "status": "confirmed",
