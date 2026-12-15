@@ -2565,6 +2565,39 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "id": "pokemon30-celebration-box-winners-order-20261216",
+    "title": "ポケモンカード「30th CELEBRATION」BOX 追加抽選の当選者注文期間",
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon",
+      "pokemon30th",
+      "pokemon-card",
+      "lottery",
+      "goods"
+    ],
+    "verified_at": "2026-12-16T07:06:30+09:00",
+    "lastChecked": "2026-12-16T07:06:30+09:00",
+    "start": "2026-12-16T15:00:00+09:00",
+    "end": "2026-12-21T16:59:00+09:00",
+    "allDay": false,
+    "location": "ポケモンセンターオンライン",
+    "url": "https://www.pokemoncenter-online.com/9900000008284.html",
+    "sourceUrls": [
+      "https://www.pokemoncenter-online.com/9900000008284.html",
+      "https://www.pokemoncenter-online.com/9900000008505.html"
+    ],
+    "notes": "12月1〜7日募集の追加抽選。ポケモンセンターオンライン公式の本人認証済み枠・未認証枠とも、抽選結果は12月16日15:00以降、当選者の注文期間は12月16日15:00〜12月21日16:59（日本時間）。対象は拡張パック「30th CELEBRATION」BOXのみ。新規応募や一般販売ではありません。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "もこう"
     ],
@@ -3629,6 +3662,42 @@
     ],
     "notes": "森永製菓の大会案内で2月27日にeスポフィールドで開催と確認。招待選手4名、予選通過4名。開始時刻・配信・観覧募集の詳細は未発表。",
     "location": "eスポフィールド（東京都板橋区）"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "sf6-capcom-cup-13-sfl-world-championship-2026",
+    "title": "CAPCOM CUP 13 / ストリートファイターリーグ ワールドチャンピオンシップ 2026",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "capcom-cup",
+      "cpt",
+      "sfl",
+      "world-championship",
+      "world-finals",
+      "offline",
+      "ryogoku"
+    ],
+    "verified_at": "2026-12-16T07:06:30+09:00",
+    "start": "2027-03-10",
+    "end": "2027-03-15",
+    "allDay": true,
+    "location": "両国国技館",
+    "url": "https://prtimes.jp/main/html/rd/p/000006236.000013450.html",
+    "sourceUrls": [
+      "https://prtimes.jp/main/html/rd/p/000005953.000013450.html",
+      "https://www.capcom.co.jp/ir/news/html/260316b.html",
+      "https://prtimes.jp/main/html/rd/p/000006236.000013450.html"
+    ],
+    "lastChecked": "2026-12-16T07:06:30+09:00",
+    "notes": "両国国技館で2027年3月10〜14日開催。カプコン発表では10〜12日がCAPCOM CUP 13 Day 1〜3、12日はSFL世界選手権のグループ予選も実施。13日はCAPCOM CUP 13 TOP16・決勝、14日はSFL世界選手権決勝。CAPCOM CUP 13出場48選手が確定。会場観戦券の2次先着販売は2026年12月18日19:00（日本時間）からローチケ・AXS。各日の試合開始時刻は未確認のため終日表示。"
   },
   {
     "status": "confirmed",
