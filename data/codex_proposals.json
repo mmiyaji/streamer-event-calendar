@@ -1,51 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T19:00:38+09:00",
+  "generated_at": "2026-12-16T07:06:30+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-mokou-kick-jinro-2-20261216",
-        "title": "KICK人狼2 ～再び、嘘の夜がくる～（もこう出演）",
-        "category": "streamer",
-        "type": "stream",
-        "game": null,
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "streamer",
-          "kick",
-          "人狼"
-        ],
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "もこう"
-        ],
-        "verified_at": "2026-12-15T19:00:38+09:00",
-        "lastChecked": "2026-12-15T19:00:38+09:00",
-        "start": "2026-12-16T19:00:00+09:00",
-        "allDay": false,
-        "url": "https://kick.com/kickjapan",
-        "sourceUrls": [
-          "https://x.com/kickjapan/status/2132308559212024063",
-          "https://webos.kick.com/events",
-          "https://x.com/mokouliszt",
-          "https://kick.com/kickjapan"
-        ],
-        "notes": "KICK Japan公式が12月16日19:00（日本時間）開始と、もこうの出演を告知。本人の公式アカウントも告知をリポスト。本編はKICK Japan、天国部屋はKICKJapan2nd。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "sf6-sfl-japan-2026-playoffs",
-        "title": "ストリートファイターリーグ JAPAN 2026 プレイオフ",
+        "id": "sf6-capcom-cup-13-sfl-world-championship-2026",
+        "title": "CAPCOM CUP 13 / ストリートファイターリーグ ワールドチャンピオンシップ 2026",
         "category": "sf6",
         "type": "tournament",
         "game": "sf6",
@@ -54,105 +15,66 @@
         "official": true,
         "region": "jp",
         "tags": [
+          "capcom-cup",
+          "cpt",
           "sfl",
-          "pro-league",
-          "playoffs",
-          "postseason"
-        ],
-        "verified_at": "2026-12-15T19:00:38+09:00",
-        "start": "2027-01-10",
-        "end": "2027-01-12",
-        "allDay": true,
-        "location": "詳細未発表",
-        "url": "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
-          "https://sf.esports.capcom.com/sfl2026/schedule/",
-          "https://archive.capcomprotour.com/?lang=ja",
-          "https://spwn.info/4zHQ7L6",
-          "https://prtimes.jp/main/html/rd/p/000006217.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000006235.000013450.html"
-        ],
-        "lastChecked": "2026-12-15T19:00:38+09:00",
-        "notes": "カプコン発表で、2027年1月10日（日）・11日（月・祝）は両日15:00開始（日本時間）。オンラインLIVE視聴券はSPWNで販売中。カレンダーの2日間表示を維持し、各日の開始時刻はこの詳細に記載。 1/10 Division S：KADOKAWA FAV gaming vs Saishunkan Sol 熊本、勝者はZETA DIVISION Geeklyと対戦。1/11 Division F：REJECT vs RIDDLE ORDER、勝者はGood 8 Squadと対戦。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "sf6-sfl-japan-2026-grand-final",
-        "title": "ストリートファイターリーグ JAPAN 2026 グランドファイナル",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sfl",
-          "street-fighter-league",
-          "japan",
-          "grand-final",
+          "world-championship",
+          "world-finals",
           "offline",
-          "official-event"
+          "ryogoku"
         ],
-        "verified_at": "2026-12-15T19:00:38+09:00",
-        "start": "2027-02-23",
-        "end": "2027-02-24",
+        "verified_at": "2026-12-16T07:06:30+09:00",
+        "persons": [],
+        "start": "2027-03-10",
+        "end": "2027-03-15",
         "allDay": true,
-        "location": "東京ビッグサイト 南ホール3・4",
-        "url": "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
+        "location": "両国国技館",
+        "url": "https://prtimes.jp/main/html/rd/p/000006236.000013450.html",
         "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000006065.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000006155.000013450.html",
-          "https://spwn.info/4zHQ7L6",
-          "https://l-tike.com/sports/mevent/?mid=766088"
+          "https://prtimes.jp/main/html/rd/p/000005953.000013450.html",
+          "https://www.capcom.co.jp/ir/news/html/260316b.html",
+          "https://prtimes.jp/main/html/rd/p/000006236.000013450.html"
         ],
-        "lastChecked": "2026-12-15T19:00:38+09:00",
-        "notes": "2月23日（火・祝）開催。オンラインLIVE視聴券はSPWNで販売中。会場観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。試合開始・終了時刻は未確認のため終日表示。 会場観戦チケットはローチケの大会ページ、オンライン視聴はSPWNを参照。"
+        "status": "confirmed",
+        "confidence": "high",
+        "lastChecked": "2026-12-16T07:06:30+09:00",
+        "notes": "両国国技館で2027年3月10〜14日開催。カプコン発表では10〜12日がCAPCOM CUP 13 Day 1〜3、12日はSFL世界選手権のグループ予選も実施。13日はCAPCOM CUP 13 TOP16・決勝、14日はSFL世界選手権決勝。CAPCOM CUP 13出場48選手が確定。会場観戦券の2次先着販売は2026年12月18日19:00（日本時間）からローチケ・AXS。各日の試合開始時刻は未確認のため終日表示。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "category": "streamer",
+        "id": "pokemon30-celebration-box-winners-order-20261216",
+        "title": "ポケモンカード「30th CELEBRATION」BOX 追加抽選の当選者注文期間",
+        "category": "pokemon",
         "type": "offline_event",
-        "game": null,
+        "game": "pokemon",
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "hyper-game-final",
-          "memorial-cafe",
-          "collaboration-cafe"
+          "pokemon",
+          "pokemon30th",
+          "pokemon-card",
+          "lottery",
+          "goods"
         ],
-        "verified_at": "2026-12-15T19:00:38+09:00",
-        "lastChecked": "2026-12-15T19:00:38+09:00",
-        "persons": [
-          "加藤純一"
-        ],
-        "allDay": true,
-        "url": "https://openrec.store/blogs/news/hygfinal-memorial-cafe-tower-records-cafe",
+        "verified_at": "2026-12-16T07:06:30+09:00",
+        "lastChecked": "2026-12-16T07:06:30+09:00",
+        "persons": [],
+        "start": "2026-12-16T15:00:00+09:00",
+        "end": "2026-12-21T16:59:00+09:00",
+        "allDay": false,
+        "location": "ポケモンセンターオンライン",
+        "url": "https://www.pokemoncenter-online.com/9900000008284.html",
         "sourceUrls": [
-          "https://openrec.store/blogs/news/hygfinal-memorial-cafe-tower-records-cafe",
-          "https://towershibuya.jp/news/2026/11/21/237728",
-          "https://t.pia.jp/pia/events/hypergame-cafe/",
-          "https://x.com/TRC_Shibuya"
+          "https://www.pokemoncenter-online.com/9900000008284.html",
+          "https://www.pokemoncenter-online.com/9900000008505.html"
         ],
-        "confidence": "high",
         "status": "confirmed",
-        "id": "hypergame-final-memorial-cafe-shibuya-20261215",
-        "title": "配信者ハイパーゲーム大会 FINAL Memorial Cafe（渋谷）",
-        "start": "2026-12-15",
-        "end": "2027-01-12",
-        "location": "TOWER RECORDS CAFE 渋谷店",
-        "notes": "2026年12月15日から2027年1月11日まで開催。12月31日から1月4日は休業。加藤純一プロデュースメニューを公式告知で確認。 来店券はチケットぴあの前期・後期案内を参照。当日の案内は渋谷店公式X。グッズは店内利用者が対象。"
+        "confidence": "high",
+        "notes": "12月1〜7日募集の追加抽選。ポケモンセンターオンライン公式の本人認証済み枠・未認証枠とも、抽選結果は12月16日15:00以降、当選者の注文期間は12月16日15:00〜12月21日16:59（日本時間）。対象は拡張パック「30th CELEBRATION」BOXのみ。新規応募や一般販売ではありません。"
       }
     }
   ]
