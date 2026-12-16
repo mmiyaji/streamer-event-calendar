@@ -2632,6 +2632,7 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "url": "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
     "id": "sf6-update-20261217-outfit4-precure",
     "title": "【アップデート】ストリートファイター6 Outfit 4・名探偵プリキュア！コラボ",
     "category": "sf6",
@@ -2647,18 +2648,18 @@
       "outfit-4",
       "collaboration"
     ],
-    "verified_at": "2026-12-14T07:06:03+09:00",
-    "lastChecked": "2026-12-14T07:06:03+09:00",
+    "verified_at": "2026-12-16T18:57:05+09:00",
+    "lastChecked": "2026-12-16T18:57:05+09:00",
     "start": "2026-12-17",
     "allDay": true,
-    "url": "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
     "sourceUrls": [
       "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
       "https://www.youtube.com/watch?v=5R3T0rKJrCY",
       "https://prtimes.jp/main/html/rd/p/000006059.000013450.html",
-      "https://www.toei-anim.co.jp/tv/precure/news/2026092001.php"
+      "https://www.toei-anim.co.jp/tv/precure/news/2026092001.php",
+      "https://x.com/StreetFighterJA/status/2132659866254954570"
     ],
-    "notes": "カプコン公式によると、12月17日にエドモンド本田（メカ本田）、エド、リリーのOutfit 4を配信。聖飢魔IIの書き下ろし曲「押忍 -Os-」を実装し、アバター衣装と称号も配布予定。同日、カプコンと東映アニメーションの発表では「名探偵プリキュア！」のコラボストーリーがバトルハブで配信開始予定。開始時刻は未発表のため終日表示。"
+    "notes": "カプコン公式によると、12月17日にエドモンド本田（メカ本田）、エド、リリーのOutfit 4を配信。聖飢魔IIの書き下ろし曲「押忍 -Os-」を実装し、アバター衣装と称号も配布予定。同日、カプコンと東映アニメーションの発表では「名探偵プリキュア！」のコラボストーリーがバトルハブで配信開始予定。衣装・コラボの開始時刻は未発表のため終日表示。カプコン公式告知では12月17日12:00〜17:00（JST）にサーバーメンテナンス予定。バトルバランス調整を予定しており、変更リストはメンテナンス開始時に公開予定。"
   },
   {
     "status": "confirmed",
@@ -3075,6 +3076,37 @@
     ],
     "notes": "森永製菓の大会案内で、試合は12:00開始予定、公式配信は17:30開始と確認。カレンダーは配信開始時刻。出場申込は12月21日23:59まで（先着256人）。",
     "location": "オンライン"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "url": "https://www.youtube.com/watch?v=SBo9igtxlbE",
+    "id": "svwb-premier-series-2026-round12",
+    "title": "Shadowverse Premier Series 26-27 第12節",
+    "category": "shadowverse_wb",
+    "type": "tournament",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pro-league",
+      "premier-series",
+      "regular-season"
+    ],
+    "allDay": false,
+    "location": "オンライン配信",
+    "verified_at": "2026-12-16T18:57:05+09:00",
+    "start": "2026-12-27T12:30:00+09:00",
+    "sourceUrls": [
+      "https://ps.shadowverse-wb.com/26-27/schedule-results/",
+      "https://ps.shadowverse-wb.com/26-27/news/309/",
+      "https://www.youtube.com/watch?v=SBo9igtxlbE"
+    ],
+    "lastChecked": "2026-12-16T18:57:05+09:00",
+    "notes": "プロリーグのレギュラーシーズン第12節。前半・後半を12月27日に実施予定。公式Shadowverse Channelの本配信は12:30（JST）開始予定。試合開始・終了の正確な時刻は未確認。"
   },
   {
     "status": "confirmed",
