@@ -2598,6 +2598,39 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "id": "pokemon30-premium-deck-set-winners-order-20261216",
+    "title": "ポケモンカード「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」当選者注文期間",
+    "start": "2026-12-16T17:00:00+09:00",
+    "end": "2026-12-21T16:59:00+09:00",
+    "allDay": false,
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon",
+      "pokemon30th",
+      "pokemon-card",
+      "lottery",
+      "goods"
+    ],
+    "url": "https://www.support.pokemoncenter-online.com/--6b06c358c83db22b9e2d476a",
+    "sourceUrls": [
+      "https://www.support.pokemoncenter-online.com/--6b06c358c83db22b9e2d476a",
+      "https://www.pokemoncenter-online.com/9900000008512.html"
+    ],
+    "location": "ポケモンセンターオンライン",
+    "verified_at": "2026-12-17T07:01:00+09:00",
+    "lastChecked": "2026-12-17T07:01:00+09:00",
+    "notes": "ポケモンセンターオンラインで12月1〜7日に応募を受け付けた追加抽選の当選者のみ注文可能。結果発表は12月16日17:00以降。 新規応募や一般販売ではありません。既掲載の拡張パックBOXとは別商品です。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "もこう"
     ],
@@ -2660,6 +2693,40 @@
       "https://x.com/StreetFighterJA/status/2132659866254954570"
     ],
     "notes": "カプコン公式によると、12月17日にエドモンド本田（メカ本田）、エド、リリーのOutfit 4を配信。聖飢魔IIの書き下ろし曲「押忍 -Os-」を実装し、アバター衣装と称号も配布予定。同日、カプコンと東映アニメーションの発表では「名探偵プリキュア！」のコラボストーリーがバトルハブで配信開始予定。衣装・コラボの開始時刻は未発表のため終日表示。カプコン公式告知では12月17日12:00〜17:00（JST）にサーバーメンテナンス予定。バトルバランス調整を予定しており、変更リストはメンテナンス開始時に公開予定。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "pokemon30-futuristic-box-winners-order-20261217",
+    "title": "ポケモンカード「30th CELEBRATION FUTURISTIC BOX」当選者注文期間",
+    "start": "2026-12-17T15:00:00+09:00",
+    "end": "2026-12-22T16:59:00+09:00",
+    "allDay": false,
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pokemon",
+      "pokemon30th",
+      "pokemon-card",
+      "lottery",
+      "goods"
+    ],
+    "url": "https://www.support.pokemoncenter-online.com/--6b0d098bb5e3a1f559fdc89d",
+    "sourceUrls": [
+      "https://www.support.pokemoncenter-online.com/--6b0d098bb5e3a1f559fdc89d",
+      "https://www.pokemoncenter-online.com/4521329463872.html",
+      "https://www.pokemoncenter-online.com/9900000008529.html"
+    ],
+    "location": "ポケモンセンターオンライン",
+    "verified_at": "2026-12-17T07:01:00+09:00",
+    "lastChecked": "2026-12-17T07:01:00+09:00",
+    "notes": "ポケモンセンターオンラインで12月1〜7日に応募を受け付けた追加抽選の当選者のみ注文可能。結果発表は12月17日15:00以降。 新規応募や一般販売ではありません。既掲載の拡張パックBOXとは別商品です。"
   },
   {
     "status": "confirmed",
@@ -2752,8 +2819,8 @@
     "source": "official",
     "official": true,
     "region": "jp",
-    "verified_at": "2026-11-23T19:05:20+09:00",
-    "lastChecked": "2026-11-23T19:05:20+09:00",
+    "verified_at": "2026-12-17T07:01:00+09:00",
+    "lastChecked": "2026-12-17T07:01:00+09:00",
     "allDay": true,
     "id": "svwb-bo3-showdown-vol4-grand-finals-20261219",
     "title": "Shadowverse BO3 Showdown Vol.4 Grand Finals",
@@ -2766,13 +2833,18 @@
     ],
     "start": "2026-12-19",
     "end": null,
-    "url": "https://shadowverse-wb.com/ja/news/detail/?id=01M60SHVK48GBHTDSAV0XB80Z8",
+    "url": "https://www.youtube.com/watch?v=uZAqOWGrTmI",
     "sourceUrls": [
-      "https://shadowverse-wb.com/ja/news/detail/?id=01M60SHVK48GBHTDSAV0XB80Z8"
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M60SHVK48GBHTDSAV0XB80Z8",
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M8TWBSY54DHCA5TKFF294QWT",
+      "https://www.youtube.com/watch?v=uZAqOWGrTmI"
     ],
-    "notes": "大会公式アカウント告知でGrand Finals日12月19日を確認。Masters Cup優勝者など参加権利取得者限定。開始時刻は告知で未確認。 公式ニュースページ本文はHTML抽出で確認できず、公式アカウント告知の表示内容を照合。"
+    "notes": "大会公式アカウント告知でGrand Finals日12月19日を確認。Masters Cup優勝者など参加権利取得者限定。開始時刻は告知で未確認。 公式ニュースページ本文はHTML抽出で確認できず、公式アカウント告知の表示内容を照合。 12月19日12:00（JST）から公式番組「Shadowverse Grand Stage ニーゲルヘリア神殺事件」で配信。これは番組全体の開始時刻で、この決勝の個別開始時刻ではありません。この決勝は収録配信です。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "svwb-girls-battle-fes-2026-season4-final",
     "title": "Shadowverse Girls Battle Fes 2026 Season 4 決勝大会",
     "category": "shadowverse_wb",
@@ -2787,20 +2859,22 @@
       "season-4",
       "final"
     ],
-    "verified_at": "2026-11-05T19:01:04+09:00",
-    "lastChecked": "2026-11-05T19:01:04+09:00",
-    "persons": [],
+    "verified_at": "2026-12-17T07:01:00+09:00",
+    "lastChecked": "2026-12-17T07:01:00+09:00",
     "start": "2026-12-19",
     "allDay": true,
     "sourceUrls": [
-      "https://shadowverse-wb.com/ja/news/detail/?id=01M6N70182ZQ4XTX8Y3WZJ29A7"
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M6N70182ZQ4XTX8Y3WZJ29A7",
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M8TWBSY54DHCA5TKFF294QWT",
+      "https://www.youtube.com/watch?v=uZAqOWGrTmI"
     ],
-    "url": "https://shadowverse-wb.com/ja/news/detail/?id=01M6N70182ZQ4XTX8Y3WZJ29A7",
-    "status": "confirmed",
-    "confidence": "high",
-    "notes": "Cygames運営公式の11月5日告知で決勝大会12月19日と配信予定を確認。大阪12月5日・東京12月6日の予選から各2名が進出。優勝賞金10万円、Queen’s Premier Championship 26-27参加権。決勝開始時刻・会場は未発表のため終日登録。"
+    "url": "https://www.youtube.com/watch?v=uZAqOWGrTmI",
+    "notes": "Cygames運営公式の11月5日告知で決勝大会12月19日と配信予定を確認。大阪12月5日・東京12月6日の予選から各2名が進出。優勝賞金10万円、Queen’s Premier Championship 26-27参加権。決勝開始時刻・会場は未発表のため終日登録。 12月19日12:00（JST）から公式番組「Shadowverse Grand Stage ニーゲルヘリア神殺事件」で配信。これは番組全体の開始時刻で、この決勝の個別開始時刻ではありません。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "svwb-u22-championship-2026-winter-grand-finals",
     "title": "Shadowverse U-22 Championship 2026 Winter Grand Finals",
     "category": "shadowverse_wb",
@@ -2816,18 +2890,17 @@
       "winter",
       "grand-finals"
     ],
-    "persons": [],
     "start": "2026-12-19",
     "allDay": true,
-    "url": "https://shadowverse-wb.com/ja/news/detail/?id=01M5YJ1F4109RSRQZGGC7MS082",
+    "url": "https://www.youtube.com/watch?v=uZAqOWGrTmI",
     "sourceUrls": [
-      "https://shadowverse-wb.com/ja/news/detail/?id=01M5YJ1F4109RSRQZGGC7MS082"
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M5YJ1F4109RSRQZGGC7MS082",
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M8TWBSY54DHCA5TKFF294QWT",
+      "https://www.youtube.com/watch?v=uZAqOWGrTmI"
     ],
-    "verified_at": "2026-10-30T18:59:05+09:00",
-    "lastChecked": "2026-10-30T18:59:05+09:00",
-    "status": "confirmed",
-    "confidence": "high",
-    "notes": "Cygames公式ニュース本文を公開Information API経由で確認。Winter Grand Finalsは12月19日開催・配信予定。11月予選は11月23日、エントリーは10月30日〜11月15日23:59。Grand Finals優勝賞金30万円、準優勝15万円。開始時刻・会場は本文未記載のため終日登録。"
+    "verified_at": "2026-12-17T07:01:00+09:00",
+    "lastChecked": "2026-12-17T07:01:00+09:00",
+    "notes": "Cygames公式ニュース本文を公開Information API経由で確認。Winter Grand Finalsは12月19日開催・配信予定。11月予選は11月23日、エントリーは10月30日〜11月15日23:59。Grand Finals優勝賞金30万円、準優勝15万円。開始時刻・会場は本文未記載のため終日登録。 12月19日12:00（JST）から公式番組「Shadowverse Grand Stage ニーゲルヘリア神殺事件」で配信。これは番組全体の開始時刻で、この決勝の個別開始時刻ではありません。"
   },
   {
     "id": "sf6-tokoyami-festival-3-20261220",
