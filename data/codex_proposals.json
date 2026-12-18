@@ -1,77 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:18:20+09:00",
+  "generated_at": "2026-12-18T19:02:00+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "url": "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
-        "id": "sf6-update-20261217-outfit4-precure",
-        "title": "【アップデート】ストリートファイター6 Outfit 4・名探偵プリキュア！コラボ",
+        "id": "sf6-tokoyami-festival-3-20261220",
+        "title": "常闇祭3（ストリートファイター6 3on3大会）",
         "category": "sf6",
-        "type": "update",
+        "type": "tournament",
         "game": "sf6",
         "priority": "major",
         "source": "official",
         "official": true,
-        "region": "global",
-        "tags": [
-          "sf6",
-          "update",
-          "outfit-4",
-          "collaboration"
-        ],
-        "verified_at": "2026-12-17T19:18:20+09:00",
-        "lastChecked": "2026-12-17T19:18:20+09:00",
-        "start": "2026-12-17",
-        "allDay": true,
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006205.000013450.html",
-          "https://www.youtube.com/watch?v=5R3T0rKJrCY",
-          "https://prtimes.jp/main/html/rd/p/000006059.000013450.html",
-          "https://www.toei-anim.co.jp/tv/precure/news/2026092001.php",
-          "https://x.com/StreetFighterJA/status/2132659866254954570",
-          "https://www.streetfighter.com/6/buckler/ja-jp/battle_change/20261217"
-        ],
-        "notes": "カプコン公式によると、12月17日にエドモンド本田（メカ本田）、エド、リリーのOutfit 4を配信。聖飢魔IIの書き下ろし曲「押忍 -Os-」を実装し、アバター衣装と称号も配布予定。同日、カプコンと東映アニメーションの発表では「名探偵プリキュア！」のコラボストーリーがバトルハブで配信開始予定。衣装・コラボの開始時刻は未発表のため終日表示。カプコン公式告知では12月17日12:00〜17:00（JST）にサーバーメンテナンス予定。カプコン公式Buckler’s Boot Campで12月17日のバトル変更リストを公開。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "streamer-pizaradio-jinro-20270109",
-        "title": "ピザラ人狼2027 オーイシ×加藤のピザラジオSP",
-        "category": "streamer",
-        "type": "stream",
-        "priority": "normal",
-        "source": "official",
-        "official": true,
         "region": "jp",
         "tags": [
-          "streamer",
-          "pizaradio",
-          "jinro"
+          "sf6",
+          "3on3",
+          "open-tournament"
         ],
-        "verified_at": "2026-12-17T19:18:20+09:00",
-        "lastChecked": "2026-12-17T19:18:20+09:00",
-        "persons": [
-          "加藤純一",
-          "こく兄"
-        ],
-        "start": "2027-01-09T18:00:00+09:00",
+        "persons": [],
+        "start": "2026-12-20T12:00:00+09:00",
         "allDay": false,
+        "url": "https://x.com/tokoyamitowa/status/2120148255355109406",
         "sourceUrls": [
-          "https://x.com/okpizzaradio/status/2133188105662521594",
-          "https://www.youtube.com/watch?v=axCS7ahTaBA"
+          "https://x.com/tokoyamitowa/status/2120148255355109406",
+          "https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw"
         ],
-        "url": "https://www.youtube.com/watch?v=axCS7ahTaBA",
-        "confidence": "high",
         "status": "confirmed",
-        "notes": "オーイシ×加藤のピザラジオ公式が1月9日18時からの生配信と加藤純一・こく兄の出演を告知。公式YouTubeチャンネルの配信予定と照合。終了時刻は未発表。",
-        "game": null
+        "confidence": "high",
+        "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。\n予選トーナメント表（Tonamel）：https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw",
+        "verified_at": "2026-12-18T19:02:00+09:00",
+        "lastChecked": "2026-12-18T19:02:00+09:00"
       }
     }
   ]
