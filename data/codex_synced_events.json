@@ -2904,6 +2904,9 @@
     "notes": "Cygames公式ニュース本文を公開Information API経由で確認。Winter Grand Finalsは12月19日開催・配信予定。11月予選は11月23日、エントリーは10月30日〜11月15日23:59。Grand Finals優勝賞金30万円、準優勝15万円。開始時刻・会場は本文未記載のため終日登録。 12月19日12:00（JST）から公式番組「Shadowverse Grand Stage ニーゲルヘリア神殺事件」で配信。これは番組全体の開始時刻で、この決勝の個別開始時刻ではありません。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "sf6-tokoyami-festival-3-20261220",
     "title": "常闇祭3（ストリートファイター6 3on3大会）",
     "category": "sf6",
@@ -2918,18 +2921,16 @@
       "3on3",
       "open-tournament"
     ],
-    "persons": [],
     "start": "2026-12-20T12:00:00+09:00",
     "allDay": false,
     "url": "https://x.com/tokoyamitowa/status/2120148255355109406",
     "sourceUrls": [
-      "https://x.com/tokoyamitowa/status/2120148255355109406"
+      "https://x.com/tokoyamitowa/status/2120148255355109406",
+      "https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw"
     ],
-    "status": "confirmed",
-    "confidence": "high",
-    "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。",
-    "verified_at": "2026-11-13T07:04:57.675987+09:00",
-    "lastChecked": "2026-11-13T07:04:57.675987+09:00"
+    "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。\n予選トーナメント表（Tonamel）：https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw",
+    "verified_at": "2026-12-18T19:02:00+09:00",
+    "lastChecked": "2026-12-18T19:02:00+09:00"
   },
   {
     "status": "confirmed",
