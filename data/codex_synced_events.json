@@ -2956,14 +2956,16 @@
     ],
     "start": "2026-12-20T12:00:00+09:00",
     "allDay": false,
-    "url": "https://x.com/tokoyamitowa/status/2120148255355109406",
+    "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw",
     "sourceUrls": [
       "https://x.com/tokoyamitowa/status/2120148255355109406",
-      "https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw"
+      "https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw",
+      "https://www.youtube.com/watch?v=nOIH8ja_WKw",
+      "https://schedule.hololive.tv/"
     ],
-    "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。\n予選トーナメント表（Tonamel）：https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw",
-    "verified_at": "2026-12-18T19:02:00+09:00",
-    "lastChecked": "2026-12-18T19:02:00+09:00"
+    "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。\n予選トーナメント表（Tonamel）：https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw\n公式配信（常闇トワ・YouTube）：https://www.youtube.com/watch?v=nOIH8ja_WKw。ホロライブ公式配信予定表で12/20 12:00 JSTを確認。",
+    "verified_at": "2026-12-19T18:57:26+09:00",
+    "lastChecked": "2026-12-19T18:57:26+09:00"
   },
   {
     "status": "confirmed",
