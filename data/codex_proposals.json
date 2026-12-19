@@ -1,74 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T07:02:01+09:00",
+  "generated_at": "2026-12-19T18:57:26+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "category": "streamer",
-        "priority": "normal",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "sf6-tokoyami-festival-3-20261220",
+        "title": "常闇祭3（ストリートファイター6 3on3大会）",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
-        "status": "confirmed",
-        "confidence": "high",
-        "verified_at": "2026-12-19T07:02:01+09:00",
-        "lastChecked": "2026-12-19T07:02:01+09:00",
-        "allDay": false,
-        "id": "streamer-the-dfm-day-naruo-sf6-20261219",
-        "title": "THE DFM DAY：なるお軍 vs 板橋軍 5vs5 チーム戦（スト6）",
-        "type": "offline_event",
-        "game": "sf6",
         "tags": [
           "sf6",
-          "dfm",
-          "offline"
+          "3on3",
+          "open-tournament"
         ],
-        "persons": [
-          "なるお",
-          "板橋ザンギエフ",
-          "アール"
-        ],
-        "start": "2026-12-19T15:00:00+09:00",
-        "end": "2026-12-19T17:00:00+09:00",
-        "url": "https://team-detonation.net/news/53135",
-        "sourceUrls": [
-          "https://team-detonation.net/news/53135"
-        ],
-        "notes": "主催者で、なるおの所属先でもあるDetonatioN FocusMeが第二部の出演と日時を告知。会場はエディオン横浜西口本店6F オクタゴン。観覧無料。配信の有無は未確認。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "category": "streamer",
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "status": "confirmed",
-        "confidence": "high",
-        "verified_at": "2026-12-19T07:02:01+09:00",
-        "lastChecked": "2026-12-19T07:02:01+09:00",
+        "start": "2026-12-20T12:00:00+09:00",
         "allDay": false,
-        "id": "streamer-tft-fast8-4-main-20261220",
-        "title": "TFT 第4回 FAST8 本配信（なるお出演）",
-        "type": "tournament",
-        "game": "tft",
-        "tags": [
-          "tft",
-          "fast8"
-        ],
-        "persons": [
-          "なるお"
-        ],
-        "start": "2026-12-20T18:00:00+09:00",
-        "url": "https://www.youtube.com/watch?v=mtyyJUTQlTw",
+        "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw",
         "sourceUrls": [
-          "https://www.youtube.com/watch?v=mtyyJUTQlTw",
-          "https://x.com/PlayTFTJP/status/2133487374202241522"
+          "https://x.com/tokoyamitowa/status/2120148255355109406",
+          "https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw",
+          "https://www.youtube.com/watch?v=nOIH8ja_WKw",
+          "https://schedule.hololive.tv/"
         ],
-        "notes": "TFT日本公式の本配信ページで12月20日の本番、なるおのTEAM A参加、配信枠の開始時刻18:00（JST）を確認。なるお本人も公式告知を引用し出場を表明。12月18日は講座・練習、19日は練習。個別の試合開始時刻と終了時刻は未確認。"
+        "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。\n予選トーナメント表（Tonamel）：https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw\n公式配信（常闇トワ・YouTube）：https://www.youtube.com/watch?v=nOIH8ja_WKw。ホロライブ公式配信予定表で12/20 12:00 JSTを確認。",
+        "verified_at": "2026-12-19T18:57:26+09:00",
+        "lastChecked": "2026-12-19T18:57:26+09:00"
       }
     }
   ]
