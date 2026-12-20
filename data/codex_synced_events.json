@@ -3015,16 +3015,17 @@
       "topanga",
       "u22"
     ],
-    "verified_at": "2026-12-08T18:59:36+09:00",
-    "lastChecked": "2026-12-08T18:59:36+09:00",
+    "verified_at": "2026-12-20T19:04:22+09:00",
+    "lastChecked": "2026-12-20T19:04:22+09:00",
     "start": "2026-12-21T18:00:00+09:00",
     "allDay": false,
     "sourceUrls": [
       "https://topanga.co.jp/topanga-championship-futures/",
-      "https://cellorb.jp/news/2026/12/04/1056/"
+      "https://cellorb.jp/news/2026/12/04/1056/",
+      "https://wizfan.io/events/topanga-cs-futures/tickets"
     ],
     "url": "https://topanga.co.jp/topanga-championship-futures/",
-    "notes": "3人の決勝トーナメント。優勝者には次回TOPANGA CHAMPIONSHIP出場権。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。"
+    "notes": "3人の決勝トーナメント。優勝者には次回TOPANGA CHAMPIONSHIP出場権。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。\n決勝は第1試合がtako対ハイテイ、第2試合がすさ対第1試合の勝者。決勝のみのオンライン視聴券は400円。"
   },
   {
     "status": "confirmed",
@@ -3053,6 +3054,42 @@
       "https://www.youtube.com/live/-pPNhmVKCkE"
     ],
     "notes": "Cygames公式アカウントが12月21日19:30の配信と、第11弾カードパックの情報公開を告知。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "らいじん",
+      "しゃるる",
+      "スタンミ",
+      "じゃすぱー",
+      "たぬき忍者"
+    ],
+    "id": "streamer-gemagema-christmas-20261222",
+    "title": "げまげまクリスマス会配信 〜でかい鳥を焼こう〜",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "gemagema",
+      "christmas"
+    ],
+    "start": "2026-12-22T16:00:00+09:00",
+    "allDay": false,
+    "url": "https://www.twitch.tv/gemaxgema",
+    "sourceUrls": [
+      "https://x.com/gamersxgamers/status/2133791279716991115",
+      "https://x.com/syaruruuu/status/2133825423041786138",
+      "https://www.twitch.tv/gemaxgema"
+    ],
+    "notes": "げまげま公式が12月22日16:00ごろ（日本時間）の開始とメンバー5人の出演を案内。出演者のしゃるるも主催告知を引用。配信はTwitchのげまげま公式チャンネル。開始時刻は目安で、終了時刻は未発表。",
+    "verified_at": "2026-12-20T19:04:22+09:00",
+    "lastChecked": "2026-12-20T19:04:22+09:00"
   },
   {
     "status": "confirmed",
