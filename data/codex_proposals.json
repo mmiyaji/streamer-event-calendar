@@ -1,15 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:57:26+09:00",
+  "generated_at": "2026-12-20T19:04:22+09:00",
   "changes": [
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-gemagema-christmas-20261222",
+        "title": "げまげまクリスマス会配信 〜でかい鳥を焼こう〜",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "streamer",
+          "gemagema",
+          "christmas"
+        ],
+        "persons": [
+          "らいじん",
+          "しゃるる",
+          "スタンミ",
+          "じゃすぱー",
+          "たぬき忍者"
+        ],
+        "start": "2026-12-22T16:00:00+09:00",
+        "allDay": false,
+        "url": "https://www.twitch.tv/gemaxgema",
+        "sourceUrls": [
+          "https://x.com/gamersxgamers/status/2133791279716991115",
+          "https://x.com/syaruruuu/status/2133825423041786138",
+          "https://www.twitch.tv/gemaxgema"
+        ],
+        "notes": "げまげま公式が12月22日16:00ごろ（日本時間）の開始とメンバー5人の出演を案内。出演者のしゃるるも主催告知を引用。配信はTwitchのげまげま公式チャンネル。開始時刻は目安で、終了時刻は未発表。",
+        "status": "confirmed",
+        "confidence": "high",
+        "verified_at": "2026-12-20T19:04:22+09:00",
+        "lastChecked": "2026-12-20T19:04:22+09:00"
+      }
+    },
     {
       "operation": "upsert",
       "event": {
         "status": "confirmed",
         "confidence": "high",
         "persons": [],
-        "id": "sf6-tokoyami-festival-3-20261220",
-        "title": "常闇祭3（ストリートファイター6 3on3大会）",
+        "id": "sf6-topanga-championship-futures-u22-2026-final",
+        "title": "TOPANGA CHAMPIONSHIP FUTURES U-22 決勝",
         "category": "sf6",
         "type": "tournament",
         "game": "sf6",
@@ -19,21 +58,20 @@
         "region": "jp",
         "tags": [
           "sf6",
-          "3on3",
-          "open-tournament"
+          "topanga",
+          "u22"
         ],
-        "start": "2026-12-20T12:00:00+09:00",
+        "verified_at": "2026-12-20T19:04:22+09:00",
+        "lastChecked": "2026-12-20T19:04:22+09:00",
+        "start": "2026-12-21T18:00:00+09:00",
         "allDay": false,
-        "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw",
         "sourceUrls": [
-          "https://x.com/tokoyamitowa/status/2120148255355109406",
-          "https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw",
-          "https://www.youtube.com/watch?v=nOIH8ja_WKw",
-          "https://schedule.hololive.tv/"
+          "https://topanga.co.jp/topanga-championship-futures/",
+          "https://cellorb.jp/news/2026/12/04/1056/",
+          "https://wizfan.io/events/topanga-cs-futures/tickets"
         ],
-        "notes": "主催者の常闇トワの公式告知で12月20日12時開始予定を確認。3on3オープントーナメント。時刻は変更の可能性あり。終了時刻未確認。\n予選トーナメント表（Tonamel）：https://tonamel.com/competition/3onz1/tournament?tournament_id=dG91cm5hbWVudC8xNTY5NDk4MjU4OTA3MjAxNTYw\n公式配信（常闇トワ・YouTube）：https://www.youtube.com/watch?v=nOIH8ja_WKw。ホロライブ公式配信予定表で12/20 12:00 JSTを確認。",
-        "verified_at": "2026-12-19T18:57:26+09:00",
-        "lastChecked": "2026-12-19T18:57:26+09:00"
+        "url": "https://topanga.co.jp/topanga-championship-futures/",
+        "notes": "3人の決勝トーナメント。優勝者には次回TOPANGA CHAMPIONSHIP出場権。主催のTOPANGA公式「MATCH SCHEDULE」記載の配信開始は18:00 JST。Wizfanで有料配信（各日の冒頭試合は無料予定）。\n決勝は第1試合がtako対ハイテイ、第2試合がすさ対第1試合の勝者。決勝のみのオンライン視聴券は400円。"
       }
     }
   ]
