@@ -3095,6 +3095,35 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-21T19:02:54+09:00",
+    "lastChecked": "2026-12-21T19:02:54+09:00",
+    "id": "sf6-topanga-mouwan-grand-prix-2026",
+    "title": "勝ちたがりTV 毛～腕グランプリ26’",
+    "category": "sf6",
+    "type": "tournament",
+    "game": "sf6",
+    "tags": [
+      "sf6",
+      "topanga"
+    ],
+    "start": "2026-12-22T20:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://x.com/topangajapan/status/2132844697559376297",
+      "https://www.youtube.com/@TOPANGA_JPN",
+      "https://www.twitch.tv/topangatv"
+    ],
+    "url": "https://x.com/topangajapan/status/2132844697559376297",
+    "notes": "TOPANGAが組み合わせと通常より1時間早い日本時間20:00開始を告知。過去大会の上位者による招待制の年次大会。YouTubeとTwitchは公式チャンネルで、個別の配信URLではない。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "category": "pokemon",
     "game": "pokemon",
     "type": "offline_event",
@@ -3254,6 +3283,38 @@
       "https://x.com/shadowverse_jp/status/2132416074817892831"
     ],
     "notes": "Cygames公式アカウントが12月24日のリリースを告知。メンテナンス予定は14:00〜17:00 JST。リリースの確定時刻とパック名は未発表。詳細は12月21日の公式番組で公開予定。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "獅白ぼたん"
+    ],
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-21T19:02:54+09:00",
+    "lastChecked": "2026-12-21T19:02:54+09:00",
+    "id": "sf6-shishirobotan-xmas-tounight-3-20261224",
+    "title": "獅白ぼたんとクリスマス闘night III",
+    "category": "sf6",
+    "type": "offline_event",
+    "game": "sf6",
+    "tags": [
+      "sf6",
+      "hololive"
+    ],
+    "start": "2026-12-24T21:00:00+09:00",
+    "end": "2026-12-25T05:00:00+09:00",
+    "allDay": false,
+    "location": "esports Style UENO（東京・上野）",
+    "sourceUrls": [
+      "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
+      "https://shop.hololivepro.com/products/shishirobotan_xmas_tounight_3"
+    ],
+    "url": "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
+    "notes": "主催者の案内による会場イベントの予定時刻。YouTubeでライブ配信予定だが、配信枠のURLと配信のみの開始時刻は未確認。"
   },
   {
     "status": "confirmed",
@@ -3662,9 +3723,9 @@
       "https://x.com/gamersxgamers/status/2132777703455764757",
       "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw"
     ],
-    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。",
-    "verified_at": "2026-12-21T07:04:16+09:00",
-    "lastChecked": "2026-12-21T07:04:16+09:00",
+    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。",
+    "verified_at": "2026-12-21T19:02:54+09:00",
+    "lastChecked": "2026-12-21T19:02:54+09:00",
     "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
   },
   {
