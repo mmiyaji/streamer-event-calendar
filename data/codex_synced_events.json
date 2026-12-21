@@ -2455,16 +2455,17 @@
       "vaultroom",
       "crazy-raccoon"
     ],
-    "verified_at": "2026-12-12T19:07:46+09:00",
-    "lastChecked": "2026-12-12T19:07:46+09:00",
+    "verified_at": "2026-12-22T06:57:31+09:00",
+    "lastChecked": "2026-12-22T06:57:31+09:00",
     "start": "2026-12-13T18:00:00+09:00",
     "allDay": false,
     "url": "https://x.com/room_vault/status/2131344913493348564",
     "sourceUrls": [
       "https://x.com/room_vault/status/2131344913493348564",
-      "https://vaultroom.shop/"
+      "https://vaultroom.shop/",
+      "https://x.com/room_vault/status/2134575079350771974"
     ],
-    "notes": "主催VAULTROOMの公式告知で12月13日18:00頃の開始を確認。VAULTROOMとCrazy Raccoonの配信者向けVCR企画。終了日・公式の参加者一覧は未発表。",
+    "notes": "主催VAULTROOMの公式告知で12月13日18:00頃の開始を確認。VAULTROOMとCrazy Raccoonの配信者向けVCR企画。終了日・公式の参加者一覧は未発表。 12月21日・22日（日本時間）はメンテナンスのため休止とVAULTROOMが告知。再開日時は未確認。",
     "location": "オンライン"
   },
   {
@@ -3315,6 +3316,42 @@
     ],
     "url": "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
     "notes": "主催者の案内による会場イベントの予定時刻。YouTubeでライブ配信予定だが、配信枠のURLと配信のみの開始時刻は未確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "rion",
+      "neth",
+      "Dep"
+    ],
+    "id": "streamer-tachihi-esports-fes-2026-20261226",
+    "title": "立川立飛eスポーツフェス2026（VALORANT）",
+    "category": "streamer",
+    "type": "offline_event",
+    "game": "valorant",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "valorant",
+      "crazy-raccoon",
+      "reject"
+    ],
+    "start": "2026-12-26T12:30:00+09:00",
+    "allDay": false,
+    "url": "https://tachihi-efes.jp/",
+    "sourceUrls": [
+      "https://tachihi-efes.jp/",
+      "https://www.tachihi.co.jp/2026/10/26/2026-12-26-esports/",
+      "https://x.com/tachihi_efes/status/2131223149622776208",
+      "https://www.youtube.com/live/rvBVoIQHdWw",
+      "https://www.twitch.tv/tachihi_efes"
+    ],
+    "notes": "TACHIKAWA STAGE GARDENで開催するVALORANTエキシビション。公式サイトおよび立飛ホールディングスの告知で12時30分開演（11時30分開場）とrion・neth（Crazy Raccoon）、Dep（REJECT）の出演を確認。YouTube・Twitchで生配信予定。配信開始・終了時刻は未確認。",
+    "verified_at": "2026-12-22T06:57:31+09:00",
+    "lastChecked": "2026-12-22T06:57:31+09:00"
   },
   {
     "status": "confirmed",
