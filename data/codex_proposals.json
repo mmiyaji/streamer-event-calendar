@@ -1,80 +1,82 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:04:16+09:00",
+  "generated_at": "2026-12-21T19:02:54+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-syaruru-lumia-island-season2-20261223",
-        "title": "ようこそルミア島へ！！シーズン2 エターナルリターン ストリーマー大会",
-        "category": "streamer",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-21T19:02:54+09:00",
+        "lastChecked": "2026-12-21T19:02:54+09:00",
+        "confidence": "high",
+        "status": "confirmed",
+        "id": "sf6-topanga-mouwan-grand-prix-2026",
+        "title": "勝ちたがりTV 毛～腕グランプリ26’",
+        "category": "sf6",
         "type": "tournament",
-        "game": "eternal-return",
+        "game": "sf6",
+        "tags": [
+          "sf6",
+          "topanga"
+        ],
+        "persons": [],
+        "start": "2026-12-22T20:00:00+09:00",
+        "allDay": false,
+        "sourceUrls": [
+          "https://x.com/topangajapan/status/2132844697559376297",
+          "https://www.youtube.com/@TOPANGA_JPN",
+          "https://www.twitch.tv/topangatv"
+        ],
+        "url": "https://x.com/topangajapan/status/2132844697559376297",
+        "notes": "TOPANGAが組み合わせと通常より1時間早い日本時間20:00開始を告知。過去大会の上位者による招待制の年次大会。YouTubeとTwitchは公式チャンネルで、個別の配信URLではない。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
+        "verified_at": "2026-12-21T19:02:54+09:00",
+        "lastChecked": "2026-12-21T19:02:54+09:00",
+        "confidence": "high",
+        "status": "confirmed",
+        "id": "sf6-shishirobotan-xmas-tounight-3-20261224",
+        "title": "獅白ぼたんとクリスマス闘night III",
+        "category": "sf6",
+        "type": "offline_event",
+        "game": "sf6",
         "tags": [
-          "streamer",
-          "gemagema",
-          "eternal-return"
+          "sf6",
+          "hololive"
         ],
         "persons": [
-          "しゃるる"
+          "獅白ぼたん"
         ],
-        "start": "2026-12-23T19:00:00+09:00",
+        "start": "2026-12-24T21:00:00+09:00",
+        "end": "2026-12-25T05:00:00+09:00",
         "allDay": false,
-        "url": "https://www.twitch.tv/syaruru3",
+        "location": "esports Style UENO（東京・上野）",
         "sourceUrls": [
-          "https://x.com/syaruruuu/status/2131298248610783532",
-          "https://x.com/gamersxgamers/status/2134153098537095483",
-          "https://www.twitch.tv/syaruru3"
+          "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
+          "https://shop.hololivepro.com/products/shishirobotan_xmas_tounight_3"
         ],
-        "notes": "主催のしゃるるが日本時間12月23日19:00の本戦と配信先を案内し、所属するげまげまの公式アカウントでも告知。12月19〜21日の自由参加スクリムとは別枠。",
-        "status": "confirmed",
-        "confidence": "high",
-        "verified_at": "2026-12-21T07:04:16+09:00",
-        "lastChecked": "2026-12-21T07:04:16+09:00"
+        "url": "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
+        "notes": "主催者の案内による会場イベントの予定時刻。YouTubeでライブ配信予定だが、配信枠のURLと配信のみの開始時刻は未確認。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-vct-pacific-kickoff-bangkok-20270111",
-        "title": "VCT Pacific 2027 Kickoff（バンコク）",
-        "category": "streamer",
-        "type": "tournament",
-        "game": "valorant",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "asia",
-        "tags": [
-          "valorant",
-          "vct",
-          "crazy-raccoon",
-          "zeta-division"
-        ],
-        "persons": [],
-        "start": "2027-01-11",
-        "allDay": true,
-        "url": "https://valorantesports.com/ja-JP/valorantesports/news/vct-pacific-2027-kickoff-primer-and-ticket-sales-article",
-        "sourceUrls": [
-          "https://valorantesports.com/ja-JP/valorantesports/news/vct-pacific-2027-kickoff-primer-and-ticket-sales-article",
-          "https://valorantesports.com/en-US/event/117285994907820018"
-        ],
-        "notes": "Riot Games公式による開催期間は2027年1月11日〜31日。Crazy RaccoonとZETA DIVISIONは公式出場チーム一覧に掲載。各マッチデーは日本時間19:00開始。掲載日は大会期間で、各チームの初戦時刻ではない。",
         "status": "confirmed",
         "confidence": "high",
-        "verified_at": "2026-12-21T07:04:16+09:00",
-        "lastChecked": "2026-12-21T07:04:16+09:00",
-        "end": "2027-02-01",
-        "location": "centralwOrld LIVE（タイ・バンコク）"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
+        "persons": [
+          "らいじん"
+        ],
         "id": "streamer-gemagema-raijin-calendar-handshake-20270117",
         "title": "らいじん日めくりちくちくカレンダー発売記念握手会",
         "category": "streamer",
@@ -89,9 +91,6 @@
           "gemagema",
           "raijin"
         ],
-        "persons": [
-          "らいじん"
-        ],
         "start": "2027-01-17",
         "allDay": true,
         "url": "https://x.com/gamersxgamers/status/2132777703455764757",
@@ -99,52 +98,10 @@
           "https://x.com/gamersxgamers/status/2132777703455764757",
           "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw"
         ],
-        "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。",
-        "status": "confirmed",
-        "confidence": "high",
-        "verified_at": "2026-12-21T07:04:16+09:00",
-        "lastChecked": "2026-12-21T07:04:16+09:00",
+        "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。",
+        "verified_at": "2026-12-21T19:02:54+09:00",
+        "lastChecked": "2026-12-21T19:02:54+09:00",
         "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "sf6-capcom-cup-13-sfl-world-championship-2026",
-        "title": "CAPCOM CUP 13 / ストリートファイターリーグ ワールドチャンピオンシップ 2026",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "capcom-cup",
-          "cpt",
-          "sfl",
-          "world-championship",
-          "world-finals",
-          "offline",
-          "ryogoku"
-        ],
-        "verified_at": "2026-12-21T07:04:16+09:00",
-        "start": "2027-03-10",
-        "end": "2027-03-15",
-        "allDay": true,
-        "location": "両国国技館",
-        "url": "https://prtimes.jp/main/html/rd/p/000006236.000013450.html",
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000005953.000013450.html",
-          "https://www.capcom.co.jp/ir/news/html/260316b.html",
-          "https://prtimes.jp/main/html/rd/p/000006236.000013450.html",
-          "https://prtimes.com/main/html/rd/p/000006250.000013450.html"
-        ],
-        "lastChecked": "2026-12-21T07:04:16+09:00",
-        "notes": "両国国技館で2027年3月10〜14日開催。カプコン発表では10〜12日がCAPCOM CUP 13 Day 1〜3、12日はSFL世界選手権のグループ予選も実施。13日はCAPCOM CUP 13 TOP16・決勝、14日はSFL世界選手権決勝。CAPCOM CUP 13出場48選手が確定。会場観戦券の2次先着販売は2026年12月18日19:00〜2027年1月5日23:59（日本時間）、ローチケ・AXSで受付。各日の試合開始時刻は未確認のため終日表示。"
       }
     }
   ]
