@@ -1,107 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:02:54+09:00",
+  "generated_at": "2026-12-22T06:57:31+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "streamer-vcr-story-20261213",
+        "title": "VCR STORY",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
-        "verified_at": "2026-12-21T19:02:54+09:00",
-        "lastChecked": "2026-12-21T19:02:54+09:00",
-        "confidence": "high",
-        "status": "confirmed",
-        "id": "sf6-topanga-mouwan-grand-prix-2026",
-        "title": "勝ちたがりTV 毛～腕グランプリ26’",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
         "tags": [
-          "sf6",
-          "topanga"
+          "vcr",
+          "vaultroom",
+          "crazy-raccoon"
         ],
-        "persons": [],
-        "start": "2026-12-22T20:00:00+09:00",
+        "verified_at": "2026-12-22T06:57:31+09:00",
+        "lastChecked": "2026-12-22T06:57:31+09:00",
+        "start": "2026-12-13T18:00:00+09:00",
         "allDay": false,
+        "url": "https://x.com/room_vault/status/2131344913493348564",
         "sourceUrls": [
-          "https://x.com/topangajapan/status/2132844697559376297",
-          "https://www.youtube.com/@TOPANGA_JPN",
-          "https://www.twitch.tv/topangatv"
+          "https://x.com/room_vault/status/2131344913493348564",
+          "https://vaultroom.shop/",
+          "https://x.com/room_vault/status/2134575079350771974"
         ],
-        "url": "https://x.com/topangajapan/status/2132844697559376297",
-        "notes": "TOPANGAが組み合わせと通常より1時間早い日本時間20:00開始を告知。過去大会の上位者による招待制の年次大会。YouTubeとTwitchは公式チャンネルで、個別の配信URLではない。"
+        "notes": "主催VAULTROOMの公式告知で12月13日18:00頃の開始を確認。VAULTROOMとCrazy Raccoonの配信者向けVCR企画。終了日・公式の参加者一覧は未発表。 12月21日・22日（日本時間）はメンテナンスのため休止とVAULTROOMが告知。再開日時は未確認。",
+        "location": "オンライン"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "verified_at": "2026-12-21T19:02:54+09:00",
-        "lastChecked": "2026-12-21T19:02:54+09:00",
-        "confidence": "high",
-        "status": "confirmed",
-        "id": "sf6-shishirobotan-xmas-tounight-3-20261224",
-        "title": "獅白ぼたんとクリスマス闘night III",
-        "category": "sf6",
-        "type": "offline_event",
-        "game": "sf6",
-        "tags": [
-          "sf6",
-          "hololive"
-        ],
-        "persons": [
-          "獅白ぼたん"
-        ],
-        "start": "2026-12-24T21:00:00+09:00",
-        "end": "2026-12-25T05:00:00+09:00",
-        "allDay": false,
-        "location": "esports Style UENO（東京・上野）",
-        "sourceUrls": [
-          "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
-          "https://shop.hololivepro.com/products/shishirobotan_xmas_tounight_3"
-        ],
-        "url": "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
-        "notes": "主催者の案内による会場イベントの予定時刻。YouTubeでライブ配信予定だが、配信枠のURLと配信のみの開始時刻は未確認。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "らいじん"
-        ],
-        "id": "streamer-gemagema-raijin-calendar-handshake-20270117",
-        "title": "らいじん日めくりちくちくカレンダー発売記念握手会",
+        "id": "streamer-tachihi-esports-fes-2026-20261226",
+        "title": "立川立飛eスポーツフェス2026（VALORANT）",
         "category": "streamer",
         "type": "offline_event",
-        "game": null,
+        "game": "valorant",
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "streamer",
-          "gemagema",
-          "raijin"
+          "valorant",
+          "crazy-raccoon",
+          "reject"
         ],
-        "start": "2027-01-17",
-        "allDay": true,
-        "url": "https://x.com/gamersxgamers/status/2132777703455764757",
+        "persons": [
+          "rion",
+          "neth",
+          "Dep"
+        ],
+        "start": "2026-12-26T12:30:00+09:00",
+        "allDay": false,
+        "url": "https://tachihi-efes.jp/",
         "sourceUrls": [
-          "https://x.com/gamersxgamers/status/2132777703455764757",
-          "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw"
+          "https://tachihi-efes.jp/",
+          "https://www.tachihi.co.jp/2026/10/26/2026-12-26-esports/",
+          "https://x.com/tachihi_efes/status/2131223149622776208",
+          "https://www.youtube.com/live/rvBVoIQHdWw",
+          "https://www.twitch.tv/tachihi_efes"
         ],
-        "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。",
-        "verified_at": "2026-12-21T19:02:54+09:00",
-        "lastChecked": "2026-12-21T19:02:54+09:00",
-        "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "TACHIKAWA STAGE GARDENで開催するVALORANTエキシビション。公式サイトおよび立飛ホールディングスの告知で12時30分開演（11時30分開場）とrion・neth（Crazy Raccoon）、Dep（REJECT）の出演を確認。YouTube・Twitchで生配信予定。配信開始・終了時刻は未確認。",
+        "verified_at": "2026-12-22T06:57:31+09:00",
+        "lastChecked": "2026-12-22T06:57:31+09:00"
       }
     }
   ]
