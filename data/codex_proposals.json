@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:04:52+09:00",
+  "generated_at": "2026-12-23T07:04:07+09:00",
   "changes": [
     {
       "operation": "upsert",
@@ -8,77 +8,6 @@
         "status": "confirmed",
         "confidence": "high",
         "persons": [],
-        "category": "shadowverse_wb",
-        "game": "shadowverse_wb",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "shadowverse_wb",
-          "カードパック"
-        ],
-        "verified_at": "2026-12-22T19:04:52+09:00",
-        "lastChecked": "2026-12-22T19:04:52+09:00",
-        "id": "svwb-update-card-pack-11-20261224",
-        "title": "【アップデート】シャドウバースWB 第11弾「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」",
-        "type": "update",
-        "start": "2026-12-24",
-        "allDay": true,
-        "url": "https://x.com/shadowverse_jp/status/2132415317418836367",
-        "sourceUrls": [
-          "https://x.com/shadowverse_jp/status/2132415317418836367",
-          "https://x.com/shadowverse_jp/status/2132416074817892831",
-          "https://shadowverse-wb.com/ja/cards/pack/winterfest-wonders/",
-          "https://shadowverse-wb.com/ja/news/",
-          "https://shadowverse-wb.com/ja/"
-        ],
-        "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
-        "id": "sf6-sfl-japan-2026-grand-final",
-        "title": "ストリートファイターリーグ JAPAN 2026 グランドファイナル",
-        "category": "sf6",
-        "type": "tournament",
-        "game": "sf6",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "sfl",
-          "street-fighter-league",
-          "japan",
-          "grand-final",
-          "offline",
-          "official-event"
-        ],
-        "verified_at": "2026-12-22T19:04:52+09:00",
-        "start": "2027-02-23",
-        "end": "2027-02-24",
-        "allDay": true,
-        "location": "東京ビッグサイト 南ホール3・4",
-        "url": "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
-        "sourceUrls": [
-          "https://prtimes.jp/main/html/rd/p/000006222.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000006065.000013450.html",
-          "https://prtimes.jp/main/html/rd/p/000006155.000013450.html",
-          "https://spwn.info/4zHQ7L6",
-          "https://l-tike.com/sports/mevent/?mid=766088"
-        ],
-        "lastChecked": "2026-12-22T19:04:52+09:00",
-        "notes": "2月23日（火・祝）開催。オンラインLIVE視聴券はSPWNで販売中。会場観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。試合開始・終了時刻は未確認のため終日表示。 会場観戦チケットはローチケの大会ページ、オンライン視聴はSPWNを参照。 会場観戦のAXS電子チケットは2027年1月8日01:00 JSTから発券予定。リセール開始日時は未発表（ローチケ公式）。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
         "id": "svwb-extra-championship-2027-osaka",
         "title": "Shadowverse Extra Championship 2027 大阪大会",
         "category": "shadowverse_wb",
@@ -94,86 +23,57 @@
           "osaka",
           "offline"
         ],
-        "verified_at": "2026-12-22T19:04:52+09:00",
-        "lastChecked": "2026-12-22T19:04:52+09:00",
-        "persons": [],
+        "verified_at": "2026-12-23T07:04:07+09:00",
+        "lastChecked": "2026-12-23T07:04:07+09:00",
         "start": "2027-01-10",
         "allDay": true,
         "url": "https://ecs.shadowverse-wb.com/2027/",
         "sourceUrls": [
           "https://ecs.shadowverse-wb.com/2027/",
-          "https://ecs.shadowverse-wb.com/2027/news/?category=all"
+          "https://ecs.shadowverse-wb.com/2027/news/?category=all",
+          "https://events.cygames.com/details/eb58581d-df6f-4377-b6b5-ec3a6c173f73/",
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA147GY43DJ5X6N0QTZ49JJB",
+          "https://x.com/shadowverse_evt/status/2134998616515490085"
         ],
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "Cygames公式特設サイトで大阪大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場はグランキューブ大阪。2026年12月21日にエントリー受付開始を告知。",
+        "notes": "Cygames公式特設サイトで大阪大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場はグランキューブ大阪。2026年12月21日にエントリー受付開始を告知。 先着・有料の参加チケット販売は2026/12/21 22:00〜2027/1/3 23:59 JST（通常参加3,000円、上限到達時は早期終了）。デッキ登録は1/7 17:00〜1/10 09:29、当日のチェックインは1/10 09:30〜10:00（JST）。受付時刻は試合開始時刻ではない。",
         "location": "グランキューブ大阪"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "svwb-extra-championship-2027-tokyo",
-        "title": "Shadowverse Extra Championship 2027 東京大会",
+        "id": "svwb-netsusha-tv-20261226",
+        "title": "熱血🔥シャドバTV～プレミアシリーズ全力応援！～",
         "category": "shadowverse_wb",
-        "type": "tournament",
+        "type": "stream",
         "game": "shadowverse_wb",
-        "priority": "major",
+        "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "extra-championship",
-          "area-tournament",
-          "tokyo",
-          "offline"
+          "premier-series",
+          "official-program",
+          "livestream",
+          "round-12",
+          "deck-reveal"
         ],
-        "verified_at": "2026-12-22T19:04:52+09:00",
-        "lastChecked": "2026-12-22T19:04:52+09:00",
+        "verified_at": "2026-12-23T07:04:07+09:00",
+        "lastChecked": "2026-12-23T07:04:07+09:00",
         "persons": [],
-        "start": "2027-05-08",
-        "allDay": true,
-        "url": "https://ecs.shadowverse-wb.com/2027/",
+        "start": "2026-12-26T19:30:00+09:00",
+        "end": "2026-12-26T21:30:00+09:00",
+        "allDay": false,
+        "location": "オンライン配信",
+        "url": "https://youtube.com/live/e-878iUbrxk",
         "sourceUrls": [
-          "https://ecs.shadowverse-wb.com/2027/",
-          "https://ecs.shadowverse-wb.com/2027/news/?category=all"
+          "https://ps.shadowverse-wb.com/26-27/news/388/",
+          "https://x.com/shadowversePS/status/2135314424777019780",
+          "https://youtube.com/live/e-878iUbrxk"
         ],
         "confidence": "high",
         "status": "confirmed",
-        "notes": "Cygames公式特設サイトで東京大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場・エントリー詳細は未確認。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "svwb-extra-championship-2027-aichi",
-        "title": "Shadowverse Extra Championship 2027 愛知大会",
-        "category": "shadowverse_wb",
-        "type": "tournament",
-        "game": "shadowverse_wb",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "extra-championship",
-          "area-tournament",
-          "aichi",
-          "offline"
-        ],
-        "verified_at": "2026-12-22T19:04:52+09:00",
-        "lastChecked": "2026-12-22T19:04:52+09:00",
-        "persons": [],
-        "start": "2027-09-26",
-        "allDay": true,
-        "url": "https://ecs.shadowverse-wb.com/2027/",
-        "sourceUrls": [
-          "https://ecs.shadowverse-wb.com/2027/",
-          "https://ecs.shadowverse-wb.com/2027/news/?category=all"
-        ],
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "Cygames公式特設サイトで愛知大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場・エントリー詳細は未確認。"
+        "notes": "Premier Series運営事務局の12月22日公式告知で12/26 19:30〜21:30 JSTを確認。第12節のマッチアップ・デッキ公開と考察、WGP振り返り、リーグ情報。12/27の第12節本戦とは別配信。出演者はOooDa、十束おとは、リグゼ、Rob、みゃこ、花宮莉歌。"
       }
     }
   ]
