@@ -3271,19 +3271,22 @@
       "shadowverse_wb",
       "カードパック"
     ],
-    "verified_at": "2026-12-15T07:01:33+09:00",
-    "lastChecked": "2026-12-15T07:01:33+09:00",
+    "verified_at": "2026-12-22T19:04:52+09:00",
+    "lastChecked": "2026-12-22T19:04:52+09:00",
     "id": "svwb-update-card-pack-11-20261224",
-    "title": "【アップデート】シャドウバースWB 第11弾カードパック追加",
+    "title": "【アップデート】シャドウバースWB 第11弾「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」",
     "type": "update",
     "start": "2026-12-24",
     "allDay": true,
     "url": "https://x.com/shadowverse_jp/status/2132415317418836367",
     "sourceUrls": [
       "https://x.com/shadowverse_jp/status/2132415317418836367",
-      "https://x.com/shadowverse_jp/status/2132416074817892831"
+      "https://x.com/shadowverse_jp/status/2132416074817892831",
+      "https://shadowverse-wb.com/ja/cards/pack/winterfest-wonders/",
+      "https://shadowverse-wb.com/ja/news/",
+      "https://shadowverse-wb.com/ja/"
     ],
-    "notes": "Cygames公式アカウントが12月24日のリリースを告知。メンテナンス予定は14:00〜17:00 JST。リリースの確定時刻とパック名は未発表。詳細は12月21日の公式番組で公開予定。"
+    "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。"
   },
   {
     "status": "confirmed",
@@ -3705,6 +3708,37 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [],
+    "id": "svwb-extra-championship-2027-osaka",
+    "title": "Shadowverse Extra Championship 2027 大阪大会",
+    "category": "shadowverse_wb",
+    "type": "tournament",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "extra-championship",
+      "area-tournament",
+      "osaka",
+      "offline"
+    ],
+    "verified_at": "2026-12-22T19:04:52+09:00",
+    "lastChecked": "2026-12-22T19:04:52+09:00",
+    "start": "2027-01-10",
+    "allDay": true,
+    "url": "https://ecs.shadowverse-wb.com/2027/",
+    "sourceUrls": [
+      "https://ecs.shadowverse-wb.com/2027/",
+      "https://ecs.shadowverse-wb.com/2027/news/?category=all"
+    ],
+    "notes": "Cygames公式特設サイトで大阪大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場はグランキューブ大阪。2026年12月21日にエントリー受付開始を告知。",
+    "location": "グランキューブ大阪"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
     "id": "streamer-vct-pacific-kickoff-bangkok-20270111",
     "title": "VCT Pacific 2027 Kickoff（バンコク）",
     "category": "streamer",
@@ -4052,7 +4086,7 @@
       "offline",
       "official-event"
     ],
-    "verified_at": "2026-12-15T19:00:38+09:00",
+    "verified_at": "2026-12-22T19:04:52+09:00",
     "start": "2027-02-23",
     "end": "2027-02-24",
     "allDay": true,
@@ -4065,8 +4099,8 @@
       "https://spwn.info/4zHQ7L6",
       "https://l-tike.com/sports/mevent/?mid=766088"
     ],
-    "lastChecked": "2026-12-15T19:00:38+09:00",
-    "notes": "2月23日（火・祝）開催。オンラインLIVE視聴券はSPWNで販売中。会場観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。試合開始・終了時刻は未確認のため終日表示。 会場観戦チケットはローチケの大会ページ、オンライン視聴はSPWNを参照。"
+    "lastChecked": "2026-12-22T19:04:52+09:00",
+    "notes": "2月23日（火・祝）開催。オンラインLIVE視聴券はSPWNで販売中。会場観戦チケットの先着受付は2026年12月18日19:00〜2027年1月5日23:59（日本時間）。試合開始・終了時刻は未確認のため終日表示。 会場観戦チケットはローチケの大会ページ、オンライン視聴はSPWNを参照。 会場観戦のAXS電子チケットは2027年1月8日01:00 JSTから発券予定。リセール開始日時は未発表（ローチケ公式）。"
   },
   {
     "status": "confirmed",
@@ -4162,5 +4196,65 @@
     ],
     "url": "https://prtimes.jp/main/html/rd/p/000006174.000013450.html",
     "notes": "カプコンの公式発表で2027年3月22日のオフライン決勝を確認。正式名称と開始時刻は未発表。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "svwb-extra-championship-2027-tokyo",
+    "title": "Shadowverse Extra Championship 2027 東京大会",
+    "category": "shadowverse_wb",
+    "type": "tournament",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "extra-championship",
+      "area-tournament",
+      "tokyo",
+      "offline"
+    ],
+    "verified_at": "2026-12-22T19:04:52+09:00",
+    "lastChecked": "2026-12-22T19:04:52+09:00",
+    "start": "2027-05-08",
+    "allDay": true,
+    "url": "https://ecs.shadowverse-wb.com/2027/",
+    "sourceUrls": [
+      "https://ecs.shadowverse-wb.com/2027/",
+      "https://ecs.shadowverse-wb.com/2027/news/?category=all"
+    ],
+    "notes": "Cygames公式特設サイトで東京大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場・エントリー詳細は未確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "svwb-extra-championship-2027-aichi",
+    "title": "Shadowverse Extra Championship 2027 愛知大会",
+    "category": "shadowverse_wb",
+    "type": "tournament",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "extra-championship",
+      "area-tournament",
+      "aichi",
+      "offline"
+    ],
+    "verified_at": "2026-12-22T19:04:52+09:00",
+    "lastChecked": "2026-12-22T19:04:52+09:00",
+    "start": "2027-09-26",
+    "allDay": true,
+    "url": "https://ecs.shadowverse-wb.com/2027/",
+    "sourceUrls": [
+      "https://ecs.shadowverse-wb.com/2027/",
+      "https://ecs.shadowverse-wb.com/2027/news/?category=all"
+    ],
+    "notes": "Cygames公式特設サイトで愛知大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場・エントリー詳細は未確認。"
   }
 ]
