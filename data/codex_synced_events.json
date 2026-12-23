@@ -3271,8 +3271,8 @@
       "shadowverse_wb",
       "カードパック"
     ],
-    "verified_at": "2026-12-22T19:04:52+09:00",
-    "lastChecked": "2026-12-22T19:04:52+09:00",
+    "verified_at": "2026-12-23T19:03:34+09:00",
+    "lastChecked": "2026-12-23T19:03:34+09:00",
     "id": "svwb-update-card-pack-11-20261224",
     "title": "【アップデート】シャドウバースWB 第11弾「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」",
     "type": "update",
@@ -3284,9 +3284,12 @@
       "https://x.com/shadowverse_jp/status/2132416074817892831",
       "https://shadowverse-wb.com/ja/cards/pack/winterfest-wonders/",
       "https://shadowverse-wb.com/ja/news/",
-      "https://shadowverse-wb.com/ja/"
+      "https://shadowverse-wb.com/ja/",
+      "https://shadowverse-wb.com/ja/deck/cardslist/",
+      "https://shadowverse-wb.com/ja/news/detail/?id=01M97AEKPSAMH06D1A0JMPXHWB",
+      "https://x.com/shadowverse_jp/status/2134993062602674320"
     ],
-    "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。"
+    "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。 12月23日19時台、公式Deck Portalで第11弾のカード78件の掲載を確認。12月24日メンテナンス前に作成したリプレイは、メンテナンス後にすべて削除されます。"
   },
   {
     "status": "confirmed",
@@ -3298,8 +3301,8 @@
     "source": "official",
     "official": true,
     "region": "jp",
-    "verified_at": "2026-12-21T19:02:54+09:00",
-    "lastChecked": "2026-12-21T19:02:54+09:00",
+    "verified_at": "2026-12-23T19:03:34+09:00",
+    "lastChecked": "2026-12-23T19:03:34+09:00",
     "id": "sf6-shishirobotan-xmas-tounight-3-20261224",
     "title": "獅白ぼたんとクリスマス闘night III",
     "category": "sf6",
@@ -3315,10 +3318,12 @@
     "location": "esports Style UENO（東京・上野）",
     "sourceUrls": [
       "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
-      "https://shop.hololivepro.com/products/shishirobotan_xmas_tounight_3"
+      "https://shop.hololivepro.com/products/shishirobotan_xmas_tounight_3",
+      "https://www.youtube.com/watch?v=fcTnavmZluU",
+      "https://schedule.hololive.tv/lives/hololive"
     ],
-    "url": "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
-    "notes": "主催者の案内による会場イベントの予定時刻。YouTubeでライブ配信予定だが、配信枠のURLと配信のみの開始時刻は未確認。"
+    "url": "https://www.youtube.com/watch?v=fcTnavmZluU",
+    "notes": "主催者の案内による会場イベントの予定時刻。公式YouTube配信は12/24 21:00開始予定。終了5:00は会場イベントの予定です。"
   },
   {
     "status": "confirmed",
@@ -3829,11 +3834,12 @@
     "url": "https://x.com/gamersxgamers/status/2132777703455764757",
     "sourceUrls": [
       "https://x.com/gamersxgamers/status/2132777703455764757",
-      "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw"
+      "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw",
+      "https://docs.google.com/forms/d/e/1FAIpQLScKhsLM7SfgCqp23ZnEaeBfdPPoKRVUYf3wygNT-ldNb2pmHA/viewform"
     ],
-    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。",
-    "verified_at": "2026-12-21T19:02:54+09:00",
-    "lastChecked": "2026-12-21T19:02:54+09:00",
+    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。 公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日、店頭特別募集は1月9日。",
+    "verified_at": "2026-12-23T19:03:34+09:00",
+    "lastChecked": "2026-12-23T19:03:34+09:00",
     "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
   },
   {
