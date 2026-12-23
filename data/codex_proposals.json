@@ -1,79 +1,115 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:04:07+09:00",
+  "generated_at": "2026-12-23T19:03:34+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
         "status": "confirmed",
         "confidence": "high",
+        "persons": [
+          "獅白ぼたん"
+        ],
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-23T19:03:34+09:00",
+        "lastChecked": "2026-12-23T19:03:34+09:00",
+        "id": "sf6-shishirobotan-xmas-tounight-3-20261224",
+        "title": "獅白ぼたんとクリスマス闘night III",
+        "category": "sf6",
+        "type": "offline_event",
+        "game": "sf6",
+        "tags": [
+          "sf6",
+          "hololive"
+        ],
+        "start": "2026-12-24T21:00:00+09:00",
+        "end": "2026-12-25T05:00:00+09:00",
+        "allDay": false,
+        "location": "esports Style UENO（東京・上野）",
+        "sourceUrls": [
+          "https://livepocket.jp/e/shishirobotan_xmas_tounight_3",
+          "https://shop.hololivepro.com/products/shishirobotan_xmas_tounight_3",
+          "https://www.youtube.com/watch?v=fcTnavmZluU",
+          "https://schedule.hololive.tv/lives/hololive"
+        ],
+        "url": "https://www.youtube.com/watch?v=fcTnavmZluU",
+        "notes": "主催者の案内による会場イベントの予定時刻。公式YouTube配信は12/24 21:00開始予定。終了5:00は会場イベントの予定です。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
         "persons": [],
-        "id": "svwb-extra-championship-2027-osaka",
-        "title": "Shadowverse Extra Championship 2027 大阪大会",
         "category": "shadowverse_wb",
-        "type": "tournament",
         "game": "shadowverse_wb",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "extra-championship",
-          "area-tournament",
-          "osaka",
-          "offline"
+          "shadowverse_wb",
+          "カードパック"
         ],
-        "verified_at": "2026-12-23T07:04:07+09:00",
-        "lastChecked": "2026-12-23T07:04:07+09:00",
-        "start": "2027-01-10",
+        "verified_at": "2026-12-23T19:03:34+09:00",
+        "lastChecked": "2026-12-23T19:03:34+09:00",
+        "id": "svwb-update-card-pack-11-20261224",
+        "title": "【アップデート】シャドウバースWB 第11弾「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」",
+        "type": "update",
+        "start": "2026-12-24",
         "allDay": true,
-        "url": "https://ecs.shadowverse-wb.com/2027/",
+        "url": "https://x.com/shadowverse_jp/status/2132415317418836367",
         "sourceUrls": [
-          "https://ecs.shadowverse-wb.com/2027/",
-          "https://ecs.shadowverse-wb.com/2027/news/?category=all",
-          "https://events.cygames.com/details/eb58581d-df6f-4377-b6b5-ec3a6c173f73/",
-          "https://shadowverse-wb.com/ja/news/detail/?id=01MA147GY43DJ5X6N0QTZ49JJB",
-          "https://x.com/shadowverse_evt/status/2134998616515490085"
+          "https://x.com/shadowverse_jp/status/2132415317418836367",
+          "https://x.com/shadowverse_jp/status/2132416074817892831",
+          "https://shadowverse-wb.com/ja/cards/pack/winterfest-wonders/",
+          "https://shadowverse-wb.com/ja/news/",
+          "https://shadowverse-wb.com/ja/",
+          "https://shadowverse-wb.com/ja/deck/cardslist/",
+          "https://shadowverse-wb.com/ja/news/detail/?id=01M97AEKPSAMH06D1A0JMPXHWB",
+          "https://x.com/shadowverse_jp/status/2134993062602674320"
         ],
-        "notes": "Cygames公式特設サイトで大阪大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場はグランキューブ大阪。2026年12月21日にエントリー受付開始を告知。 先着・有料の参加チケット販売は2026/12/21 22:00〜2027/1/3 23:59 JST（通常参加3,000円、上限到達時は早期終了）。デッキ登録は1/7 17:00〜1/10 09:29、当日のチェックインは1/10 09:30〜10:00（JST）。受付時刻は試合開始時刻ではない。",
-        "location": "グランキューブ大阪"
+        "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。 12月23日19時台、公式Deck Portalで第11弾のカード78件の掲載を確認。12月24日メンテナンス前に作成したリプレイは、メンテナンス後にすべて削除されます。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "id": "svwb-netsusha-tv-20261226",
-        "title": "熱血🔥シャドバTV～プレミアシリーズ全力応援！～",
-        "category": "shadowverse_wb",
-        "type": "stream",
-        "game": "shadowverse_wb",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "らいじん"
+        ],
+        "id": "streamer-gemagema-raijin-calendar-handshake-20270117",
+        "title": "らいじん日めくりちくちくカレンダー発売記念握手会",
+        "category": "streamer",
+        "type": "offline_event",
+        "game": null,
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "premier-series",
-          "official-program",
-          "livestream",
-          "round-12",
-          "deck-reveal"
+          "streamer",
+          "gemagema",
+          "raijin"
         ],
-        "verified_at": "2026-12-23T07:04:07+09:00",
-        "lastChecked": "2026-12-23T07:04:07+09:00",
-        "persons": [],
-        "start": "2026-12-26T19:30:00+09:00",
-        "end": "2026-12-26T21:30:00+09:00",
-        "allDay": false,
-        "location": "オンライン配信",
-        "url": "https://youtube.com/live/e-878iUbrxk",
+        "start": "2027-01-17",
+        "allDay": true,
+        "url": "https://x.com/gamersxgamers/status/2132777703455764757",
         "sourceUrls": [
-          "https://ps.shadowverse-wb.com/26-27/news/388/",
-          "https://x.com/shadowversePS/status/2135314424777019780",
-          "https://youtube.com/live/e-878iUbrxk"
+          "https://x.com/gamersxgamers/status/2132777703455764757",
+          "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw",
+          "https://docs.google.com/forms/d/e/1FAIpQLScKhsLM7SfgCqp23ZnEaeBfdPPoKRVUYf3wygNT-ldNb2pmHA/viewform"
         ],
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "Premier Series運営事務局の12月22日公式告知で12/26 19:30〜21:30 JSTを確認。第12節のマッチアップ・デッキ公開と考察、WGP振り返り、リーグ情報。12/27の第12節本戦とは別配信。出演者はOooDa、十束おとは、リグゼ、Rob、みゃこ、花宮莉歌。"
+        "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。 公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日、店頭特別募集は1月9日。",
+        "verified_at": "2026-12-23T19:03:34+09:00",
+        "lastChecked": "2026-12-23T19:03:34+09:00",
+        "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
       }
     }
   ]
