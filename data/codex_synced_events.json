@@ -3333,6 +3333,41 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [
+      "あっさりしょこ",
+      "ちくのぼ",
+      "顔芸",
+      "たいじ",
+      "あゆたろう"
+    ],
+    "id": "streamer-bpf-159-christmas-dbd-20261225",
+    "title": "Blood Party Friday #159 聖夜の共闘SP！みんなでわちゃわちゃDead by Daylight！",
+    "category": "streamer",
+    "type": "stream",
+    "game": "dead_by_daylight",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "bpf",
+      "dbd"
+    ],
+    "verified_at": "2026-12-25T06:58:22+09:00",
+    "lastChecked": "2026-12-25T06:58:22+09:00",
+    "start": "2026-12-25T19:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://www.mellow-fan.com/live/98u3gllsjsd",
+      "https://x.com/BPF_MELLOW/status/2133864852359610597"
+    ],
+    "url": "https://www.mellow-fan.com/live/98u3gllsjsd",
+    "notes": "公式BPF番組の12月18日告知とmellow-fan公式配信ページが12月25日19時開始の無料配信と出演者を掲載。公式番組の年内最終回。顔芸が代理MC、たいじ・あゆたろうがゲスト。終了時刻未発表。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
       "rion",
       "neth",
       "Dep"
@@ -4392,15 +4427,16 @@
       "aichi",
       "offline"
     ],
-    "verified_at": "2026-12-22T19:04:52+09:00",
-    "lastChecked": "2026-12-22T19:04:52+09:00",
-    "start": "2027-09-26",
+    "verified_at": "2026-12-25T06:58:22+09:00",
+    "lastChecked": "2026-12-25T06:58:22+09:00",
+    "start": "2027-09-25",
     "allDay": true,
     "url": "https://ecs.shadowverse-wb.com/2027/",
     "sourceUrls": [
       "https://ecs.shadowverse-wb.com/2027/",
-      "https://ecs.shadowverse-wb.com/2027/news/?category=all"
+      "https://ecs.shadowverse-wb.com/2027/news/?category=all",
+      "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6"
     ],
-    "notes": "Cygames公式特設サイトで愛知大会の開催日を確認。開始・終了時刻は未確認のため終日表示。会場・エントリー詳細は未確認。"
+    "notes": "Cygames公式の2027年以降の大会情報で、愛知大会の日程を9月26日から9月25日に訂正。大会特設サイトも9月25日掲載を確認。開始・終了時刻、会場・エントリー詳細は未確認のため終日表示。"
   }
 ]
