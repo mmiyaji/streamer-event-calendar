@@ -3272,8 +3272,8 @@
       "shadowverse_wb",
       "カードパック"
     ],
-    "verified_at": "2026-12-23T19:03:34+09:00",
-    "lastChecked": "2026-12-23T19:03:34+09:00",
+    "verified_at": "2026-12-24T19:05:20+09:00",
+    "lastChecked": "2026-12-24T19:05:20+09:00",
     "id": "svwb-update-card-pack-11-20261224",
     "title": "【アップデート】シャドウバースWB 第11弾「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」",
     "type": "update",
@@ -3288,9 +3288,12 @@
       "https://shadowverse-wb.com/ja/",
       "https://shadowverse-wb.com/ja/deck/cardslist/",
       "https://shadowverse-wb.com/ja/news/detail/?id=01M97AEKPSAMH06D1A0JMPXHWB",
-      "https://x.com/shadowverse_jp/status/2134993062602674320"
+      "https://x.com/shadowverse_jp/status/2134993062602674320",
+      "https://x.com/shadowverse_jp/status/2136011545624887401",
+      "https://x.com/shadowverse_jp/status/2136016528281882634",
+      "https://webstore.cygames.com/shadowverse-wb/"
     ],
-    "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。 12月23日19時台、公式Deck Portalで第11弾のカード78件の掲載を確認。12月24日メンテナンス前に作成したリプレイは、メンテナンス後にすべて削除されます。"
+    "notes": "Cygames公式が第11弾カードパック名と12月24日の配信を発表。14:00〜17:00 JSTにメンテナンス予定。メンテナンス終了後の配信予定で確定時刻は未発表。12月21日には同メンテナンスでのカード能力変更も公式告知。 12月23日19時台、公式Deck Portalで第11弾のカード78件の掲載を確認。12月24日メンテナンス前に作成したリプレイは、メンテナンス後にすべて削除されます。 12月24日17:10 JSTの公式投稿でメンテナンス終了と新弾リリース済みを確認（告知時刻で、厳密な開始時刻ではない）。同日17:30 JST、公式が新弾記念のCygames WebStore無料1,000ルピ（1回、第12弾メンテナンスまで）を案内。WebStoreの実掲載を確認。"
   },
   {
     "status": "confirmed",
@@ -3361,6 +3364,41 @@
     "notes": "TACHIKAWA STAGE GARDENで開催するVALORANTエキシビション。公式サイトおよび立飛ホールディングスの告知で12時30分開演（11時30分開場）とrion・neth（Crazy Raccoon）、Dep（REJECT）の出演を確認。YouTube・Twitchで生配信予定。配信開始・終了時刻は未確認。",
     "verified_at": "2026-12-22T06:57:31+09:00",
     "lastChecked": "2026-12-22T06:57:31+09:00"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "ふ〜ど",
+      "YAS"
+    ],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-24T19:05:20+09:00",
+    "lastChecked": "2026-12-24T19:05:20+09:00",
+    "allDay": false,
+    "id": "streamer-reject-tochigi-esports-festa-20261226",
+    "title": "とちぎeスポーツフェスタ2026 REJECTスペシャルステージ",
+    "category": "streamer",
+    "type": "offline_event",
+    "game": null,
+    "priority": "normal",
+    "tags": [
+      "reject",
+      "esports",
+      "offline"
+    ],
+    "start": "2026-12-26T14:30:00+09:00",
+    "location": "ライトキューブ宇都宮（栃木）",
+    "url": "https://x.com/tochigi_esf/status/2135223606213058612",
+    "sourceUrls": [
+      "https://x.com/tochigi_esf/status/2135223606213058612",
+      "https://tochigi-esportsfesta.net/",
+      "https://x.com/tochigi_esf/status/2123340956531355745",
+      "https://epara.jp/activities/261226-2/"
+    ],
+    "notes": "主催者の12月22日告知で14:30からふ〜ど選手・YAS選手によるトークショーと来場者対戦会を確認。REJECT公式はふ〜ど選手参加告知をリポスト、参加チームePARAの公式案内も両選手の出演を確認。終了・配信時刻は未発表。同会場のFC全国大会#03栃木予選とは別ステージ。"
   },
   {
     "status": "confirmed",
@@ -3804,9 +3842,9 @@
       "https://valorantesports.com/ja-JP/valorantesports/news/vct-pacific-2027-kickoff-primer-and-ticket-sales-article",
       "https://valorantesports.com/en-US/event/117285994907820018"
     ],
-    "notes": "Riot Games公式による開催期間は2027年1月11日〜31日。Crazy RaccoonとZETA DIVISIONは公式出場チーム一覧に掲載。各マッチデーは日本時間19:00開始。掲載日は大会期間で、各チームの初戦時刻ではない。",
-    "verified_at": "2026-12-21T07:04:16+09:00",
-    "lastChecked": "2026-12-21T07:04:16+09:00",
+    "notes": "Riot Games公式による開催期間は2027年1月11日〜31日。Crazy RaccoonとZETA DIVISIONは公式出場チーム一覧に掲載。各マッチデーは日本時間19:00開始。掲載日は大会期間で、各チームの初戦時刻ではない。 公式大会ページに日本予選枠のQT DIG ∞も出場チームとして掲載。日程・配信予定時刻は従来のまま。",
+    "verified_at": "2026-12-24T19:05:20+09:00",
+    "lastChecked": "2026-12-24T19:05:20+09:00",
     "end": "2027-02-01",
     "location": "centralwOrld LIVE（タイ・バンコク）"
   },
@@ -4083,13 +4121,16 @@
       "カプラ・リブラス"
     ],
     "title": "REJECT Fes. Vol.1 “Shine as One”",
-    "verified_at": "2026-11-28T07:05:51+09:00",
+    "verified_at": "2026-12-24T19:05:20+09:00",
     "sourceUrls": [
-      "https://reject.jp/2026/11/27/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E6%89%80%E5%B1%9Evtuber6%E5%90%8D%E3%81%8C%E5%87%BA%E6%BC%94%E3%81%99%E3%82%8B3d%E3%83%A9%E3%82%A4%E3%83%96-r/"
+      "https://reject.jp/2026/11/27/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E6%89%80%E5%B1%9Evtuber6%E5%90%8D%E3%81%8C%E5%87%BA%E6%BC%94%E3%81%99%E3%82%8B3d%E3%83%A9%E3%82%A4%E3%83%96-r/",
+      "https://x.com/RC_REJECT/status/2134590236508455262",
+      "https://x.com/RC_REJECT/status/2134967135386705926",
+      "https://reject-fc.com/events/reject-fes-vol1"
     ],
     "official": true,
-    "lastChecked": "2026-11-28T07:05:51+09:00",
-    "notes": "REJECT公式発表で所属VTuber6名の3Dライブ開催を確認。2027年2月22日（月）、開場17:00・開演18:00、会場はKT Zepp Yokohama。出演者は天鬼ぷるる、dtto.、とおこ、乾伸一郎、ラクシャーナ、カプラ・リブラス。",
+    "lastChecked": "2026-12-24T19:05:20+09:00",
+    "notes": "REJECT公式発表で所属VTuber6名の3Dライブ開催を確認。2027年2月22日（月）、開場17:00・開演18:00、会場はKT Zepp Yokohama。出演者は天鬼ぷるる、dtto.、とおこ、乾伸一郎、ラクシャーナ、カプラ・リブラス。 REJECT公式の12月20日・21日告知にてFC先行抽選受付は2026年12月20日19:00〜2027年1月2日19:00（JST）。一般先着の日程変更が告知されているため最新の公式案内を参照。",
     "location": "KT Zepp Yokohama",
     "region": "jp",
     "priority": "major",
@@ -4175,6 +4216,67 @@
     ],
     "notes": "森永製菓の大会案内で2月27日にeスポフィールドで開催と確認。招待選手4名、予選通過4名。開始時刻・配信・観覧募集の詳細は未発表。",
     "location": "eスポフィールド（東京都板橋区）"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-24T19:05:20+09:00",
+    "lastChecked": "2026-12-24T19:05:20+09:00",
+    "allDay": false,
+    "category": "sf6",
+    "game": "sf6",
+    "priority": "major",
+    "tags": [
+      "sf6",
+      "fighters-crossover",
+      "3on3"
+    ],
+    "location": "浅草橋ヒューリックホール（東京）",
+    "url": "https://fighterscrossover.com/tournament03/",
+    "sourceUrls": [
+      "https://fighterscrossover.com/tournament03/",
+      "https://fighterscrossover.com/tournament03-rules/"
+    ],
+    "id": "sf6-fighters-crossover-03-lcq-20270306",
+    "title": "Fighters Crossover 全国大会 #03 最終予選（LCQ）",
+    "type": "qualifier",
+    "start": "2027-03-06T10:30:00+09:00",
+    "notes": "主催者の12月23日更新日程で、3人チーム戦のストリートファイター6全国大会の最終予選を3月6日10:30開始予定、浅草橋ヒューリックホールで開催と確認。全国決勝への2枠を争う。終了時刻・配信先は未確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-24T19:05:20+09:00",
+    "lastChecked": "2026-12-24T19:05:20+09:00",
+    "allDay": false,
+    "category": "sf6",
+    "game": "sf6",
+    "priority": "major",
+    "tags": [
+      "sf6",
+      "fighters-crossover",
+      "3on3"
+    ],
+    "location": "浅草橋ヒューリックホール（東京）",
+    "url": "https://fighterscrossover.com/tournament03/",
+    "sourceUrls": [
+      "https://fighterscrossover.com/tournament03/",
+      "https://fighterscrossover.com/tournament03-rules/"
+    ],
+    "id": "sf6-fighters-crossover-03-final-20270307",
+    "title": "Fighters Crossover 全国大会 #03 決勝大会",
+    "type": "tournament",
+    "start": "2027-03-07T11:00:00+09:00",
+    "end": "2027-03-07T18:00:00+09:00",
+    "notes": "主催者の12月23日更新日程で、全国予選通過30チームと前日の最終予選通過2チームの計32チームによるストリートファイター6の全国3on3決勝。11:00〜18:00は会場での開催予定時刻で、配信枠ではない。配信先は未確認。"
   },
   {
     "status": "confirmed",
