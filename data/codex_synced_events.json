@@ -3397,6 +3397,37 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-26T07:04:16+09:00",
+    "lastChecked": "2026-12-26T07:04:16+09:00",
+    "id": "streamer-reject-identityv-ijl-2026-autumn-finals",
+    "title": "第五人格 2026秋季IJL決勝戦・荘園クリスマスマーケット",
+    "category": "streamer",
+    "type": "tournament",
+    "game": "identity_v",
+    "tags": [
+      "reject",
+      "identity-v",
+      "ijl"
+    ],
+    "start": "2026-12-26",
+    "end": "2026-12-29",
+    "allDay": true,
+    "sourceUrls": [
+      "https://prtimes.com/main/html/rd/p/000000695.000050979.html",
+      "https://eplus.jp/sf/detail/4226390007",
+      "https://www.youtube.com/channel/UCo5pHsgk0RaUek1ORd0PyXA"
+    ],
+    "url": "https://www.youtube.com/channel/UCo5pHsgk0RaUek1ORd0PyXA",
+    "notes": "REJECTが12月25日付の公式発表で、NetEase Games主催の秋季IJL決勝戦（12月26日〜28日、神戸国際展示場）にIdentityV部門が出場することを告知。公式販売元も開催を確認。12月26日の開演は10:30予定、各日の試合・配信の正確な開始終了時刻は未確認のため大会期間を終日表示。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "rion",
       "neth",
@@ -3499,6 +3530,40 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [
+      "こく兄",
+      "たいじ",
+      "Zerost",
+      "Euriece"
+    ],
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-26T07:04:16+09:00",
+    "lastChecked": "2026-12-26T07:04:16+09:00",
+    "id": "streamer-reject-2026-year-end-20261226",
+    "title": "りじぇ納め 2026（REJECT年末振り返り）",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "tags": [
+      "reject",
+      "streamer"
+    ],
+    "start": "2026-12-26T19:30:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://x.com/RC_REJECT/status/2136416683103592830",
+      "https://www.youtube.com/@REJECT_Official",
+      "https://www.twitch.tv/rc_reject"
+    ],
+    "url": "https://www.twitch.tv/rc_reject",
+    "notes": "出演者たいじ・こく兄の所属チームREJECT公式アカウントが12月25日20:00 JSTに年末振り返り企画を告知。同一投稿の閲覧用ミラーで12月26日19:30開始、こく兄・たいじ・Zerost・Eurieceの出演と公式YouTube・Twitch配信先を確認。個別配信枠と終了時刻は未確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [],
     "id": "svwb-netsusha-tv-20261226",
     "title": "熱血🔥シャドバTV～プレミアシリーズ全力応援！～",
@@ -3593,6 +3658,26 @@
     "location": "オンライン"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "雨莉まひる",
+      "八千八ちう",
+      "天鬼ぷるる",
+      "k4sen",
+      "花酒せい",
+      "鷲美大笑",
+      "YY",
+      "ハセシン",
+      "結川ユイナ",
+      "リイナ・コガ・フローライト",
+      "Clutch_Fi",
+      "鈴木ノリアキ",
+      "狐白うる",
+      "AlphaAzur",
+      "乾伸一郎",
+      "たかやスペシャル"
+    ],
     "id": "streamer-lmtm-the-k4sen-20261227",
     "title": "LMTM The k4sen",
     "category": "streamer",
@@ -3607,20 +3692,19 @@
       "The k4sen",
       "UltraLMTM"
     ],
-    "verified_at": "2026-11-13T19:08:50.579626+09:00",
-    "lastChecked": "2026-11-13T19:08:50.579626+09:00",
-    "persons": [
-      "k4sen"
-    ],
+    "verified_at": "2026-12-26T07:04:16+09:00",
+    "lastChecked": "2026-12-26T07:04:16+09:00",
     "start": "2026-12-27T19:00:00+09:00",
     "allDay": false,
     "sourceUrls": [
-      "https://prtimes.jp/main/html/rd/p/000000239.000041650.html"
+      "https://prtimes.jp/main/html/rd/p/000000239.000041650.html",
+      "https://x.com/thek4sen/status/2136416714095276394",
+      "https://x.com/thek4sen/status/2136416945612468572",
+      "https://x.com/thek4sen/status/2136417190471762251",
+      "https://www.twitch.tv/k4sen"
     ],
-    "url": "https://prtimes.jp/main/html/rd/p/000000239.000041650.html",
-    "status": "confirmed",
-    "confidence": "high",
-    "notes": "GANYMEDE株式会社の公式発表。k4senプロデュースのUltraLMTM企画として、8名のCREWがゲストとさまざまなゲームに挑戦する「The k4sen」シリーズ。2026年12月27日19:00開始。終了時刻・ゲストは未発表。"
+    "url": "https://www.twitch.tv/k4sen",
+    "notes": "GANYMEDE株式会社の公式発表に加え、12月25日のThe k4sen公式アカウント告知と添付出演者・競技画像を確認。12月27日19:00開始、UltraLMTMの8名とゲスト8名の計16名、4チームでChained Together、BAPBAP、Lethal League Blaze、Gamble With Your Friends、just volleyballの5種目を競う。総合ポイントで優勝決定。終了時刻未発表。"
   },
   {
     "category": "streamer",
