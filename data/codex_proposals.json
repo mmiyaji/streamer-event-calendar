@@ -1,77 +1,108 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:58:22+09:00",
+  "generated_at": "2026-12-25T19:02:19+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
         "status": "confirmed",
         "confidence": "high",
-        "persons": [],
-        "id": "svwb-extra-championship-2027-aichi",
-        "title": "Shadowverse Extra Championship 2027 愛知大会",
-        "category": "shadowverse_wb",
-        "type": "tournament",
-        "game": "shadowverse_wb",
-        "priority": "major",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "extra-championship",
-          "area-tournament",
-          "aichi",
-          "offline"
+        "persons": [
+          "rion",
+          "neth",
+          "Dep"
         ],
-        "verified_at": "2026-12-25T06:58:22+09:00",
-        "lastChecked": "2026-12-25T06:58:22+09:00",
-        "start": "2027-09-25",
-        "allDay": true,
-        "url": "https://ecs.shadowverse-wb.com/2027/",
-        "sourceUrls": [
-          "https://ecs.shadowverse-wb.com/2027/",
-          "https://ecs.shadowverse-wb.com/2027/news/?category=all",
-          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6"
-        ],
-        "notes": "Cygames公式の2027年以降の大会情報で、愛知大会の日程を9月26日から9月25日に訂正。大会特設サイトも9月25日掲載を確認。開始・終了時刻、会場・エントリー詳細は未確認のため終日表示。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "id": "streamer-bpf-159-christmas-dbd-20261225",
-        "title": "Blood Party Friday #159 聖夜の共闘SP！みんなでわちゃわちゃDead by Daylight！",
+        "id": "streamer-tachihi-esports-fes-2026-20261226",
+        "title": "立川立飛eスポーツフェス2026（VALORANT）",
         "category": "streamer",
-        "type": "stream",
-        "game": "dead_by_daylight",
+        "type": "offline_event",
+        "game": "valorant",
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "streamer",
-          "bpf",
-          "dbd"
+          "valorant",
+          "crazy-raccoon",
+          "reject"
         ],
-        "verified_at": "2026-12-25T06:58:22+09:00",
-        "lastChecked": "2026-12-25T06:58:22+09:00",
-        "start": "2026-12-25T19:00:00+09:00",
+        "start": "2026-12-26T12:30:00+09:00",
         "allDay": false,
+        "url": "https://tachihi-efes.jp/",
         "sourceUrls": [
-          "https://www.mellow-fan.com/live/98u3gllsjsd",
-          "https://x.com/BPF_MELLOW/status/2133864852359610597"
+          "https://tachihi-efes.jp/",
+          "https://www.tachihi.co.jp/2026/10/26/2026-12-26-esports/",
+          "https://x.com/tachihi_efes/status/2131223149622776208",
+          "https://www.youtube.com/live/rvBVoIQHdWw",
+          "https://www.twitch.tv/tachihi_efes"
         ],
-        "url": "https://www.mellow-fan.com/live/98u3gllsjsd",
-        "status": "confirmed",
+        "notes": "TACHIKAWA STAGE GARDENで開催するVALORANTエキシビション。公式サイトおよび立飛ホールディングスの告知で12時30分開演（11時30分開場）とrion・neth（Crazy Raccoon）、Dep（REJECT）の出演を確認。YouTube・Twitchで生配信予定。主催者のYouTube視聴ページで12月26日12時20分 JSTの配信枠を確認（会場開演とは別）。Twitch開始・配信終了時刻は未確認。",
+        "verified_at": "2026-12-25T19:02:19+09:00",
+        "lastChecked": "2026-12-25T19:02:19+09:00"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-25T19:02:19+09:00",
+        "lastChecked": "2026-12-25T19:02:19+09:00",
+        "allDay": true,
         "confidence": "high",
-        "persons": [
-          "あっさりしょこ",
-          "ちくのぼ",
-          "顔芸",
-          "たいじ",
-          "あゆたろう"
+        "status": "confirmed",
+        "persons": [],
+        "id": "streamer-syaruru-kouhaku-cup-20261230",
+        "title": "紅白しゃるる杯",
+        "category": "streamer",
+        "type": "tournament",
+        "game": null,
+        "tags": [
+          "streamer",
+          "gemagema",
+          "syaruru"
         ],
-        "notes": "公式BPF番組の12月18日告知とmellow-fan公式配信ページが12月25日19時開始の無料配信と出演者を掲載。公式番組の年内最終回。顔芸が代理MC、たいじ・あゆたろうがゲスト。終了時刻未発表。"
+        "start": "2026-12-30",
+        "sourceUrls": [
+          "https://x.com/gamersxgamers/status/2135380955045212390"
+        ],
+        "url": "https://x.com/gamersxgamers/status/2135380955045212390",
+        "notes": "げまげま公式アカウントの12月22日投稿で12月30日の開催日を告知。同一投稿の閲覧用ミラーで内容と投稿IDを確認。開始時刻、出場者、競技タイトル、配信先は未確認のため終日予定。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-25T19:02:19+09:00",
+        "lastChecked": "2026-12-25T19:02:19+09:00",
+        "allDay": true,
+        "confidence": "high",
+        "status": "confirmed",
+        "persons": [],
+        "id": "pokemon30-ichiban-kuji-anniversary-vol2-restock-20261225",
+        "title": "【グッズ】一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
+        "category": "pokemon",
+        "type": "offline_event",
+        "game": "pokemon",
+        "tags": [
+          "pokemon",
+          "30th",
+          "goods",
+          "restock"
+        ],
+        "start": "2026-12-25",
+        "sourceUrls": [
+          "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=pk30th_2-2&grp_id=9999",
+          "https://www.bandaispirits.co.jp/products/calendar/?category=4&select_year_month=202612"
+        ],
+        "url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=pk30th_2-2&grp_id=9999",
+        "notes": "BANDAI SPIRITS公式商品ページと発売カレンダーで12月25日から順次再販売予定を確認。7月18日の初回発売とは別の再販売日。店舗・地域により発売日が異なる場合がある。"
       }
     }
   ]
