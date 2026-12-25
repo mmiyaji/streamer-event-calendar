@@ -3332,6 +3332,36 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [],
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-25T19:02:19+09:00",
+    "lastChecked": "2026-12-25T19:02:19+09:00",
+    "allDay": true,
+    "id": "pokemon30-ichiban-kuji-anniversary-vol2-restock-20261225",
+    "title": "【グッズ】一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
+    "category": "pokemon",
+    "type": "offline_event",
+    "game": "pokemon",
+    "tags": [
+      "pokemon",
+      "30th",
+      "goods",
+      "restock"
+    ],
+    "start": "2026-12-25",
+    "sourceUrls": [
+      "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=pk30th_2-2&grp_id=9999",
+      "https://www.bandaispirits.co.jp/products/calendar/?category=4&select_year_month=202612"
+    ],
+    "url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=pk30th_2-2&grp_id=9999",
+    "notes": "BANDAI SPIRITS公式商品ページと発売カレンダーで12月25日から順次再販売予定を確認。7月18日の初回発売とは別の再販売日。店舗・地域により発売日が異なる場合がある。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [
       "あっさりしょこ",
       "ちくのぼ",
@@ -3396,9 +3426,9 @@
       "https://www.youtube.com/live/rvBVoIQHdWw",
       "https://www.twitch.tv/tachihi_efes"
     ],
-    "notes": "TACHIKAWA STAGE GARDENで開催するVALORANTエキシビション。公式サイトおよび立飛ホールディングスの告知で12時30分開演（11時30分開場）とrion・neth（Crazy Raccoon）、Dep（REJECT）の出演を確認。YouTube・Twitchで生配信予定。配信開始・終了時刻は未確認。",
-    "verified_at": "2026-12-22T06:57:31+09:00",
-    "lastChecked": "2026-12-22T06:57:31+09:00"
+    "notes": "TACHIKAWA STAGE GARDENで開催するVALORANTエキシビション。公式サイトおよび立飛ホールディングスの告知で12時30分開演（11時30分開場）とrion・neth（Crazy Raccoon）、Dep（REJECT）の出演を確認。YouTube・Twitchで生配信予定。主催者のYouTube視聴ページで12月26日12時20分 JSTの配信枠を確認（会場開演とは別）。Twitch開始・配信終了時刻は未確認。",
+    "verified_at": "2026-12-25T19:02:19+09:00",
+    "lastChecked": "2026-12-25T19:02:19+09:00"
   },
   {
     "status": "confirmed",
@@ -3682,6 +3712,34 @@
       "https://forms.gle/WvrgEYG5kWTGDLaVA"
     ],
     "notes": "加藤純一本人が12/30開催を発表。開始時刻・配信先は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-25T19:02:19+09:00",
+    "lastChecked": "2026-12-25T19:02:19+09:00",
+    "allDay": true,
+    "id": "streamer-syaruru-kouhaku-cup-20261230",
+    "title": "紅白しゃるる杯",
+    "category": "streamer",
+    "type": "tournament",
+    "game": null,
+    "tags": [
+      "streamer",
+      "gemagema",
+      "syaruru"
+    ],
+    "start": "2026-12-30",
+    "sourceUrls": [
+      "https://x.com/gamersxgamers/status/2135380955045212390"
+    ],
+    "url": "https://x.com/gamersxgamers/status/2135380955045212390",
+    "notes": "げまげま公式アカウントの12月22日投稿で12月30日の開催日を告知。同一投稿の閲覧用ミラーで内容と投稿IDを確認。開始時刻、出場者、競技タイトル、配信先は未確認のため終日予定。"
   },
   {
     "id": "streamer-zuzu-block-20270109",
