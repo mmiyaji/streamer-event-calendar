@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T19:04:00+09:00",
+  "changes": [
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "酒寄颯馬",
+          "たかやスペシャル",
+          "龍巻ちせ",
+          "千燈ゆうひ",
+          "Day1",
+          "ニャマシュヴァ・ルッツ",
+          "Evi",
+          "Zerost",
+          "じゃすぱー",
+          "たぬき忍者",
+          "らいじん",
+          "yutapon",
+          "enty",
+          "焼きパン",
+          "Eugeo",
+          "Ceros",
+          "ゆきお",
+          "Rainbrain",
+          "乾伸一郎",
+          "hetel"
+        ],
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-26T19:04:00+09:00",
+        "lastChecked": "2026-12-26T19:04:00+09:00",
+        "allDay": false,
+        "id": "streamer-syaruru-kouhaku-cup-20261230",
+        "title": "しゃるる杯紅白LoL合戦 Supported by Riot Games",
+        "category": "streamer",
+        "type": "tournament",
+        "game": "lol",
+        "tags": [
+          "streamer",
+          "gemagema",
+          "syaruru"
+        ],
+        "start": "2026-12-30T14:00:00+09:00",
+        "sourceUrls": [
+          "https://x.com/gamersxgamers/status/2135380955045212390",
+          "https://x.com/syaruruuu/status/2136371436042530946",
+          "https://fistbump-news.jp/article/2026/12/25/3483.html",
+          "https://www.twitch.tv/syaruru3"
+        ],
+        "url": "https://www.twitch.tv/syaruru3",
+        "notes": "主催者しゃるるの12月25日告知と、参加者・大会日程を掲載した告知画像を照合。LoLによる紅白対抗企画、12月30日14:00本番。12月28日19:00ドラフトは別枠。20名の参加者としゃるるTwitch配信先を確認。終了時刻は未発表。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "しゃるる",
+          "Jaeger",
+          "Katsudion"
+        ],
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-26T19:04:00+09:00",
+        "lastChecked": "2026-12-26T19:04:00+09:00",
+        "allDay": false,
+        "id": "streamer-syaruru-kouhaku-cup-draft-20261228",
+        "title": "しゃるる杯紅白LoL合戦 ドラフト会議",
+        "category": "streamer",
+        "type": "stream",
+        "game": "lol",
+        "tags": [
+          "streamer",
+          "gemagema",
+          "syaruru"
+        ],
+        "start": "2026-12-28T19:00:00+09:00",
+        "sourceUrls": [
+          "https://x.com/gamersxgamers/status/2135380955045212390",
+          "https://x.com/syaruruuu/status/2136371436042530946",
+          "https://fistbump-news.jp/article/2026/12/25/3483.html",
+          "https://www.twitch.tv/syaruru3"
+        ],
+        "url": "https://www.twitch.tv/syaruru3",
+        "notes": "主催者の12月25日告知のスケジュール画像で、12月28日19:00に紅白チーム編成のドラフトを実施。主催者Twitchで配信予定。大会本番は12月30日14:00の別枠。終了時刻未発表。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-u19-esports-2026-final-20261227",
+        "title": "U19eスポーツ選手権2026 決勝・エキシビション",
+        "category": "streamer",
+        "type": "tournament",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "valorant",
+          "lol",
+          "crazy-raccoon",
+          "u19"
+        ],
+        "verified_at": "2026-12-26T19:04:00+09:00",
+        "lastChecked": "2026-12-26T19:04:00+09:00",
+        "persons": [
+          "takej",
+          "rion",
+          "neth",
+          "xnfri",
+          "善悪菌",
+          "たかやスペシャル",
+          "焼きパン",
+          "象先輩",
+          "Day1",
+          "Rainbrain"
+        ],
+        "start": "2026-12-27T11:00:00+09:00",
+        "allDay": false,
+        "url": "https://www.youtube.com/live/1aGMHss-Yz8",
+        "sourceUrls": [
+          "https://u19esports.jp/",
+          "https://www.pref.gunma.jp/site/houdou/786535.html",
+          "https://prtimes.com/main/html/rd/p/000000213.000069446.html",
+          "https://www.youtube.com/live/1aGMHss-Yz8"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "location": "Gメッセ群馬 メインホール",
+        "notes": "公式大会サイト・群馬県・運営FENNELの12月24日発表で決勝とゲストを確認。群馬県公式YouTubeの配信枠・概要は11:00開始（大会サイトの配信予定10:30とは異なるため注意）。配信概要ではLoL決勝11:40、同エキシビション13:00、VALORANT決勝14:30、同エキシビション15:50予定。進行による変更あり。ゲストはオンライン出演。配信終了時刻未確定。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-26T19:04:00+09:00",
+        "lastChecked": "2026-12-26T19:04:00+09:00",
+        "id": "streamer-reject-identityv-ijl-2026-autumn-finals",
+        "title": "第五人格 2026秋季IJL決勝戦・荘園クリスマスマーケット",
+        "category": "streamer",
+        "type": "tournament",
+        "game": "identity_v",
+        "tags": [
+          "reject",
+          "identity-v",
+          "ijl"
+        ],
+        "start": "2026-12-26",
+        "end": "2026-12-29",
+        "allDay": true,
+        "sourceUrls": [
+          "https://prtimes.com/main/html/rd/p/000000695.000050979.html",
+          "https://eplus.jp/sf/detail/4226390007",
+          "https://www.youtube.com/channel/UCo5pHsgk0RaUek1ORd0PyXA",
+          "https://www.identityvgame.com/jp/news/update/20261223/35356_1323797.html",
+          "https://x.com/zeta_idv/status/2136613086614491445",
+          "https://www.youtube.com/live/WSkcajhbm5g",
+          "https://www.youtube.com/live/XIvtf9V5Yho",
+          "https://www.youtube.com/live/9JrLOUaptFA"
+        ],
+        "url": "https://www.youtube.com/channel/UCo5pHsgk0RaUek1ORd0PyXA",
+        "notes": "REJECTの公式告知とNetEase公式12月24日更新情報で12月26日〜28日の秋季IJL決勝戦を確認。公式チャンネルの各日視聴ページを確認：12/26 Day1 https://www.youtube.com/live/WSkcajhbm5g 、12/27 Day2 https://www.youtube.com/live/XIvtf9V5Yho 、12/28 Day3 https://www.youtube.com/live/9JrLOUaptFA 。Day2・Day3配信予定10:00 JST。試合開始とは別で、大会期間は終日表示を維持。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "url": "https://www.youtube.com/watch?v=SBo9igtxlbE",
+        "id": "svwb-premier-series-2026-round12",
+        "title": "Shadowverse Premier Series 26-27 第12節",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "pro-league",
+          "premier-series",
+          "regular-season"
+        ],
+        "allDay": false,
+        "location": "オンライン配信",
+        "verified_at": "2026-12-26T19:04:00+09:00",
+        "start": "2026-12-27T12:30:00+09:00",
+        "sourceUrls": [
+          "https://ps.shadowverse-wb.com/26-27/schedule-results/",
+          "https://ps.shadowverse-wb.com/26-27/news/309/",
+          "https://www.youtube.com/watch?v=SBo9igtxlbE",
+          "https://www.youtube.com/live/SWYn3ZPSXUw",
+          "https://www.youtube.com/live/j7m8D_VnpK4"
+        ],
+        "lastChecked": "2026-12-26T19:04:00+09:00",
+        "notes": "プロリーグのレギュラーシーズン第12節。前半・後半を12月27日に実施予定。公式Shadowverse Channelの本配信は12:30（JST）開始予定。試合開始・終了の正確な時刻は未確認。 公式本配信の概要と公式副音声2枠で同日12:30開始を確認。副音声① ZETA・DFM・RIDDLE・MURASH https://www.youtube.com/live/SWYn3ZPSXUw 、② VARREL・レバンガ北海道・REJECT・Crazy Raccoon https://www.youtube.com/live/j7m8D_VnpK4 。"
+      }
+    }
+  ]
+}
