@@ -1,103 +1,96 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T19:04:00+09:00",
+  "generated_at": "2026-12-27T07:09:20+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "酒寄颯馬",
-          "たかやスペシャル",
-          "龍巻ちせ",
-          "千燈ゆうひ",
-          "Day1",
-          "ニャマシュヴァ・ルッツ",
-          "Evi",
-          "Zerost",
-          "じゃすぱー",
-          "たぬき忍者",
-          "らいじん",
-          "yutapon",
-          "enty",
-          "焼きパン",
-          "Eugeo",
-          "Ceros",
-          "ゆきお",
-          "Rainbrain",
-          "乾伸一郎",
-          "hetel"
-        ],
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "verified_at": "2026-12-26T19:04:00+09:00",
-        "lastChecked": "2026-12-26T19:04:00+09:00",
-        "allDay": false,
-        "id": "streamer-syaruru-kouhaku-cup-20261230",
-        "title": "しゃるる杯紅白LoL合戦 Supported by Riot Games",
-        "category": "streamer",
-        "type": "tournament",
-        "game": "lol",
-        "tags": [
-          "streamer",
-          "gemagema",
-          "syaruru"
-        ],
-        "start": "2026-12-30T14:00:00+09:00",
-        "sourceUrls": [
-          "https://x.com/gamersxgamers/status/2135380955045212390",
-          "https://x.com/syaruruuu/status/2136371436042530946",
-          "https://fistbump-news.jp/article/2026/12/25/3483.html",
-          "https://www.twitch.tv/syaruru3"
-        ],
-        "url": "https://www.twitch.tv/syaruru3",
-        "notes": "主催者しゃるるの12月25日告知と、参加者・大会日程を掲載した告知画像を照合。LoLによる紅白対抗企画、12月30日14:00本番。12月28日19:00ドラフトは別枠。20名の参加者としゃるるTwitch配信先を確認。終了時刻は未発表。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "しゃるる",
-          "Jaeger",
-          "Katsudion"
-        ],
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "verified_at": "2026-12-26T19:04:00+09:00",
-        "lastChecked": "2026-12-26T19:04:00+09:00",
-        "allDay": false,
-        "id": "streamer-syaruru-kouhaku-cup-draft-20261228",
-        "title": "しゃるる杯紅白LoL合戦 ドラフト会議",
+        "id": "streamer-hyg-road-to-hyper-6-20261216",
+        "title": "ROAD TO HYPER #6「END of FINAL」（最終回）",
         "category": "streamer",
         "type": "stream",
-        "game": "lol",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
         "tags": [
           "streamer",
-          "gemagema",
-          "syaruru"
+          "hyper-game-final",
+          "road-to-hyper"
         ],
-        "start": "2026-12-28T19:00:00+09:00",
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [
+          "加藤純一"
+        ],
+        "start": "2026-12-25T22:00:00+09:00",
+        "allDay": false,
         "sourceUrls": [
-          "https://x.com/gamersxgamers/status/2135380955045212390",
-          "https://x.com/syaruruuu/status/2136371436042530946",
-          "https://fistbump-news.jp/article/2026/12/25/3483.html",
-          "https://www.twitch.tv/syaruru3"
+          "https://www.mellow-fan.com/ppv/hyper-game-event3",
+          "https://lp.openrec.jp/hyper-game-event-final/",
+          "https://x.com/hypergameinfo/status/2132762602434371946",
+          "https://x.com/hypergameinfo/status/2136410224370008262",
+          "https://www.mellow-fan.com/live/mlrlek4jp8g"
         ],
-        "url": "https://www.twitch.tv/syaruru3",
-        "notes": "主催者の12月25日告知のスケジュール画像で、12月28日19:00に紅白チーム編成のドラフトを実施。主催者Twitchで配信予定。大会本番は12月30日14:00の別枠。終了時刻未発表。"
+        "url": "https://www.mellow-fan.com/live/mlrlek4jp8g",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "12月16日の公開は延期され、主催告知とmellow-fanの個別視聴ページで12月25日22:00 JSTのプレミア公開を確認。ROAD TO HYPER視聴チケット対象。販売期限は2027年3月31日23:59、アーカイブ公開期限は2027年4月2日23:59。"
       }
     },
     {
       "operation": "upsert",
       "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "sf6-in-jelly-ewcc-2026-qualifier",
+        "title": "inゼリー esports World Challenge Cup 2026 SF6 オンライン予選",
+        "category": "sf6",
+        "type": "qualifier",
+        "game": "sf6",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "sf6",
+          "ewcc",
+          "qualifier"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "start": "2026-12-26T17:30:00+09:00",
+        "allDay": false,
+        "url": "https://www.youtube.com/watch?v=3-2JWijeeoM",
+        "sourceUrls": [
+          "https://www.morinaga.co.jp/in/support/labo/gamebu/pickup/PmMij",
+          "https://www.morinaga.co.jp/company/newsrelease/detail.php?no=3242",
+          "https://www.youtube.com/@in3032",
+          "https://www.youtube.com/watch?v=3-2JWijeeoM"
+        ],
+        "notes": "森永製菓の大会案内で、試合は12:00開始予定、公式配信は17:30開始と確認。カレンダーは配信開始時刻。出場申込は12月21日23:59まで（先着256人）。 公式YouTubeの予選配信アーカイブへの直接リンクを確認。",
+        "location": "オンライン"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "takej",
+          "rion",
+          "neth",
+          "xnfri",
+          "善悪菌",
+          "たかやスペシャル",
+          "焼きパン",
+          "象先輩",
+          "Day1",
+          "Rainbrain"
+        ],
         "id": "streamer-u19-esports-2026-final-20261227",
         "title": "U19eスポーツ選手権2026 決勝・エキシビション",
         "category": "streamer",
@@ -113,20 +106,8 @@
           "crazy-raccoon",
           "u19"
         ],
-        "verified_at": "2026-12-26T19:04:00+09:00",
-        "lastChecked": "2026-12-26T19:04:00+09:00",
-        "persons": [
-          "takej",
-          "rion",
-          "neth",
-          "xnfri",
-          "善悪菌",
-          "たかやスペシャル",
-          "焼きパン",
-          "象先輩",
-          "Day1",
-          "Rainbrain"
-        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
         "start": "2026-12-27T11:00:00+09:00",
         "allDay": false,
         "url": "https://www.youtube.com/live/1aGMHss-Yz8",
@@ -134,62 +115,511 @@
           "https://u19esports.jp/",
           "https://www.pref.gunma.jp/site/houdou/786535.html",
           "https://prtimes.com/main/html/rd/p/000000213.000069446.html",
-          "https://www.youtube.com/live/1aGMHss-Yz8"
+          "https://www.youtube.com/live/1aGMHss-Yz8",
+          "https://u19esports.jp/#timetable"
         ],
-        "confidence": "high",
-        "status": "confirmed",
         "location": "Gメッセ群馬 メインホール",
-        "notes": "公式大会サイト・群馬県・運営FENNELの12月24日発表で決勝とゲストを確認。群馬県公式YouTubeの配信枠・概要は11:00開始（大会サイトの配信予定10:30とは異なるため注意）。配信概要ではLoL決勝11:40、同エキシビション13:00、VALORANT決勝14:30、同エキシビション15:50予定。進行による変更あり。ゲストはオンライン出演。配信終了時刻未確定。"
+        "notes": "公式大会サイト・群馬県・運営FENNELの12月24日発表で決勝とゲストを確認。群馬県公式YouTubeの配信枠・概要は11:00開始（大会サイトの配信予定10:30とは異なるため注意）。配信概要ではLoL決勝11:40、同エキシビション13:00、VALORANT決勝14:30、同エキシビション15:50予定。進行による変更あり。ゲストはオンライン出演。配信終了時刻未確定。 大会サイトの現地タイムテーブルは10:30本配信、11:00開会、11:10 LoL決勝、12:50 LoLエキシビション、14:30 VALORANT決勝、16:10 VALORANTエキシビション、17:30終了予定。12月27日朝に群馬県公式YouTubeの11:00開始枠・概要も再確認し、不一致のため当日の進行を確認。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [],
+        "id": "sf6-family-tournament-2026-final",
+        "title": "ストリートファイター6 全国親子大会 決勝大会",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
-        "verified_at": "2026-12-26T19:04:00+09:00",
-        "lastChecked": "2026-12-26T19:04:00+09:00",
-        "id": "streamer-reject-identityv-ijl-2026-autumn-finals",
-        "title": "第五人格 2026秋季IJL決勝戦・荘園クリスマスマーケット",
-        "category": "streamer",
-        "type": "tournament",
-        "game": "identity_v",
         "tags": [
-          "reject",
-          "identity-v",
-          "ijl"
+          "national",
+          "family",
+          "parent-child",
+          "final",
+          "offline",
+          "venue-confirmed"
         ],
-        "start": "2026-12-26",
-        "end": "2026-12-29",
-        "allDay": true,
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-01-09T14:45:00+09:00",
+        "allDay": false,
+        "location": "esports Style UENO",
+        "url": "https://www.youtube.com/live/Etxg6pPwOmQ",
         "sourceUrls": [
-          "https://prtimes.com/main/html/rd/p/000000695.000050979.html",
-          "https://eplus.jp/sf/detail/4226390007",
-          "https://www.youtube.com/channel/UCo5pHsgk0RaUek1ORd0PyXA",
-          "https://www.identityvgame.com/jp/news/update/20261223/35356_1323797.html",
-          "https://x.com/zeta_idv/status/2136613086614491445",
-          "https://www.youtube.com/live/WSkcajhbm5g",
-          "https://www.youtube.com/live/XIvtf9V5Yho",
-          "https://www.youtube.com/live/9JrLOUaptFA"
+          "https://sf.esports.capcom.com/event/family/",
+          "https://prtimes.jp/main/html/rd/p/000005888.000013450.html",
+          "https://www.capcom.co.jp/ir/news/html/260626.html",
+          "https://x.com/CAPCOM_eSports/status/2135636590861209813",
+          "https://x.com/CAPCOM_eSports/status/2135637051014078820",
+          "https://www.youtube.com/live/Etxg6pPwOmQ"
         ],
-        "url": "https://www.youtube.com/channel/UCo5pHsgk0RaUek1ORd0PyXA",
-        "notes": "REJECTの公式告知とNetEase公式12月24日更新情報で12月26日〜28日の秋季IJL決勝戦を確認。公式チャンネルの各日視聴ページを確認：12/26 Day1 https://www.youtube.com/live/WSkcajhbm5g 、12/27 Day2 https://www.youtube.com/live/XIvtf9V5Yho 、12/28 Day3 https://www.youtube.com/live/9JrLOUaptFA 。Day2・Day3配信予定10:00 JST。試合開始とは別で、大会期間は終日表示を維持。"
+        "status": "confirmed",
+        "confidence": "high",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "notes": "全国7都市の予選から8組が決勝に進出。会場はesports Style UENO。CAPCOM公式告知は15:00配信予定、公式YouTubeの現在の開始枠は14:45 JSTのためカレンダーは視聴開始枠。一般現地観戦は実施しないとの公式告知あり。試合開始・配信終了時刻は未確認。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
+        "id": "sf6-sfl-japan-2026-playoff-eve-special-20270109",
+        "title": "ストリートファイターリーグ JAPAN 2026 プレイオフ開催前日スペシャル特番",
+        "category": "sf6",
+        "type": "stream",
+        "game": "sf6",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "sfl",
+          "playoff",
+          "special-stream"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [
+          "アール",
+          "ハメコ",
+          "倉持由香",
+          "ボンちゃん"
+        ],
+        "start": "2027-01-09T20:00:00+09:00",
+        "allDay": false,
+        "url": "https://www.youtube.com/live/RLPBM-lNzlw",
+        "sourceUrls": [
+          "https://www.youtube.com/live/RLPBM-lNzlw",
+          "https://x.com/CAPCOM_eSports/status/2136341177003892764",
+          "https://x.com/CAPCOM_eSports/status/2136341177402315207",
+          "https://www.twitch.tv/capcomfighters_jp"
+        ],
         "confidence": "high",
+        "status": "confirmed",
+        "notes": "CAPCOM公式告知とYouTube配信ページで1月9日20:00 JSTを確認。プレイオフの見どころと個人賞の発表を予定。終了時刻未公表。",
+        "location": "オンライン配信"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-gemagema-raijin-birthday-stream-20270117",
+        "title": "らいじん誕生日記念配信",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "streamer",
+          "gemagema",
+          "raijin"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [
+          "らいじん"
+        ],
+        "start": "2027-01-17T19:00:00+09:00",
+        "allDay": false,
+        "url": "https://www.twitch.tv/alfrea",
+        "sourceUrls": [
+          "https://fistbump-news.jp/article/2026/12/26/3490.html",
+          "https://x.com/gamersxgamers/status/2136661843351613919",
+          "https://www.twitch.tv/alfrea"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "共催者FISTBUMPが12月26日に発表した誕生日特別配信。19:00〜20:00予定、配信は誰でも視聴可、現地観覧はサブスクライバー限定。別途開催の握手会とは異なる配信枠。",
+        "end": "2027-01-17T20:00:00+09:00",
+        "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-dfm-hakooshi-cup-fatal-fury-20261226",
+        "title": "DFMはこおしCUP supported by 餓狼伝説 City of the Wolves",
+        "category": "streamer",
+        "type": "tournament",
+        "game": "fatal-fury",
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "dfm",
+          "fatal-fury",
+          "streamer"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [
+          "なるお",
+          "GO1"
+        ],
+        "start": "2026-12-26T17:00:00+09:00",
+        "allDay": false,
+        "url": "https://www.youtube.com/@DetonatioNFocusMe",
+        "sourceUrls": [
+          "https://tonamel.com/competition/T6dlv",
+          "https://x.com/team_detonation/status/2136458497269395828",
+          "https://www.youtube.com/@DetonatioNFocusMe"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "DFM公式の12月25日告知でGO1・なるおの追加参加を確認。本人による告知の再投稿とTonamel主催者ページで大会日程を確認。17:00は大会開始予定。配信開始・終了時刻は未確認。",
+        "location": "オンライン"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-reject-epefan-sapporo-20270201",
+        "title": "えぺふぁんみ in 札幌（ガチイク。ファイナル。）",
+        "category": "streamer",
+        "type": "offline_event",
+        "game": "apex_legends",
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "reject",
+          "apex",
+          "fan-meeting"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
         "persons": [],
-        "url": "https://www.youtube.com/watch?v=SBo9igtxlbE",
-        "id": "svwb-premier-series-2026-round12",
-        "title": "Shadowverse Premier Series 26-27 第12節",
+        "start": "2027-02-01T13:00:00+09:00",
+        "allDay": false,
+        "url": "https://reject-fc.com/events/epefan-sapporo-2027",
+        "sourceUrls": [
+          "https://x.com/RC_REJECT/status/2123717990529294752",
+          "https://x.com/RC_REJECT/status/2126873792563851490",
+          "https://x.com/RC_REJECT/status/2134121562567815309",
+          "https://reject-fc.com/events/epefan-sapporo-2027"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "REJECT公式が開催日・開始13:00・会場を告知、12月19日に一般販売を案内。APEX部門4名のイベント。個別出演者・配信は未確認、終了予定は15時頃のため終了時刻未設定。",
+        "location": "ザ・ルーテルホール（札幌）"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "sf6-voltagecup-2027",
+        "title": "VOLTAGECUP 2027 PRESENTED by JR西日本",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "sf6",
+          "offline",
+          "major",
+          "voltagecup"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-03-20",
+        "allDay": true,
+        "url": "https://www.voltagecup.jp/",
+        "sourceUrls": [
+          "https://www.voltagecup.jp/",
+          "https://www.enecom.co.jp/information/4231/",
+          "https://www.enecom.co.jp/information/4355/",
+          "https://prtimes.com/main/html/rd/p/000000106.000050085.html"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "主催エネコム・運営JCGの発表で3月20日〜21日開催、選手512名規模予定・賞金総額500万円のSF6オフライン大会。12月18日の主催公式告知で日程を再確認。配信開始時刻は未確認。",
+        "end": "2027-03-22",
+        "location": "広島県立広島産業会館（西展示館）"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-masters-cup-vol5-2027",
+        "title": "Shadowverse Masters Cup Vol.5",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "masters-cup",
+          "international"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-02-05",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日の訂正版2027年大会ロードマップで日程を確認。国際大会枠。開始時刻・開催形式の詳細は未発表、日程は変更の可能性あり。",
+        "end": "2027-02-07"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-bo3-showdown-vol5-2027",
+        "title": "Shadowverse BO3 Showdown Vol.5",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "bo3-showdown",
+          "international"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-02-07",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日の訂正版2027年大会ロードマップで日程を確認。国際大会枠。開始時刻・開催形式の詳細は未発表、日程は変更の可能性あり。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-masters-cup-vol6-2027",
+        "title": "Shadowverse Masters Cup Vol.6",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "masters-cup",
+          "international"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-04-09",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日の訂正版2027年大会ロードマップで日程を確認。国際大会枠。開始時刻・開催形式の詳細は未発表、日程は変更の可能性あり。",
+        "end": "2027-04-11"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-bo3-showdown-vol6-2027",
+        "title": "Shadowverse BO3 Showdown Vol.6",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "bo3-showdown",
+          "international"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-04-11",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日の訂正版2027年大会ロードマップで日程を確認。国際大会枠。開始時刻・開催形式の詳細は未発表、日程は変更の可能性あり。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-masters-cup-vol7-2027",
+        "title": "Shadowverse Masters Cup Vol.7",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "masters-cup",
+          "international"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-06-11",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日の訂正版2027年大会ロードマップで日程を確認。国際大会枠。開始時刻・開催形式の詳細は未発表、日程は変更の可能性あり。",
+        "end": "2027-06-13"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-bo3-showdown-vol7-2027",
+        "title": "Shadowverse BO3 Showdown Vol.7",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "bo3-showdown",
+          "international"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-06-13",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日の訂正版2027年大会ロードマップで日程を確認。国際大会枠。開始時刻・開催形式の詳細は未発表、日程は変更の可能性あり。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-rage-japan-championship-2027-season1",
+        "title": "RAGE Shadowverse Japan Championship 2027 Season 1",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "global",
+        "tags": [
+          "shadowverse_wb",
+          "rage",
+          "japan-championship"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-03-20",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日訂正版ロードマップで3月20日〜21日と確認。開始時刻・詳細会場未発表、日程変更の可能性あり。",
+        "end": "2027-03-22"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-girls-battle-fes-2027-season1",
+        "title": "Shadowverse Girls Battle Fes 2027 Season 1",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "shadowverse_wb",
+          "girls-battle-fes"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-03-21",
+        "allDay": true,
+        "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+        "sourceUrls": [
+          "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6",
+          "https://x.com/shadowverse_evt/status/2135683607360598332",
+          "https://pbs.twimg.com/media/HaN4JxuasAARfgY.jpg"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "Cygames公式12月23日訂正版ロードマップで3月21日と確認。開始時刻・詳細会場未発表、日程変更の可能性あり。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-premier-series-2026-playoff",
+        "title": "Shadowverse Premier Series 26-27 PLAYOFF",
         "category": "shadowverse_wb",
         "type": "tournament",
         "game": "shadowverse_wb",
@@ -200,21 +630,55 @@
         "tags": [
           "pro-league",
           "premier-series",
-          "regular-season"
+          "playoff"
         ],
-        "allDay": false,
-        "location": "オンライン配信",
-        "verified_at": "2026-12-26T19:04:00+09:00",
-        "start": "2026-12-27T12:30:00+09:00",
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-02-13",
+        "allDay": true,
+        "url": "https://ps.shadowverse-wb.com/26-27/",
         "sourceUrls": [
-          "https://ps.shadowverse-wb.com/26-27/schedule-results/",
-          "https://ps.shadowverse-wb.com/26-27/news/309/",
-          "https://www.youtube.com/watch?v=SBo9igtxlbE",
-          "https://www.youtube.com/live/SWYn3ZPSXUw",
-          "https://www.youtube.com/live/j7m8D_VnpK4"
+          "https://ps.shadowverse-wb.com/26-27/",
+          "https://x.com/shadowversePS/status/2136786762999726447"
         ],
-        "lastChecked": "2026-12-26T19:04:00+09:00",
-        "notes": "プロリーグのレギュラーシーズン第12節。前半・後半を12月27日に実施予定。公式Shadowverse Channelの本配信は12:30（JST）開始予定。試合開始・終了の正確な時刻は未確認。 公式本配信の概要と公式副音声2枠で同日12:30開始を確認。副音声① ZETA・DFM・RIDDLE・MURASH https://www.youtube.com/live/SWYn3ZPSXUw 、② VARREL・レバンガ北海道・REJECT・Crazy Raccoon https://www.youtube.com/live/j7m8D_VnpK4 。"
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "12月26日の公式告知と大会公式サイトでオフライン開催を確認。レギュラーシーズン2〜4位のチームが出場。 詳細は1月末に発表予定。開始時刻・チケット詳細未公表。",
+        "location": "TOKYO NODE（東京）"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "svwb-premier-series-2026-championship",
+        "title": "Shadowverse Premier Series 26-27 CHAMPIONSHIP",
+        "category": "shadowverse_wb",
+        "type": "tournament",
+        "game": "shadowverse_wb",
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "pro-league",
+          "premier-series",
+          "championship"
+        ],
+        "verified_at": "2026-12-27T07:09:20+09:00",
+        "lastChecked": "2026-12-27T07:09:20+09:00",
+        "persons": [],
+        "start": "2027-02-14",
+        "allDay": true,
+        "url": "https://ps.shadowverse-wb.com/26-27/",
+        "sourceUrls": [
+          "https://ps.shadowverse-wb.com/26-27/",
+          "https://x.com/shadowversePS/status/2136786762999726447"
+        ],
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "12月26日の公式告知と大会公式サイトでオフライン開催を確認。レギュラーシーズン1位とPLAYOFF勝者で年間王者を決定。 詳細は1月末に発表予定。開始時刻・チケット詳細未公表。",
+        "location": "TOKYO NODE（東京）"
       }
     }
   ]
