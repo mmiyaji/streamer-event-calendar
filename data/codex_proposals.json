@@ -1,41 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T19:01:24+09:00",
+  "generated_at": "2026-12-28T06:59:23+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-kokujin-year-end-kokugo-20261227",
-        "title": "こく兄 2026年振り返り放送・こく語大賞",
+        "id": "streamer-cr-land-vct-pacific-kickoff-pv-20270111",
+        "title": "CR LAND VCT Pacific Kickoff 2027 パブリックビューイング",
         "category": "streamer",
-        "type": "stream",
-        "game": null,
+        "type": "offline_event",
+        "game": "valorant",
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "streamer",
-          "reject",
-          "kokujin",
-          "year-end"
+          "crazy-raccoon",
+          "valorant",
+          "vct",
+          "public-viewing"
         ],
-        "verified_at": "2026-12-27T19:01:24+09:00",
-        "lastChecked": "2026-12-27T19:01:24+09:00",
+        "verified_at": "2026-12-28T06:59:23+09:00",
+        "lastChecked": "2026-12-28T06:59:23+09:00",
         "persons": [
-          "こく兄"
+          "ade"
         ],
-        "start": "2026-12-27T21:00:00+09:00",
+        "start": "2027-01-11T21:00:00+09:00",
         "allDay": false,
+        "url": "https://fc.crazyraccoon.jp/content/79c35fca-a59f-4216-af6c-13ad3cbe45a1",
         "sourceUrls": [
-          "https://x.com/kokujind/status/2136808790708359389",
-          "https://www.twitch.tv/kokujintv"
+          "https://x.com/crazyraccoon406/status/2137141633405911426",
+          "https://fc.crazyraccoon.jp/content/79c35fca-a59f-4216-af6c-13ad3cbe45a1"
         ],
-        "url": "https://www.twitch.tv/kokujintv",
         "confidence": "high",
         "status": "confirmed",
-        "notes": "主催・本人の公式アカウントが12月26日21:58 JSTに告知した投稿（同一投稿の閲覧用ミラーで本文を確認）。12月27日21:00から恒例の年末振り返り放送、振り返り後にこく語大賞を実施予定。こく語大賞単独の開始時刻・配信終了時刻は未発表。12月26日のりじぇ納めとは別企画。",
-        "location": "オンライン（Twitch）"
+        "notes": "Crazy Raccoon公式が12月27日20:00 JSTに告知。同一公式投稿の閲覧用ミラーと公式ファンクラブのお知らせで確認。adeとVALORANT部門を応援する現地観戦会は1月11日21:00開始。抽選申込は12月27日20:00〜1月2日23:59、当落発表は1月4日18:00。CR FAN CLUB STANDARD以上の会員限定。大会本戦の時刻とは別。終了時刻未発表。",
+        "location": "CR LAND"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "こく兄",
+          "たいじ",
+          "Zerost",
+          "Euriece"
+        ],
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "verified_at": "2026-12-28T06:59:23+09:00",
+        "lastChecked": "2026-12-28T06:59:23+09:00",
+        "id": "streamer-reject-2026-year-end-20261226",
+        "title": "りじぇ納め 2026（REJECT年末振り返り）",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
+        "tags": [
+          "reject",
+          "streamer"
+        ],
+        "start": "2026-12-26T19:30:00+09:00",
+        "allDay": false,
+        "sourceUrls": [
+          "https://x.com/RC_REJECT/status/2136416683103592830",
+          "https://www.youtube.com/@REJECT_Official",
+          "https://www.twitch.tv/rc_reject",
+          "https://www.youtube.com/watch?v=KUHw6KZmdiQ"
+        ],
+        "url": "https://www.youtube.com/watch?v=KUHw6KZmdiQ",
+        "notes": "出演者たいじ・こく兄の所属チームREJECT公式アカウントが12月25日20:00 JSTに年末振り返り企画を告知。同一投稿の閲覧用ミラーで12月26日19:30開始、こく兄・たいじ・Zerost・Eurieceの出演と公式YouTube・Twitch配信先を確認。終了時刻は未確認。REJECT公式YouTubeのアーカイブを確認し、視聴用リンクを追加。"
       }
     }
   ]
