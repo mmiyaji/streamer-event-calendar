@@ -3797,6 +3797,39 @@
     "notes": "GANYMEDE株式会社の公式発表に加え、12月25日のThe k4sen公式アカウント告知と添付出演者・競技画像を確認。12月27日19:00開始、UltraLMTMの8名とゲスト8名の計16名、4チームでChained Together、BAPBAP、Lethal League Blaze、Gamble With Your Friends、just volleyballの5種目を競う。総合ポイントで優勝決定。終了時刻未発表。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "こく兄"
+    ],
+    "id": "streamer-kokujin-year-end-kokugo-20261227",
+    "title": "こく兄 2026年振り返り放送・こく語大賞",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "reject",
+      "kokujin",
+      "year-end"
+    ],
+    "verified_at": "2026-12-27T19:01:24+09:00",
+    "lastChecked": "2026-12-27T19:01:24+09:00",
+    "start": "2026-12-27T21:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://x.com/kokujind/status/2136808790708359389",
+      "https://www.twitch.tv/kokujintv"
+    ],
+    "url": "https://www.twitch.tv/kokujintv",
+    "notes": "主催・本人の公式アカウントが12月26日21:58 JSTに告知した投稿（同一投稿の閲覧用ミラーで本文を確認）。12月27日21:00から恒例の年末振り返り放送、振り返り後にこく語大賞を実施予定。こく語大賞単独の開始時刻・配信終了時刻は未発表。12月26日のりじぇ納めとは別企画。",
+    "location": "オンライン（Twitch）"
+  },
+  {
     "category": "streamer",
     "type": "offline_event",
     "game": null,
