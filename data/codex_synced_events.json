@@ -4011,6 +4011,41 @@
     "notes": "主催者しゃるるの12月25日告知と、参加者・大会日程を掲載した告知画像を照合。LoLによる紅白対抗企画、12月30日14:00本番。12月28日19:00ドラフトは別枠。20名の参加者としゃるるTwitch配信先を確認。終了時刻は未発表。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [],
+    "id": "svwb-premier-series-2027-round13-first",
+    "title": "Shadowverse Premier Series 26-27 第13節 前半",
+    "category": "shadowverse_wb",
+    "type": "tournament",
+    "game": "shadowverse_wb",
+    "priority": "major",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "pro-league",
+      "premier-series",
+      "regular-season",
+      "schedule-change"
+    ],
+    "verified_at": "2026-12-29T07:07:27+09:00",
+    "start": "2027-01-06",
+    "end": "2027-01-07",
+    "allDay": true,
+    "location": "オンライン配信",
+    "url": "https://www.youtube.com/watch?v=_g_oJB0YcX8",
+    "sourceUrls": [
+      "https://ps.shadowverse-wb.com/26-27/news/325/",
+      "https://ps.shadowverse-wb.com/26-27/schedule-results/",
+      "https://x.com/shadowversePS/status/2137148271005176190",
+      "https://x.com/shadowversePS/status/2137152368454328652",
+      "https://www.youtube.com/watch?v=_g_oJB0YcX8"
+    ],
+    "lastChecked": "2026-12-29T07:07:27+09:00",
+    "notes": "Shadowverse Premier Series公式の2026年8月14日付『試合日程変更のお知らせ』で、第13節前半は2027年1月8日から1月6日（水）へ変更と確認。12月27日の公式告知でも1月6日開催を再確認。公式本配信の視聴開始予定17:30 JST、試合開始・終了は未確認のため終日予定を維持。"
+  },
+  {
     "id": "streamer-zuzu-block-20270109",
     "title": "ズズ お笑いネタ単独ライブ「BLOCK」",
     "category": "streamer",
@@ -4343,11 +4378,14 @@
     "sourceUrls": [
       "https://x.com/gamersxgamers/status/2132777703455764757",
       "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw",
-      "https://docs.google.com/forms/d/e/1FAIpQLScKhsLM7SfgCqp23ZnEaeBfdPPoKRVUYf3wygNT-ldNb2pmHA/viewform"
+      "https://docs.google.com/forms/d/e/1FAIpQLScKhsLM7SfgCqp23ZnEaeBfdPPoKRVUYf3wygNT-ldNb2pmHA/viewform",
+      "https://x.com/gamersxgamers/status/2137167967972659319",
+      "https://x.com/KEIO_eSTATION/status/2136628059167965560",
+      "https://x.com/gamersxgamers/status/2137454692896796896"
     ],
-    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。 一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。 公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日、店頭特別募集は1月9日。",
-    "verified_at": "2026-12-23T19:03:34+09:00",
-    "lastChecked": "2026-12-23T19:03:34+09:00",
+    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日予定だったが、公式が12月27日21:45 JSTに当選者へのメール送付済みと告知。店頭特別募集の当選発表は1月9日予定。会場店舗公式の年末年始営業時間は12月30日10:00〜22:00、12月31日10:00〜18:00、1月1日休業、1月2日以降14:00〜22:00（短縮終了日は未公表）。店頭受付の参考情報であり、握手会の開催時刻・応募締切時刻を示すものではない。12月29日から同店舗で記念グッズの店頭販売も開始と公式告知。",
+    "verified_at": "2026-12-29T07:07:27+09:00",
+    "lastChecked": "2026-12-29T07:07:27+09:00",
     "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
   },
   {
@@ -4586,6 +4624,38 @@
     ],
     "notes": "REJECT公式が開催日・開始13:00・会場を告知、12月19日に一般販売を案内。APEX部門4名のイベント。個別出演者・配信は未確認、終了予定は15時頃のため終了時刻未設定。",
     "location": "ザ・ルーテルホール（札幌）"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "らいじん",
+      "しゃるる"
+    ],
+    "id": "streamer-the-k4sen-winter-vacation-presentation-20270202",
+    "title": "冬休み The k4sen 課題発表会",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "the-k4sen",
+      "gemagema"
+    ],
+    "verified_at": "2026-12-29T07:07:27+09:00",
+    "lastChecked": "2026-12-29T07:07:27+09:00",
+    "start": "2027-02-02T19:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://x.com/thek4sen/status/2137503895224307956",
+      "https://x.com/gamersxgamers/status/2137514626996977919"
+    ],
+    "url": "https://x.com/thek4sen/status/2137503895224307956",
+    "notes": "12月28日のThe k4sen公式告知で課題発表会は2027年2月2日19:00 JST、課題期間は12月28日〜1月28日。げまげま所属チーム公式が、らいじん・しゃるるの参加を告知。終了時刻は未公表。"
   },
   {
     "status": "confirmed",
