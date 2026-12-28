@@ -1,48 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T18:58:59+09:00",
+  "generated_at": "2026-12-29T07:07:27+09:00",
   "changes": [
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "らいじん",
-          "しゃるる",
-          "スタンミ",
-          "じゃすぱー",
-          "たぬき忍者"
-        ],
-        "id": "streamer-gemagema-christmas-20261222",
-        "title": "げまげまクリスマス会配信 〜でかい鳥を焼こう〜",
-        "category": "streamer",
-        "type": "stream",
-        "game": null,
-        "priority": "normal",
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "tags": [
-          "streamer",
-          "gemagema",
-          "christmas"
-        ],
-        "start": "2026-12-22T16:00:00+09:00",
-        "allDay": false,
-        "url": "https://www.youtube.com/watch?v=Ld1KCeUlwYw",
-        "sourceUrls": [
-          "https://x.com/gamersxgamers/status/2133791279716991115",
-          "https://x.com/syaruruuu/status/2133825423041786138",
-          "https://www.twitch.tv/gemaxgema",
-          "https://x.com/gamersxgamers/status/2136453577724002427",
-          "https://www.youtube.com/watch?v=Ld1KCeUlwYw"
-        ],
-        "notes": "げまげま公式が12月22日16:00ごろ（日本時間）の開始とメンバー5人の出演を案内。出演者のしゃるるも主催告知を引用。配信はTwitchのげまげま公式チャンネル。開始時刻は目安で、終了時刻は未発表。 12月25日にげまげま公式が12月22日のノーカットYouTubeアーカイブを公開。視聴リンクを公式アーカイブへ変更。",
-        "verified_at": "2026-12-28T18:58:59+09:00",
-        "lastChecked": "2026-12-28T18:58:59+09:00"
-      }
-    },
     {
       "operation": "upsert",
       "event": {
@@ -51,10 +10,10 @@
         "persons": [
           "らいじん"
         ],
-        "id": "streamer-gemagema-raijin-birthday-stream-20270117",
-        "title": "らいじん誕生日記念配信",
+        "id": "streamer-gemagema-raijin-calendar-handshake-20270117",
+        "title": "らいじん日めくりちくちくカレンダー発売記念握手会",
         "category": "streamer",
-        "type": "stream",
+        "type": "offline_event",
         "game": null,
         "priority": "normal",
         "source": "official",
@@ -65,95 +24,94 @@
           "gemagema",
           "raijin"
         ],
-        "verified_at": "2026-12-28T18:58:59+09:00",
-        "lastChecked": "2026-12-28T18:58:59+09:00",
-        "start": "2027-01-17T19:00:00+09:00",
-        "allDay": false,
-        "url": "https://www.twitch.tv/alfrea",
+        "start": "2027-01-17",
+        "allDay": true,
+        "url": "https://x.com/gamersxgamers/status/2132777703455764757",
         "sourceUrls": [
-          "https://fistbump-news.jp/article/2026/12/26/3490.html",
-          "https://x.com/gamersxgamers/status/2136661843351613919",
-          "https://www.twitch.tv/alfrea",
-          "https://x.com/fistbump_news/status/2136658279329935824",
-          "https://forms.gle/no2Hw8eeSBdhhNQ4A"
+          "https://x.com/gamersxgamers/status/2132777703455764757",
+          "https://www.youtube.com/channel/UCvXYV_0wzcxMnH_J4HCZxBw",
+          "https://docs.google.com/forms/d/e/1FAIpQLScKhsLM7SfgCqp23ZnEaeBfdPPoKRVUYf3wygNT-ldNb2pmHA/viewform",
+          "https://x.com/gamersxgamers/status/2137167967972659319",
+          "https://x.com/KEIO_eSTATION/status/2136628059167965560",
+          "https://x.com/gamersxgamers/status/2137454692896796896"
         ],
-        "notes": "共催者FISTBUMPが12月26日に発表した誕生日特別配信。19:00〜20:00予定、配信は誰でも視聴可、現地観覧はサブスクライバー限定。別途開催の握手会とは異なる配信枠。 現地のサブスクライバー限定観覧応募は12月29日〜1月7日、らいじん公式Discord内の限定チャンネルにて受付（締切時刻未公表）。任意のクリップ募集は1月8日23:59 JSTまで、共催者FISTBUMP公式告知のフォームまたは募集投稿への返信。",
-        "end": "2027-01-17T20:00:00+09:00",
+        "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日予定だったが、公式が12月27日21:45 JSTに当選者へのメール送付済みと告知。店頭特別募集の当選発表は1月9日予定。会場店舗公式の年末年始営業時間は12月30日10:00〜22:00、12月31日10:00〜18:00、1月1日休業、1月2日以降14:00〜22:00（短縮終了日は未公表）。店頭受付の参考情報であり、握手会の開催時刻・応募締切時刻を示すものではない。12月29日から同店舗で記念グッズの店頭販売も開始と公式告知。",
+        "verified_at": "2026-12-29T07:07:27+09:00",
+        "lastChecked": "2026-12-29T07:07:27+09:00",
         "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "加藤純一"
-        ],
-        "id": "streamer-kato-junichi-society-cup-2027-day1",
-        "title": "加藤純一ソサイチ最強杯 2027 Day 1（準決勝）",
+        "id": "streamer-the-k4sen-winter-vacation-presentation-20270202",
+        "title": "冬休み The k4sen 課題発表会",
         "category": "streamer",
-        "type": "tournament",
+        "type": "stream",
         "game": null,
-        "priority": "major",
+        "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "society-football",
           "streamer",
-          "offline"
+          "the-k4sen",
+          "gemagema"
         ],
-        "verified_at": "2026-12-28T18:58:59+09:00",
-        "lastChecked": "2026-12-28T18:58:59+09:00",
-        "start": "2027-01-23T13:45:00+09:00",
+        "verified_at": "2026-12-29T07:07:27+09:00",
+        "lastChecked": "2026-12-29T07:07:27+09:00",
+        "persons": [
+          "らいじん",
+          "しゃるる"
+        ],
+        "start": "2027-02-02T19:00:00+09:00",
         "allDay": false,
-        "location": "J-SOCIETY FOOTBALL PARK 多摩",
         "sourceUrls": [
-          "https://j-society.com/saikyohai/",
-          "https://j-society.com/saikyohai/ticket.html",
-          "https://football7society.jp/blog/news/31994/",
-          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+          "https://x.com/thek4sen/status/2137503895224307956",
+          "https://x.com/gamersxgamers/status/2137514626996977919"
         ],
-        "url": "https://j-society.com/saikyohai/",
-        "notes": "日本ソサイチ連盟と加藤純一（MURASH FC）の企画。12月28日の公式サイト更新で全4チームとキックオフ時刻変更を確認。準決勝第1試合13:45（日本代表対大韓民国代表）、第2試合15:30（MURASH FC対東京ヴェルディ ソサイチ）予定。応援席は12月28日発売、販売は1月13日23:59まで（なくなり次第終了）。時刻はキックオフ予定で、配信開始時刻とは別。配信予定は加藤純一YouTubeと日本ソサイチ連盟YouTube、個別視聴URL未確認。"
+        "url": "https://x.com/thek4sen/status/2137503895224307956",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "12月28日のThe k4sen公式告知で課題発表会は2027年2月2日19:00 JST、課題期間は12月28日〜1月28日。げまげま所属チーム公式が、らいじん・しゃるるの参加を告知。終了時刻は未公表。"
       }
     },
     {
       "operation": "upsert",
       "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "加藤純一"
-        ],
-        "id": "streamer-kato-junichi-society-cup-2027-day2",
-        "title": "加藤純一ソサイチ最強杯 2027 Day 2（3位決定戦・決勝）",
-        "category": "streamer",
+        "id": "svwb-premier-series-2027-round13-first",
+        "title": "Shadowverse Premier Series 26-27 第13節 前半",
+        "category": "shadowverse_wb",
         "type": "tournament",
-        "game": null,
+        "game": "shadowverse_wb",
         "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "society-football",
-          "streamer",
-          "offline"
+          "pro-league",
+          "premier-series",
+          "regular-season",
+          "schedule-change"
         ],
-        "verified_at": "2026-12-28T18:58:59+09:00",
-        "lastChecked": "2026-12-28T18:58:59+09:00",
-        "start": "2027-01-24T13:30:00+09:00",
-        "allDay": false,
-        "location": "J-SOCIETY FOOTBALL PARK 多摩",
+        "verified_at": "2026-12-29T07:07:27+09:00",
+        "persons": [],
+        "start": "2027-01-06",
+        "end": "2027-01-07",
+        "allDay": true,
+        "location": "オンライン配信",
+        "url": "https://www.youtube.com/watch?v=_g_oJB0YcX8",
         "sourceUrls": [
-          "https://j-society.com/saikyohai/",
-          "https://j-society.com/saikyohai/ticket.html",
-          "https://football7society.jp/blog/news/31994/",
-          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+          "https://ps.shadowverse-wb.com/26-27/news/325/",
+          "https://ps.shadowverse-wb.com/26-27/schedule-results/",
+          "https://x.com/shadowversePS/status/2137148271005176190",
+          "https://x.com/shadowversePS/status/2137152368454328652",
+          "https://www.youtube.com/watch?v=_g_oJB0YcX8"
         ],
-        "url": "https://j-society.com/saikyohai/",
-        "notes": "日本ソサイチ連盟と加藤純一（MURASH FC）の企画。12月28日の公式サイト更新で3位決定戦13:30、決勝15:30予定へ変更。時刻はキックオフ予定で、配信開始時刻とは別。配信予定は加藤純一YouTubeと日本ソサイチ連盟YouTube、個別視聴URL未確認。"
+        "status": "confirmed",
+        "confidence": "high",
+        "lastChecked": "2026-12-29T07:07:27+09:00",
+        "notes": "Shadowverse Premier Series公式の2026年8月14日付『試合日程変更のお知らせ』で、第13節前半は2027年1月8日から1月6日（水）へ変更と確認。12月27日の公式告知でも1月6日開催を再確認。公式本配信の視聴開始予定17:30 JST、試合開始・終了は未確認のため終日予定を維持。"
       }
     }
   ]
