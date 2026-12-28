@@ -1,41 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:59:23+09:00",
+  "generated_at": "2026-12-28T18:58:59+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-cr-land-vct-pacific-kickoff-pv-20270111",
-        "title": "CR LAND VCT Pacific Kickoff 2027 パブリックビューイング",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "らいじん",
+          "しゃるる",
+          "スタンミ",
+          "じゃすぱー",
+          "たぬき忍者"
+        ],
+        "id": "streamer-gemagema-christmas-20261222",
+        "title": "げまげまクリスマス会配信 〜でかい鳥を焼こう〜",
         "category": "streamer",
-        "type": "offline_event",
-        "game": "valorant",
+        "type": "stream",
+        "game": null,
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "crazy-raccoon",
-          "valorant",
-          "vct",
-          "public-viewing"
+          "streamer",
+          "gemagema",
+          "christmas"
         ],
-        "verified_at": "2026-12-28T06:59:23+09:00",
-        "lastChecked": "2026-12-28T06:59:23+09:00",
-        "persons": [
-          "ade"
-        ],
-        "start": "2027-01-11T21:00:00+09:00",
+        "start": "2026-12-22T16:00:00+09:00",
         "allDay": false,
-        "url": "https://fc.crazyraccoon.jp/content/79c35fca-a59f-4216-af6c-13ad3cbe45a1",
+        "url": "https://www.youtube.com/watch?v=Ld1KCeUlwYw",
         "sourceUrls": [
-          "https://x.com/crazyraccoon406/status/2137141633405911426",
-          "https://fc.crazyraccoon.jp/content/79c35fca-a59f-4216-af6c-13ad3cbe45a1"
+          "https://x.com/gamersxgamers/status/2133791279716991115",
+          "https://x.com/syaruruuu/status/2133825423041786138",
+          "https://www.twitch.tv/gemaxgema",
+          "https://x.com/gamersxgamers/status/2136453577724002427",
+          "https://www.youtube.com/watch?v=Ld1KCeUlwYw"
         ],
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "Crazy Raccoon公式が12月27日20:00 JSTに告知。同一公式投稿の閲覧用ミラーと公式ファンクラブのお知らせで確認。adeとVALORANT部門を応援する現地観戦会は1月11日21:00開始。抽選申込は12月27日20:00〜1月2日23:59、当落発表は1月4日18:00。CR FAN CLUB STANDARD以上の会員限定。大会本戦の時刻とは別。終了時刻未発表。",
-        "location": "CR LAND"
+        "notes": "げまげま公式が12月22日16:00ごろ（日本時間）の開始とメンバー5人の出演を案内。出演者のしゃるるも主催告知を引用。配信はTwitchのげまげま公式チャンネル。開始時刻は目安で、終了時刻は未発表。 12月25日にげまげま公式が12月22日のノーカットYouTubeアーカイブを公開。視聴リンクを公式アーカイブへ変更。",
+        "verified_at": "2026-12-28T18:58:59+09:00",
+        "lastChecked": "2026-12-28T18:58:59+09:00"
       }
     },
     {
@@ -44,36 +49,111 @@
         "status": "confirmed",
         "confidence": "high",
         "persons": [
-          "こく兄",
-          "たいじ",
-          "Zerost",
-          "Euriece"
+          "らいじん"
         ],
+        "id": "streamer-gemagema-raijin-birthday-stream-20270117",
+        "title": "らいじん誕生日記念配信",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
         "priority": "normal",
         "source": "official",
         "official": true,
         "region": "jp",
-        "verified_at": "2026-12-28T06:59:23+09:00",
-        "lastChecked": "2026-12-28T06:59:23+09:00",
-        "id": "streamer-reject-2026-year-end-20261226",
-        "title": "りじぇ納め 2026（REJECT年末振り返り）",
-        "category": "streamer",
-        "type": "stream",
-        "game": null,
         "tags": [
-          "reject",
-          "streamer"
+          "streamer",
+          "gemagema",
+          "raijin"
         ],
-        "start": "2026-12-26T19:30:00+09:00",
+        "verified_at": "2026-12-28T18:58:59+09:00",
+        "lastChecked": "2026-12-28T18:58:59+09:00",
+        "start": "2027-01-17T19:00:00+09:00",
         "allDay": false,
+        "url": "https://www.twitch.tv/alfrea",
         "sourceUrls": [
-          "https://x.com/RC_REJECT/status/2136416683103592830",
-          "https://www.youtube.com/@REJECT_Official",
-          "https://www.twitch.tv/rc_reject",
-          "https://www.youtube.com/watch?v=KUHw6KZmdiQ"
+          "https://fistbump-news.jp/article/2026/12/26/3490.html",
+          "https://x.com/gamersxgamers/status/2136661843351613919",
+          "https://www.twitch.tv/alfrea",
+          "https://x.com/fistbump_news/status/2136658279329935824",
+          "https://forms.gle/no2Hw8eeSBdhhNQ4A"
         ],
-        "url": "https://www.youtube.com/watch?v=KUHw6KZmdiQ",
-        "notes": "出演者たいじ・こく兄の所属チームREJECT公式アカウントが12月25日20:00 JSTに年末振り返り企画を告知。同一投稿の閲覧用ミラーで12月26日19:30開始、こく兄・たいじ・Zerost・Eurieceの出演と公式YouTube・Twitch配信先を確認。終了時刻は未確認。REJECT公式YouTubeのアーカイブを確認し、視聴用リンクを追加。"
+        "notes": "共催者FISTBUMPが12月26日に発表した誕生日特別配信。19:00〜20:00予定、配信は誰でも視聴可、現地観覧はサブスクライバー限定。別途開催の握手会とは異なる配信枠。 現地のサブスクライバー限定観覧応募は12月29日〜1月7日、らいじん公式Discord内の限定チャンネルにて受付（締切時刻未公表）。任意のクリップ募集は1月8日23:59 JSTまで、共催者FISTBUMP公式告知のフォームまたは募集投稿への返信。",
+        "end": "2027-01-17T20:00:00+09:00",
+        "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "加藤純一"
+        ],
+        "id": "streamer-kato-junichi-society-cup-2027-day1",
+        "title": "加藤純一ソサイチ最強杯 2027 Day 1（準決勝）",
+        "category": "streamer",
+        "type": "tournament",
+        "game": null,
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "society-football",
+          "streamer",
+          "offline"
+        ],
+        "verified_at": "2026-12-28T18:58:59+09:00",
+        "lastChecked": "2026-12-28T18:58:59+09:00",
+        "start": "2027-01-23T13:45:00+09:00",
+        "allDay": false,
+        "location": "J-SOCIETY FOOTBALL PARK 多摩",
+        "sourceUrls": [
+          "https://j-society.com/saikyohai/",
+          "https://j-society.com/saikyohai/ticket.html",
+          "https://football7society.jp/blog/news/31994/",
+          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+        ],
+        "url": "https://j-society.com/saikyohai/",
+        "notes": "日本ソサイチ連盟と加藤純一（MURASH FC）の企画。12月28日の公式サイト更新で全4チームとキックオフ時刻変更を確認。準決勝第1試合13:45（日本代表対大韓民国代表）、第2試合15:30（MURASH FC対東京ヴェルディ ソサイチ）予定。応援席は12月28日発売、販売は1月13日23:59まで（なくなり次第終了）。時刻はキックオフ予定で、配信開始時刻とは別。配信予定は加藤純一YouTubeと日本ソサイチ連盟YouTube、個別視聴URL未確認。"
+      }
+    },
+    {
+      "operation": "upsert",
+      "event": {
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [
+          "加藤純一"
+        ],
+        "id": "streamer-kato-junichi-society-cup-2027-day2",
+        "title": "加藤純一ソサイチ最強杯 2027 Day 2（3位決定戦・決勝）",
+        "category": "streamer",
+        "type": "tournament",
+        "game": null,
+        "priority": "major",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "society-football",
+          "streamer",
+          "offline"
+        ],
+        "verified_at": "2026-12-28T18:58:59+09:00",
+        "lastChecked": "2026-12-28T18:58:59+09:00",
+        "start": "2027-01-24T13:30:00+09:00",
+        "allDay": false,
+        "location": "J-SOCIETY FOOTBALL PARK 多摩",
+        "sourceUrls": [
+          "https://j-society.com/saikyohai/",
+          "https://j-society.com/saikyohai/ticket.html",
+          "https://football7society.jp/blog/news/31994/",
+          "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+        ],
+        "url": "https://j-society.com/saikyohai/",
+        "notes": "日本ソサイチ連盟と加藤純一（MURASH FC）の企画。12月28日の公式サイト更新で3位決定戦13:30、決勝15:30予定へ変更。時刻はキックオフ予定で、配信開始時刻とは別。配信予定は加藤純一YouTubeと日本ソサイチ連盟YouTube、個別視聴URL未確認。"
       }
     }
   ]
