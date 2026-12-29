@@ -3937,8 +3937,8 @@
     "source": "official",
     "official": true,
     "region": "jp",
-    "verified_at": "2026-12-26T19:04:00+09:00",
-    "lastChecked": "2026-12-26T19:04:00+09:00",
+    "verified_at": "2026-12-30T07:04:10+09:00",
+    "lastChecked": "2026-12-30T07:04:10+09:00",
     "allDay": false,
     "id": "streamer-syaruru-kouhaku-cup-draft-20261228",
     "title": "しゃるる杯紅白LoL合戦 ドラフト会議",
@@ -3955,10 +3955,42 @@
       "https://x.com/gamersxgamers/status/2135380955045212390",
       "https://x.com/syaruruuu/status/2136371436042530946",
       "https://fistbump-news.jp/article/2026/12/25/3483.html",
-      "https://www.twitch.tv/syaruru3"
+      "https://www.twitch.tv/syaruru3",
+      "https://www.twitch.tv/videos/2971063950"
     ],
-    "url": "https://www.twitch.tv/syaruru3",
-    "notes": "主催者の12月25日告知のスケジュール画像で、12月28日19:00に紅白チーム編成のドラフトを実施。主催者Twitchで配信予定。大会本番は12月30日14:00の別枠。終了時刻未発表。"
+    "url": "https://www.twitch.tv/videos/2971063950",
+    "notes": "主催者の12月25日告知のスケジュール画像で、12月28日19:00に紅白チーム編成のドラフトを実施。主催者Twitchで配信予定。大会本番は12月30日14:00の別枠。終了時刻未発表。 主催者しゃるる本人の公式Twitchでドラフト会議のアーカイブを確認。視聴用直リンクを追加。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "バトラ"
+    ],
+    "id": "streamer-batora-mario-triathlon-20261229",
+    "title": "バトラ 年末SP 3Dマリオトライアスロン（6作品クリアチャレンジ）",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "batora",
+      "mario"
+    ],
+    "verified_at": "2026-12-30T07:04:10+09:00",
+    "lastChecked": "2026-12-30T07:04:10+09:00",
+    "start": "2026-12-29T21:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://www.twitch.tv/videos/2972073125",
+      "https://www.twitch.tv/batora324"
+    ],
+    "url": "https://www.twitch.tv/batora324",
+    "notes": "本人の公式Twitchアーカイブの配信タイトルに21時から3Dマリオトライアスロンと明記。12月29日の配信記録を照合し、12月30日朝に本人の公式Twitchで実際に配信中のタイトル（3Dマリオ6作品クリアチャレンジ）を確認。開始は企画の告知時刻、配信開始は20:45頃。24時間は目標であり、終了時刻は確定していない。"
   },
   {
     "status": "confirmed",
@@ -4885,7 +4917,7 @@
       "カプラ・リブラス"
     ],
     "title": "REJECT Fes. Vol.1 “Shine as One”",
-    "verified_at": "2026-12-24T19:05:20+09:00",
+    "verified_at": "2026-12-30T07:04:10+09:00",
     "sourceUrls": [
       "https://reject.jp/2026/11/27/%E3%80%90%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E9%83%A8%E9%96%80%E3%80%91%E6%89%80%E5%B1%9Evtuber6%E5%90%8D%E3%81%8C%E5%87%BA%E6%BC%94%E3%81%99%E3%82%8B3d%E3%83%A9%E3%82%A4%E3%83%96-r/",
       "https://x.com/RC_REJECT/status/2134590236508455262",
@@ -4893,8 +4925,8 @@
       "https://reject-fc.com/events/reject-fes-vol1"
     ],
     "official": true,
-    "lastChecked": "2026-12-24T19:05:20+09:00",
-    "notes": "REJECT公式発表で所属VTuber6名の3Dライブ開催を確認。2027年2月22日（月）、開場17:00・開演18:00、会場はKT Zepp Yokohama。出演者は天鬼ぷるる、dtto.、とおこ、乾伸一郎、ラクシャーナ、カプラ・リブラス。 REJECT公式の12月20日・21日告知にてFC先行抽選受付は2026年12月20日19:00〜2027年1月2日19:00（JST）。一般先着の日程変更が告知されているため最新の公式案内を参照。",
+    "lastChecked": "2026-12-30T07:04:10+09:00",
+    "notes": "REJECT公式発表で所属VTuber6名の3Dライブ開催を確認。2027年2月22日（月）、開場17:00・開演18:00、会場はKT Zepp Yokohama。出演者は天鬼ぷるる、dtto.、とおこ、乾伸一郎、ラクシャーナ、カプラ・リブラス。 REJECT公式の12月20日・21日告知にてFC先行抽選受付は2026年12月20日19:00〜2027年1月2日19:00（JST）。公式販売ページで一般抽選の受付は2027年1月15日19:00〜1月25日23:59、一般先着は変更後の2月10日19:00開始（キャンセル分のみ、販売分がない場合は実施なし、JST）を確認。",
     "location": "KT Zepp Yokohama",
     "region": "jp",
     "priority": "major",
