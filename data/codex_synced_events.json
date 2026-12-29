@@ -3689,6 +3689,38 @@
   {
     "status": "confirmed",
     "confidence": "high",
+    "persons": [
+      "しもやか"
+    ],
+    "id": "streamer-simoyaka-goemon-17-20261227",
+    "title": "しもやか 年末特別企画・がんばれゴエモン17本勝負",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "simoyaka",
+      "goemon"
+    ],
+    "verified_at": "2026-12-29T19:06:22+09:00",
+    "lastChecked": "2026-12-29T19:06:22+09:00",
+    "start": "2026-12-27T12:00:00+09:00",
+    "end": "2026-12-31T18:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://x.com/simoyaka/status/2136826701623538170",
+      "https://kick.com/simoyaka"
+    ],
+    "url": "https://kick.com/simoyaka",
+    "notes": "しもやか本人の12月26日公式告知で残り17作品の制覇に挑戦する期間を確認。12月27日正午〜12月31日18:00 JSTはチャレンジの開始と期限であり、連続配信時間や各日の個別配信時間ではない。本人の12月27日以降の配信告知とKick配信先でも企画の開催を確認。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
     "persons": [],
     "url": "https://www.youtube.com/watch?v=SBo9igtxlbE",
     "id": "svwb-premier-series-2026-round12",
@@ -3987,8 +4019,8 @@
     "source": "official",
     "official": true,
     "region": "jp",
-    "verified_at": "2026-12-26T19:04:00+09:00",
-    "lastChecked": "2026-12-26T19:04:00+09:00",
+    "verified_at": "2026-12-29T19:06:22+09:00",
+    "lastChecked": "2026-12-29T19:06:22+09:00",
     "allDay": false,
     "id": "streamer-syaruru-kouhaku-cup-20261230",
     "title": "しゃるる杯紅白LoL合戦 Supported by Riot Games",
@@ -4005,10 +4037,12 @@
       "https://x.com/gamersxgamers/status/2135380955045212390",
       "https://x.com/syaruruuu/status/2136371436042530946",
       "https://fistbump-news.jp/article/2026/12/25/3483.html",
-      "https://www.twitch.tv/syaruru3"
+      "https://www.twitch.tv/syaruru3",
+      "https://x.com/syaruruuu/status/2137511053718388911",
+      "https://fistbump-news.jp/article/2026/12/28/3499.html"
     ],
     "url": "https://www.twitch.tv/syaruru3",
-    "notes": "主催者しゃるるの12月25日告知と、参加者・大会日程を掲載した告知画像を照合。LoLによる紅白対抗企画、12月30日14:00本番。12月28日19:00ドラフトは別枠。20名の参加者としゃるるTwitch配信先を確認。終了時刻は未発表。"
+    "notes": "主催者しゃるるの12月25日告知と、参加者・大会日程を掲載した告知画像を照合。LoLによる紅白対抗企画、12月30日14:00本番。12月28日19:00ドラフトは別枠。20名の参加者としゃるるTwitch配信先を確認。終了時刻は未発表。 12月28日の主催者によるドラフト結果発表とFISTBUMPのメンバー一覧で、じゃすぱー・らいじんがJaeger率いる紅組に決まったことを確認。個別試合時間は未公表。"
   },
   {
     "status": "confirmed",
@@ -4381,11 +4415,12 @@
       "https://docs.google.com/forms/d/e/1FAIpQLScKhsLM7SfgCqp23ZnEaeBfdPPoKRVUYf3wygNT-ldNb2pmHA/viewform",
       "https://x.com/gamersxgamers/status/2137167967972659319",
       "https://x.com/KEIO_eSTATION/status/2136628059167965560",
-      "https://x.com/gamersxgamers/status/2137454692896796896"
+      "https://x.com/gamersxgamers/status/2137454692896796896",
+      "https://x.com/gamersxgamers/status/2137721105519620384"
     ],
-    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日予定だったが、公式が12月27日21:45 JSTに当選者へのメール送付済みと告知。店頭特別募集の当選発表は1月9日予定。会場店舗公式の年末年始営業時間は12月30日10:00〜22:00、12月31日10:00〜18:00、1月1日休業、1月2日以降14:00〜22:00（短縮終了日は未公表）。店頭受付の参考情報であり、握手会の開催時刻・応募締切時刻を示すものではない。12月29日から同店舗で記念グッズの店頭販売も開始と公式告知。",
-    "verified_at": "2026-12-29T07:07:27+09:00",
-    "lastChecked": "2026-12-29T07:07:27+09:00",
+    "notes": "げまげま公式とらいじん本人のチャンネルで開催日と会場を確認。カレンダー予約者から抽選で366人を招待。参加者ごとの時刻ではなく開催日を掲載。一次募集は2026年12月25日まで、店頭特別募集は2026年12月29日〜2027年1月7日（日本時間、締切時刻は未公表）。公式応募フォームでは13:00〜19:00の間で当選者に個別の集合時間を案内。通常版・豪華版いずれかの予約者が対象。一次募集の当選発表は12月28日予定だったが、公式が12月27日21:45 JSTに当選者へのメール送付済みと告知。店頭特別募集の当選発表は1月9日予定。会場店舗公式の年末年始営業時間は12月30日10:00〜22:00、12月31日10:00〜18:00、1月1日休業、1月2日以降14:00〜22:00（短縮終了日は未公表）。店頭受付の参考情報であり、握手会の開催時刻・応募締切時刻を示すものではない。12月29日から同店舗で記念グッズの店頭販売も開始と公式告知。 12月29日のげまげま公式告知で、同店でのグッズ販売は1月末までとカレンダー関連展示を確認。握手会の店頭特別募集締切は従来どおり1月7日。",
+    "verified_at": "2026-12-29T19:06:22+09:00",
+    "lastChecked": "2026-12-29T19:06:22+09:00",
     "location": "KEIO eSTATION Shinjuku（東京都新宿区）"
   },
   {
@@ -4479,8 +4514,8 @@
       "streamer",
       "offline"
     ],
-    "verified_at": "2026-12-28T18:58:59+09:00",
-    "lastChecked": "2026-12-28T18:58:59+09:00",
+    "verified_at": "2026-12-29T19:06:22+09:00",
+    "lastChecked": "2026-12-29T19:06:22+09:00",
     "start": "2027-01-23T13:45:00+09:00",
     "allDay": false,
     "location": "J-SOCIETY FOOTBALL PARK 多摩",
@@ -4488,10 +4523,11 @@
       "https://j-society.com/saikyohai/",
       "https://j-society.com/saikyohai/ticket.html",
       "https://football7society.jp/blog/news/31994/",
-      "https://prtimes.jp/main/html/rd/p/000000162.000048785.html"
+      "https://prtimes.jp/main/html/rd/p/000000162.000048785.html",
+      "https://prtimes.com/main/html/rd/p/000000170.000048785.html"
     ],
     "url": "https://j-society.com/saikyohai/",
-    "notes": "日本ソサイチ連盟と加藤純一（MURASH FC）の企画。12月28日の公式サイト更新で全4チームとキックオフ時刻変更を確認。準決勝第1試合13:45（日本代表対大韓民国代表）、第2試合15:30（MURASH FC対東京ヴェルディ ソサイチ）予定。応援席は12月28日発売、販売は1月13日23:59まで（なくなり次第終了）。時刻はキックオフ予定で、配信開始時刻とは別。配信予定は加藤純一YouTubeと日本ソサイチ連盟YouTube、個別視聴URL未確認。"
+    "notes": "日本ソサイチ連盟と加藤純一（MURASH FC）の企画。12月28日の公式サイト更新で全4チームとキックオフ時刻変更を確認。準決勝第1試合13:45（日本代表対大韓民国代表）、第2試合15:30（MURASH FC対東京ヴェルディ ソサイチ）予定。MURASH FC応援席は大会公式サイトに12月28日発売、同連盟の12月28日付プレスリリースに12月29日販売開始と記載が異なる。販売期間は1月13日23:59まで（なくなり次第終了）。時刻はキックオフ予定で、配信開始時刻とは別。配信予定は加藤純一YouTubeと日本ソサイチ連盟YouTube、個別視聴URL未確認。"
   },
   {
     "status": "confirmed",
