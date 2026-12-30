@@ -3996,36 +3996,6 @@
     "status": "confirmed",
     "confidence": "high",
     "persons": [
-      "加藤純一"
-    ],
-    "category": "streamer",
-    "game": null,
-    "source": "official",
-    "official": true,
-    "region": "jp",
-    "verified_at": "2026-12-11T14:07:08+09:00",
-    "lastChecked": "2026-12-11T14:07:08+09:00",
-    "id": "streamer-katojun-ryukogo-20261230",
-    "title": "加藤純一流行語大賞2026",
-    "type": "stream",
-    "priority": "normal",
-    "tags": [
-      "加藤純一",
-      "流行語大賞"
-    ],
-    "start": "2026-12-30",
-    "allDay": true,
-    "url": "https://x.com/unkochan1234567/status/2131043176811307131",
-    "sourceUrls": [
-      "https://x.com/unkochan1234567/status/2131043176811307131",
-      "https://forms.gle/WvrgEYG5kWTGDLaVA"
-    ],
-    "notes": "加藤純一本人が12/30開催を発表。開始時刻・配信先は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
-  },
-  {
-    "status": "confirmed",
-    "confidence": "high",
-    "persons": [
       "酒寄颯馬",
       "たかやスペシャル",
       "龍巻ちせ",
@@ -4075,6 +4045,72 @@
     ],
     "url": "https://www.twitch.tv/syaruru3",
     "notes": "主催者しゃるるの12月25日告知と、参加者・大会日程を掲載した告知画像を照合。LoLによる紅白対抗企画、12月30日14:00本番。12月28日19:00ドラフトは別枠。20名の参加者としゃるるTwitch配信先を確認。終了時刻は未発表。 12月28日の主催者によるドラフト結果発表とFISTBUMPのメンバー一覧で、じゃすぱー・らいじんがJaeger率いる紅組に決まったことを確認。個別試合時間は未公表。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "加藤純一"
+    ],
+    "category": "streamer",
+    "game": null,
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "verified_at": "2026-12-30T19:00:24+09:00",
+    "lastChecked": "2026-12-30T19:00:24+09:00",
+    "id": "streamer-katojun-ryukogo-20261230",
+    "title": "加藤純一流行語大賞2026",
+    "type": "stream",
+    "priority": "normal",
+    "tags": [
+      "加藤純一",
+      "流行語大賞"
+    ],
+    "start": "2026-12-30T20:00:00+09:00",
+    "allDay": false,
+    "url": "https://www.twitch.tv/kato_junichi0817",
+    "sourceUrls": [
+      "https://x.com/unkochan1234567/status/2131043176811307131",
+      "https://forms.gle/WvrgEYG5kWTGDLaVA",
+      "https://www.twitch.tv/kato_junichi0817"
+    ],
+    "notes": "加藤純一本人が12/30開催を発表。12月30日の本人公式Twitchの配信タイトルに20時から流行語大賞と明記。企画開始予定は20:00 JST（先行する配信の開始ではない）。終了時刻は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
+  },
+  {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "たぬき忍者",
+      "スタンミ",
+      "らいじん",
+      "じゃすぱー",
+      "しゃるる"
+    ],
+    "id": "streamer-gemagema-tanukininja-king-20270102",
+    "title": "げまげまYouTube再始動企画「たぬき忍者王」",
+    "category": "streamer",
+    "type": "stream",
+    "game": null,
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "streamer",
+      "gemagema",
+      "youtube"
+    ],
+    "verified_at": "2026-12-30T19:00:24+09:00",
+    "lastChecked": "2026-12-30T19:00:24+09:00",
+    "start": "2027-01-02T19:00:00+09:00",
+    "allDay": false,
+    "sourceUrls": [
+      "https://x.com/gamersxgamers/status/2138110293360472321",
+      "https://www.youtube.com/watch?v=28F3JvbuyOM"
+    ],
+    "url": "https://www.youtube.com/watch?v=28F3JvbuyOM",
+    "notes": "12月30日12:09 JSTのげまげま公式告知で、YouTubeチャンネル再始動の第1弾「たぬき忍者王」が2027年1月2日19:00 JSTにプレミア公開予定と確認。所属グループ公式が参加メンバーを明記し、公式YouTubeのプレミア公開ページでもタイトル・日時を確認。生放送開始ではなく動画プレミア公開。終了時刻は未公表。"
   },
   {
     "status": "confirmed",
