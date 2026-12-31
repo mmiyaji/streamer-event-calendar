@@ -4148,6 +4148,43 @@
     "notes": "Shadowverse Premier Series公式の2026年8月14日付『試合日程変更のお知らせ』で、第13節前半は2027年1月8日から1月6日（水）へ変更と確認。12月27日の公式告知でも1月6日開催を再確認。公式本配信の視聴開始予定17:30 JST、試合開始・終了は未確認のため終日予定を維持。"
   },
   {
+    "status": "confirmed",
+    "confidence": "high",
+    "persons": [
+      "ふぇぐ",
+      "ミル",
+      "glory",
+      "ぱんさく"
+    ],
+    "id": "svwb-premier-series-2027-round13-pv-20270106",
+    "title": "Shadowverse Premier Series 26-27 第13節 パブリックビューイング（池袋HUB）",
+    "category": "shadowverse_wb",
+    "type": "offline_event",
+    "game": "shadowverse_wb",
+    "priority": "normal",
+    "source": "official",
+    "official": true,
+    "region": "jp",
+    "tags": [
+      "premier-series",
+      "public-viewing",
+      "hub",
+      "offline"
+    ],
+    "verified_at": "2027-01-01T07:03:21+09:00",
+    "lastChecked": "2027-01-01T07:03:21+09:00",
+    "start": "2027-01-06T17:30:00+09:00",
+    "allDay": false,
+    "location": "HUB+82池袋WACCA店",
+    "sourceUrls": [
+      "https://x.com/HUB_82/status/2137141628506874296",
+      "https://www.xitter.cf/HUB_82/status/2137141628506874296",
+      "https://shadowverse-magazine.com/news/svwb/76423/"
+    ],
+    "url": "https://x.com/HUB_82/status/2137141628506874296",
+    "notes": "会場運営のHUB公式アカウントが2026年12月27日20:00 JSTに告知（同一投稿の閲覧用ミラーで確認）。1月6日16:30開場、17:30〜21:30頃の現地パブリックビューイング。ゲストはふぇぐ、ミル、glory、ぱんさくの4選手。20歳未満は入場不可、1人1オーダー以上が必要。飲食メニュー1,000円（税抜）以上の注文でノベルティー予定。リーグ本戦・オンライン配信とは別の現地観戦イベント。終了は目安のため固定終了時刻は設定しない。"
+  },
+  {
     "id": "streamer-zuzu-block-20270109",
     "title": "ズズ お笑いネタ単独ライブ「BLOCK」",
     "category": "streamer",
