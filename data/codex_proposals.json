@@ -1,77 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:00:24+09:00",
+  "generated_at": "2026-12-31T19:01:06+09:00",
   "changes": [
     {
       "operation": "upsert",
       "event": {
-        "id": "streamer-gemagema-tanukininja-king-20270102",
-        "title": "げまげまYouTube再始動企画「たぬき忍者王」",
-        "category": "streamer",
-        "type": "stream",
-        "game": null,
-        "priority": "normal",
+        "status": "confirmed",
+        "confidence": "high",
+        "persons": [],
+        "id": "sf6-capcom-cup-13-sfl-world-championship-2026",
+        "title": "CAPCOM CUP 13 / ストリートファイターリーグ ワールドチャンピオンシップ 2026",
+        "category": "sf6",
+        "type": "tournament",
+        "game": "sf6",
+        "priority": "major",
         "source": "official",
         "official": true,
         "region": "jp",
         "tags": [
-          "streamer",
-          "gemagema",
-          "youtube"
+          "capcom-cup",
+          "cpt",
+          "sfl",
+          "world-championship",
+          "world-finals",
+          "offline",
+          "ryogoku"
         ],
-        "verified_at": "2026-12-30T19:00:24+09:00",
-        "lastChecked": "2026-12-30T19:00:24+09:00",
-        "persons": [
-          "たぬき忍者",
-          "スタンミ",
-          "らいじん",
-          "じゃすぱー",
-          "しゃるる"
-        ],
-        "start": "2027-01-02T19:00:00+09:00",
-        "allDay": false,
+        "verified_at": "2026-12-31T19:01:06+09:00",
+        "start": "2027-03-10",
+        "end": "2027-03-15",
+        "allDay": true,
+        "location": "両国国技館",
+        "url": "https://prtimes.jp/main/html/rd/p/000006236.000013450.html",
         "sourceUrls": [
-          "https://x.com/gamersxgamers/status/2138110293360472321",
-          "https://www.youtube.com/watch?v=28F3JvbuyOM"
+          "https://prtimes.jp/main/html/rd/p/000005953.000013450.html",
+          "https://www.capcom.co.jp/ir/news/html/260316b.html",
+          "https://prtimes.jp/main/html/rd/p/000006236.000013450.html",
+          "https://prtimes.com/main/html/rd/p/000006250.000013450.html",
+          "https://l-tike.com/sports/mevent/?mid=766078"
         ],
-        "url": "https://www.youtube.com/watch?v=28F3JvbuyOM",
-        "confidence": "high",
-        "status": "confirmed",
-        "notes": "12月30日12:09 JSTのげまげま公式告知で、YouTubeチャンネル再始動の第1弾「たぬき忍者王」が2027年1月2日19:00 JSTにプレミア公開予定と確認。所属グループ公式が参加メンバーを明記し、公式YouTubeのプレミア公開ページでもタイトル・日時を確認。生放送開始ではなく動画プレミア公開。終了時刻は未公表。"
-      }
-    },
-    {
-      "operation": "upsert",
-      "event": {
-        "status": "confirmed",
-        "confidence": "high",
-        "persons": [
-          "加藤純一"
-        ],
-        "category": "streamer",
-        "game": null,
-        "source": "official",
-        "official": true,
-        "region": "jp",
-        "verified_at": "2026-12-30T19:00:24+09:00",
-        "lastChecked": "2026-12-30T19:00:24+09:00",
-        "id": "streamer-katojun-ryukogo-20261230",
-        "title": "加藤純一流行語大賞2026",
-        "type": "stream",
-        "priority": "normal",
-        "tags": [
-          "加藤純一",
-          "流行語大賞"
-        ],
-        "start": "2026-12-30T20:00:00+09:00",
-        "allDay": false,
-        "url": "https://www.twitch.tv/kato_junichi0817",
-        "sourceUrls": [
-          "https://x.com/unkochan1234567/status/2131043176811307131",
-          "https://forms.gle/WvrgEYG5kWTGDLaVA",
-          "https://www.twitch.tv/kato_junichi0817"
-        ],
-        "notes": "加藤純一本人が12/30開催を発表。12月30日の本人公式Twitchの配信タイトルに20時から流行語大賞と明記。企画開始予定は20:00 JST（先行する配信の開始ではない）。終了時刻は未発表。視聴者投票は12/15（火）23:59まで（1人1票）。公式告知に投票フォームへのリンクあり。"
+        "lastChecked": "2026-12-31T19:01:06+09:00",
+        "notes": "両国国技館で2027年3月10〜14日開催。カプコン発表では10〜12日がCAPCOM CUP 13 Day 1〜3、12日はSFL世界選手権のグループ予選も実施。13日はCAPCOM CUP 13 TOP16・決勝、14日はSFL世界選手権決勝。CAPCOM CUP 13出場48選手が確定。会場観戦券の2次先着販売は2026年12月18日19:00〜2027年1月5日23:59（日本時間）、ローチケ・AXSで受付。各日の試合開始時刻は未確認のため終日表示。 会場のチームブースは観戦チケットなしでも入場可。Crazy Raccoon・REJECTなどのチームグッズ販売、所属選手とのグリーティングが予定されている。ブースの営業時間・参加選手・整理券などの詳細は未発表。"
       }
     }
   ]
