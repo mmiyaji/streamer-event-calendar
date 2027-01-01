@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-02T07:01:44+09:00",
+  "changes": [
+    {
+      "operation": "upsert",
+      "event": {
+        "id": "streamer-reject-tv-newyear-special-20270102",
+        "title": "REJECT TV 新春スペシャル2027",
+        "category": "streamer",
+        "type": "stream",
+        "game": null,
+        "priority": "normal",
+        "source": "official",
+        "official": true,
+        "region": "jp",
+        "tags": [
+          "reject",
+          "streamer"
+        ],
+        "verified_at": "2027-01-02T07:01:44+09:00",
+        "lastChecked": "2027-01-02T07:01:44+09:00",
+        "persons": [
+          "こく兄",
+          "ズズ",
+          "天鬼ぷるる",
+          "dtto.",
+          "巫神こん",
+          "とおこ",
+          "ろぜっくぴん",
+          "鴉羽そら",
+          "ラクシャーナ",
+          "カプラ・リブラス",
+          "白熊つらら",
+          "かしわねこ",
+          "花前ハル",
+          "乾伸一郎",
+          "折咲もしゅ",
+          "玉餅かずよ",
+          "秋雪こはく"
+        ],
+        "start": "2027-01-02T13:00:00+09:00",
+        "allDay": false,
+        "sourceUrls": [
+          "https://reject.jp/2027/01/01/270101/",
+          "https://prtimes.com/main/html/rd/p/000000697.000050979.html",
+          "https://www.youtube.com/@REJECT_Official"
+        ],
+        "url": "https://www.youtube.com/@REJECT_Official",
+        "confidence": "high",
+        "status": "confirmed",
+        "notes": "主催・出演者所属チームのREJECTが1月1日に公式サイトとプレスリリースで発表。1月2日13:00 JSTから公式YouTubeでプレミア公開、所属VTuber15名とゲストのこく兄・ズズによる新春特番。約9時間の予定だが正確な終了時刻は未確認。"
+      }
+    }
+  ]
+}
